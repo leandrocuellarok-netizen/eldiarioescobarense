@@ -50,7 +50,10 @@ BUSINESS_TERMS = (
     "pyme", "pymes", "empresa", "empresas", "comercio", "comercios", "comerciante",
     "industria", "industrial", "fabrica", "produccion", "productivo", "emprendimiento",
     "emprendedor", "negocio", "negocios", "local comercial", "parque industrial",
-    "inversion", "proveedor", "proveedores", "empleo privado"
+    "inversion", "proveedor", "proveedores", "empleo privado", "comercial",
+    "centro comercial", "shopping", "supermercado", "franquicia", "locales comerciales",
+    "gastronomia", "restaurante", "empresa familiar", "microempresa", "microempresas",
+    "feria de emprendedores", "paseo comercial"
 )
 BLOCKED_HOSTS = (
     "news.google.", "google.com", "facebook.com", "instagram.com", "x.com",
@@ -246,8 +249,9 @@ def make_story(locality, item, now):
         return reject_story("metadatos_editoriales_insuficientes")
     if not locality_match(locality, evidence_text):
         return reject_story("mencion_territorial_no_confirmada")
-    if not business_match(evidence_text):
-        return reject_story("contenido_no_empresarial")
+    business_evidence = " ".join((title, description))
+    if not business_match(business_evidence):
+        return reject_story("contenido_no_empresarial_en_titular_o_bajada")
 
     host = urllib.parse.urlparse(canonical).hostname or ""
     source_name = item.get("source_name") or host.removeprefix("www.")
@@ -367,7 +371,10 @@ def run():
     now = dt.datetime.now(dt.timezone.utc)
     now_local = now.astimezone(LOCAL_TZ)
     data = load_json(DATA_FILE, {"schema_version": 1, "stories": []})
-    stories = data.get("stories", [])
+    stories = [
+        story for story in data.get("stories", [])
+        if business_match(" ".join((story.get("title", ""), story.get("summary", ""))))
+    ]
     known = {s.get("id") for s in stories}
     new_by_locality = {}
     errors = []

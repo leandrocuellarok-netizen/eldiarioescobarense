@@ -27,7 +27,10 @@ class RadarTests(unittest.TestCase):
 
     def test_business_terms(self):
         self.assertTrue(radar.business_match("Una pyme industrial abrió un comercio"))
+        self.assertTrue(radar.business_match("Abrió un centro comercial con locales y supermercado"))
         self.assertFalse(radar.business_match("Una jornada deportiva y cultural"))
+        self.assertFalse(radar.business_match("Jornada solidaria: vecinos transforman espacios comunitarios"))
+        self.assertFalse(radar.business_match("Alquilaron una casa para preparar un robo"))
 
     def test_blocks_aggregator_and_social_urls(self):
         self.assertTrue(radar.valid_feed_item_url("https://news.google.com/rss/articles/abc"))
