@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T21:52:32.846573+00:00",
-  "generated_at_local": "30/11/2026 18:52 ART",
+  "generated_at": "2026-11-30T21:54:04.506069+00:00",
+  "generated_at_local": "30/11/2026 18:54 ART",
   "source_method": "Bing News RSS + Google News RSS fallback; original publisher page metadata and locality/business keyword checks",
   "uses_chatgpt": false,
   "localities": [
@@ -15,12 +15,12 @@
   ],
   "coverage": {
     "with_business_story": [
-      "Garín",
       "Ingeniero Maschwitz",
       "Loma Verde"
     ],
     "without_eligible_story": [
       "Belén de Escobar",
+      "Garín",
       "Maquinista Savio",
       "Matheu",
       "24 de Febrero"
@@ -43,32 +43,32 @@
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     },
     {
-      "id": "11da5bd1635de1b3ded6",
-      "locality": "Ingeniero Maschwitz",
-      "locality_slug": "ingeniero-maschwitz",
-      "title": "Ingeniero Maschwitz: alquilaron una casa en un country para preparar un robo y hay dos detenidos",
-      "summary": "La investigación por el asalto a una vivienda de Ingeniero Maschwitz permitió detener a dos sospechosos e identificar a otros integrantes del grupo Uno fue localizado cuando visitaba a su pareja una agente del Comando de Patrullas de Escobar a quien le iniciaron un sumario administrativo",
-      "source_name": "elcomercioonline.com.ar",
-      "source_url": "https://www.elcomercioonline.com.ar/articulos/60109309-Ingeniero-Maschwitz-alquilaron-una-casa-en-un-country-para-preparar-un-robo-y-hay-dos-detenidos.html",
-      "source_domain": "www.elcomercioonline.com.ar",
-      "published_at": "2026-11-29T17:01:00+00:00",
-      "published_local": "29/11/2026 14:01",
-      "discovered_at": "2026-11-30T21:52:32.846573+00:00",
+      "id": "7c902925d68261543356",
+      "locality": "Loma Verde",
+      "locality_slug": "loma-verde",
+      "title": "Escobar suma tres nuevos shoppings con una inversión superior a los US$20 millones: qué marcas tendrán y cuándo abrirán - Zona Norte Diario Online",
+      "summary": "Los emprendimientos se concentran en Loma Verde e incluyen restaurantes, supermercados, gimnasios, pistas de bowling, consultorios médicos y oficinas. Uno ya",
+      "source_name": "zonanortediario.com.ar",
+      "source_url": "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/",
+      "source_domain": "www.zonanortediario.com.ar",
+      "published_at": "2026-11-30T04:23:00+00:00",
+      "published_local": "30/11/2026 01:23",
+      "discovered_at": "2026-11-30T21:54:04.506069+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     },
     {
-      "id": "d498f168a2ab60cdb03c",
-      "locality": "Garín",
-      "locality_slug": "garin",
-      "title": "“Jornada solidaria” en Escobar: vecinos se unieron para transformar espacios comunitarios de sus barrios – SM Noticias",
-      "summary": "Más de 350 vecinos y vecinas participaron de la cuarta edición de la “Jornada solidaria” de Escobar, una iniciativa de la Municipalidad que volvió a convocar a",
-      "source_name": "smnoticias.com",
-      "source_url": "https://www.smnoticias.com/noticias/291472",
-      "source_domain": "www.smnoticias.com",
-      "published_at": "2026-11-23T13:56:00+00:00",
-      "published_local": "23/11/2026 10:56",
-      "discovered_at": "2026-11-30T21:52:32.846573+00:00",
+      "id": "4de51187d56287f735dc",
+      "locality": "Ingeniero Maschwitz",
+      "locality_slug": "ingeniero-maschwitz",
+      "title": "Sujarchuk suspendió por 60 días las obras de la planta de baterías en Maschwitz | Que Pasa Web",
+      "summary": "El intendente de Escobar firmó un decreto que paraliza todos los trabajos vinculados al proyecto de almacenamiento de energía eléctrica. Durante ese período, el Municipio mantendrá reuniones con vecinos, la empresa y el Gobierno nacional para evaluar alternativas, incluida la posibilidad de trasladar la planta a otra u",
+      "source_name": "quepasaweb.com.ar",
+      "source_url": "https://www.quepasaweb.com.ar/sujarchuk-suspendio-por-60-dias-las-obras-de-la-planta-de-baterias-en-maschwitz-szn2/",
+      "source_domain": "www.quepasaweb.com.ar",
+      "published_at": "2026-11-26T10:19:00+00:00",
+      "published_local": "26/11/2026 07:19",
+      "discovered_at": "2026-11-30T21:54:04.506069+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     }
