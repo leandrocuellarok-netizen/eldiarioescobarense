@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T21:50:37.830727+00:00",
-  "generated_at_local": "30/11/2026 18:50 ART",
-  "source_method": "Google News RSS discovery + original publisher page metadata and locality/business keyword checks",
+  "generated_at": "2026-11-30T21:52:32.846573+00:00",
+  "generated_at_local": "30/11/2026 18:52 ART",
+  "source_method": "Bing News RSS + Google News RSS fallback; original publisher page metadata and locality/business keyword checks",
   "uses_chatgpt": false,
   "localities": [
     "Belén de Escobar",
@@ -14,16 +14,63 @@
     "24 de Febrero"
   ],
   "coverage": {
-    "with_business_story": [],
-    "without_eligible_story": [
-      "Belén de Escobar",
+    "with_business_story": [
       "Garín",
       "Ingeniero Maschwitz",
+      "Loma Verde"
+    ],
+    "without_eligible_story": [
+      "Belén de Escobar",
       "Maquinista Savio",
       "Matheu",
-      "Loma Verde",
       "24 de Febrero"
     ]
   },
-  "stories": []
+  "stories": [
+    {
+      "id": "3c64e79009d9a5d85c54",
+      "locality": "Loma Verde",
+      "locality_slug": "loma-verde",
+      "title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones",
+      "summary": "El centro comercial desarrollado por Ecosan se realizó en ocho meses con un sistema de construcción modular. Incorporará gastronomía, deporte, entretenimiento y un centro médico.",
+      "source_name": "mdzol.com",
+      "source_url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
+      "source_domain": "www.mdzol.com",
+      "published_at": "2026-11-30T08:19:00+00:00",
+      "published_local": "30/11/2026 05:19",
+      "discovered_at": "2026-11-30T21:52:32.846573+00:00",
+      "status": "fuente_publica_accesible",
+      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
+    },
+    {
+      "id": "11da5bd1635de1b3ded6",
+      "locality": "Ingeniero Maschwitz",
+      "locality_slug": "ingeniero-maschwitz",
+      "title": "Ingeniero Maschwitz: alquilaron una casa en un country para preparar un robo y hay dos detenidos",
+      "summary": "La investigación por el asalto a una vivienda de Ingeniero Maschwitz permitió detener a dos sospechosos e identificar a otros integrantes del grupo Uno fue localizado cuando visitaba a su pareja una agente del Comando de Patrullas de Escobar a quien le iniciaron un sumario administrativo",
+      "source_name": "elcomercioonline.com.ar",
+      "source_url": "https://www.elcomercioonline.com.ar/articulos/60109309-Ingeniero-Maschwitz-alquilaron-una-casa-en-un-country-para-preparar-un-robo-y-hay-dos-detenidos.html",
+      "source_domain": "www.elcomercioonline.com.ar",
+      "published_at": "2026-11-29T17:01:00+00:00",
+      "published_local": "29/11/2026 14:01",
+      "discovered_at": "2026-11-30T21:52:32.846573+00:00",
+      "status": "fuente_publica_accesible",
+      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
+    },
+    {
+      "id": "d498f168a2ab60cdb03c",
+      "locality": "Garín",
+      "locality_slug": "garin",
+      "title": "“Jornada solidaria” en Escobar: vecinos se unieron para transformar espacios comunitarios de sus barrios – SM Noticias",
+      "summary": "Más de 350 vecinos y vecinas participaron de la cuarta edición de la “Jornada solidaria” de Escobar, una iniciativa de la Municipalidad que volvió a convocar a",
+      "source_name": "smnoticias.com",
+      "source_url": "https://www.smnoticias.com/noticias/291472",
+      "source_domain": "www.smnoticias.com",
+      "published_at": "2026-11-23T13:56:00+00:00",
+      "published_local": "23/11/2026 10:56",
+      "discovered_at": "2026-11-30T21:52:32.846573+00:00",
+      "status": "fuente_publica_accesible",
+      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
+    }
+  ]
 }
