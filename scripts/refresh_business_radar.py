@@ -31,10 +31,11 @@ RADAR_FILE = ROOT / "radar-empresarial" / "index.html"
 LOCAL_TZ = ZoneInfo("America/Argentina/Buenos_Aires")
 USER_AGENT = "LaGacetaEscobar-WebRadar/1.0 (+https://github.com/leandrocuellarok-netizen/eldiarioescobarense)"
 MAX_AGE_DAYS = 45
-MAX_FEED_ITEMS = 6
+MAX_FEED_ITEMS = 8
 MAX_STORIES = 140
 START_MARKER = "<!-- AUTO_BUSINESS_RADAR_START -->"
 END_MARKER = "<!-- AUTO_BUSINESS_RADAR_END -->"
+REJECTION_COUNTS = {}
 
 LOCALITIES = [
     {"slug": "belen-de-escobar", "name": "Belén de Escobar", "aliases": ["belen de escobar", "belen escobar"], "query": '"Belén de Escobar" (pyme OR pymes OR comercio OR empresa OR industria OR emprendimiento OR negocio)'},
@@ -54,7 +55,7 @@ BUSINESS_TERMS = (
 BLOCKED_HOSTS = (
     "news.google.", "google.com", "facebook.com", "instagram.com", "x.com",
     "twitter.com", "tiktok.com", "youtube.com", "linkedin.com", "t.me",
-    "whatsapp.com", "wikipedia.org"
+    "whatsapp.com", "wikipedia.org", "bing.com"
 )
 
 
@@ -87,6 +88,7 @@ class PageMetadata(HTMLParser):
         self.canonical = ""
         self.title_parts = []
         self.body_parts = []
+        self.links = []
         self.in_title = False
         self.in_body = False
         self.skip_depth = 0
@@ -99,6 +101,8 @@ class PageMetadata(HTMLParser):
                 self.meta[key] = attrs["content"].strip()
         elif tag == "link" and "canonical" in (attrs.get("rel") or "").lower():
             self.canonical = attrs.get("href", "").strip()
+        elif tag == "a" and attrs.get("href"):
+            self.links.append(attrs["href"])
         elif tag == "title":
             self.in_title = True
         elif tag == "body":
@@ -132,6 +136,7 @@ def parse_feed(xml_text: str):
             "published": (item.findtext("pubDate", "") or "").strip(),
             "description": plain_text(item.findtext("description", "")),
             "source_name": plain_text(source.text or "") if source is not None else "",
+            "source_url": source.get("url", "") if source is not None else "",
         })
     return items
 
@@ -152,7 +157,7 @@ def valid_feed_item_url(url: str) -> bool:
     if not valid_http_url(url):
         return False
     host = (urllib.parse.urlparse(url).hostname or "").lower()
-    return host == "news.google.com" or valid_article_url(url)
+    return host == "news.google.com" or host == "www.bing.com" or host.endswith(".bing.com") or valid_article_url(url)
 
 
 def fetch_text(url: str, limit: int = 1_500_000):
@@ -189,16 +194,45 @@ def business_match(text: str) -> bool:
     return any(normalize(term) in normalized for term in BUSINESS_TERMS)
 
 
+def reject_story(reason):
+    REJECTION_COUNTS[reason] = REJECTION_COUNTS.get(reason, 0) + 1
+    return None
+
+
 def make_story(locality, item, now):
     published = parse_published(item.get("published", ""))
-    if not published or (now - published).days > MAX_AGE_DAYS or published > now + dt.timedelta(days=1):
-        return None
+    if not published:
+        return reject_story("fecha_ausente_o_invalida")
+    if (now - published).days > MAX_AGE_DAYS or published > now + dt.timedelta(days=1):
+        return reject_story("fuera_de_ventana_temporal")
+
     rss_url = item.get("url", "")
     if not valid_feed_item_url(rss_url):
-        return None
+        return reject_story("url_de_feed_invalida")
+
     final_url, page = fetch_text(rss_url)
     if not valid_article_url(final_url):
-        return None
+        wrapper = PageMetadata()
+        wrapper.feed(page)
+        possible_urls = []
+        for key in ("url", "u", "r"):
+            for value in urllib.parse.parse_qs(urllib.parse.urlparse(rss_url).query).get(key, []):
+                possible_urls.append(value)
+        possible_urls.extend(urllib.parse.urljoin(final_url, href) for href in wrapper.links)
+        resolved = False
+        for candidate_url in possible_urls:
+            if not valid_article_url(candidate_url):
+                continue
+            try:
+                candidate_final, candidate_page = fetch_text(candidate_url)
+            except Exception:
+                continue
+            if valid_article_url(candidate_final):
+                final_url, page, resolved = candidate_final, candidate_page, True
+                break
+        if not resolved:
+            return reject_story("enlace_editorial_no_resuelto")
+
     parser = PageMetadata()
     parser.feed(page)
     canonical = urllib.parse.urljoin(final_url, parser.canonical) if parser.canonical else final_url
@@ -208,8 +242,13 @@ def make_story(locality, item, now):
     description = (parser.meta.get("og:description") or parser.meta.get("description") or parser.meta.get("twitter:description") or item.get("description") or "").strip()
     body = " ".join(parser.body_parts)
     evidence_text = " ".join((title, description, body[:100000], item.get("title", ""), item.get("description", "")))
-    if not title or not description or not locality_match(locality, evidence_text) or not business_match(evidence_text):
-        return None
+    if not title or not description:
+        return reject_story("metadatos_editoriales_insuficientes")
+    if not locality_match(locality, evidence_text):
+        return reject_story("mencion_territorial_no_confirmada")
+    if not business_match(evidence_text):
+        return reject_story("contenido_no_empresarial")
+
     host = urllib.parse.urlparse(canonical).hostname or ""
     source_name = item.get("source_name") or host.removeprefix("www.")
     story_id = hashlib.sha256((locality["slug"] + "|" + canonical).encode("utf-8")).hexdigest()[:20]
@@ -227,9 +266,16 @@ def make_story(locality, item, now):
         "published_local": local_published.strftime("%d/%m/%Y %H:%M"),
         "discovered_at": now.isoformat(),
         "status": "fuente_publica_accesible",
-        "method": "Google News RSS + comprobación de página original, metadatos y mención territorial",
+        "method": item.get("discovery_source", "RSS público") + " + comprobación de página original, metadatos y mención territorial",
     }
 
+
+def discovery_feeds(locality):
+    query = locality["query"]
+    bing = "https://www.bing.com/news/search?q=" + urllib.parse.quote(query) + "&format=RSS&setlang=es-AR&cc=AR"
+    google_query = query + " when:45d"
+    google = "https://news.google.com/rss/search?q=" + urllib.parse.quote(google_query) + "&hl=es-419&gl=AR&ceid=AR:es-419"
+    return [("Bing News RSS", bing), ("Google News RSS", google)]
 
 def latest_by_locality(stories):
     result = {}
@@ -328,27 +374,31 @@ def run():
     successful_feeds = 0
     checked_items = 0
 
+    feeds_used = []
     for locality in LOCALITIES:
-        query = locality["query"] + " when:30d"
-        rss_url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(query) + "&hl=es-419&gl=AR&ceid=AR:es-419"
-        try:
-            _, feed_xml = fetch_text(rss_url, limit=800000)
-            items = parse_feed(feed_xml)
-            successful_feeds += 1
-        except Exception as exc:
-            errors.append({"locality": locality["name"], "stage": "rss", "error": str(exc)[:240]})
-            continue
         candidates = []
-        for item in items:
-            checked_items += 1
+        for provider, rss_url in discovery_feeds(locality):
             try:
-                story = make_story(locality, item, now)
-                if story:
-                    candidates.append(story)
-            except (urllib.error.URLError, TimeoutError, ValueError, UnicodeError) as exc:
-                errors.append({"locality": locality["name"], "stage": "article", "error": str(exc)[:200]})
+                _, feed_xml = fetch_text(rss_url, limit=800000)
+                items = parse_feed(feed_xml)
+                successful_feeds += 1
+                feeds_used.append(provider)
             except Exception as exc:
-                errors.append({"locality": locality["name"], "stage": "article", "error": str(exc)[:200]})
+                errors.append({"locality": locality["name"], "stage": provider, "error": str(exc)[:240]})
+                continue
+            for item in items:
+                checked_items += 1
+                item["discovery_source"] = provider
+                try:
+                    story = make_story(locality, item, now)
+                    if story:
+                        candidates.append(story)
+                except (urllib.error.URLError, TimeoutError, ValueError, UnicodeError) as exc:
+                    errors.append({"locality": locality["name"], "stage": "article", "error": str(exc)[:200]})
+                except Exception as exc:
+                    errors.append({"locality": locality["name"], "stage": "article", "error": str(exc)[:200]})
+            if candidates:
+                break
         candidates.sort(key=lambda s: s["published_at"], reverse=True)
         for candidate in candidates:
             if candidate["id"] not in known:
@@ -356,7 +406,6 @@ def run():
                 known.add(candidate["id"])
                 new_by_locality[locality["slug"]] = candidate["id"]
                 break
-
     if successful_feeds == 0:
         raise RuntimeError("Fallaron las siete consultas RSS; no se modificó la edición publicada.")
 
@@ -369,7 +418,7 @@ def run():
         "schema_version": 1,
         "generated_at": now.isoformat(),
         "generated_at_local": now_local.strftime("%d/%m/%Y %H:%M ART"),
-        "source_method": "Google News RSS discovery + original publisher page metadata and locality/business keyword checks",
+        "source_method": "Bing News RSS + Google News RSS fallback; original publisher page metadata and locality/business keyword checks",
         "uses_chatgpt": False,
         "localities": [loc["name"] for loc in LOCALITIES],
         "coverage": {"with_business_story": covered, "without_eligible_story": gaps},
@@ -398,6 +447,8 @@ def run():
         "new_localities": list(new_by_locality.keys()),
         "covered_localities": covered,
         "coverage_gaps": gaps,
+        "feeds_used": sorted(set(feeds_used)),
+        "rejection_counts": dict(REJECTION_COUNTS),
         "errors": errors[:80],
     })
     run_log["runs"] = run_log["runs"][-200:]
@@ -410,6 +461,7 @@ def run():
         "covered_localities": covered,
         "coverage_gaps": gaps,
         "errors": len(errors),
+        "rejection_counts": dict(REJECTION_COUNTS),
     }, ensure_ascii=False))
 
 
