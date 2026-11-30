@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 */5 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/radar-empresarial.yml"
+      - "scripts/refresh_business_radar.py"
+      - "tests/test_refresh_business_radar.py"
   pull_request:
     paths:
       - ".github/workflows/radar-empresarial.yml"
