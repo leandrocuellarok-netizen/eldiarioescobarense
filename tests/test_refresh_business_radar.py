@@ -30,6 +30,7 @@ class RadarTests(unittest.TestCase):
         self.assertFalse(radar.business_match("Una jornada deportiva y cultural"))
 
     def test_blocks_aggregator_and_social_urls(self):
+        self.assertTrue(radar.valid_feed_item_url("https://news.google.com/rss/articles/abc"))
         self.assertFalse(radar.valid_article_url("https://news.google.com/rss/articles/abc"))
         self.assertFalse(radar.valid_article_url("https://facebook.com/empresa"))
         self.assertTrue(radar.valid_article_url("https://www.escobar.gob.ar/noticias/empresa"))
