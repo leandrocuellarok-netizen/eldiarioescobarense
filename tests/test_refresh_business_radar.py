@@ -28,6 +28,9 @@ class RadarTests(unittest.TestCase):
     def test_business_terms(self):
         self.assertTrue(radar.business_match("Una pyme industrial abrió un comercio"))
         self.assertTrue(radar.business_match("Abrió un centro comercial con locales y supermercado"))
+        self.assertTrue(radar.business_match("277 empresas participaron de una ronda de negocios"))
+        self.assertTrue(radar.business_match("Una planta industrial abrirá en Garín"))
+        self.assertFalse(radar.business_match("Obras en una planta de baterías y suspensión de trabajos"))
         self.assertFalse(radar.business_match("Una jornada deportiva y cultural"))
         self.assertFalse(radar.business_match("Jornada solidaria: vecinos transforman espacios comunitarios"))
         self.assertFalse(radar.business_match("Alquilaron una casa para preparar un robo"))
@@ -43,6 +46,15 @@ class RadarTests(unittest.TestCase):
     def test_discovery_uses_two_web_rss_providers(self):
         providers = [provider for provider, _ in radar.discovery_feeds(radar.LOCALITIES[0])]
         self.assertEqual(providers, ["Bing News RSS", "Google News RSS"])
+
+    def test_dedupe_keeps_latest_story_per_locality_and_day(self):
+        stories = [
+            {"id": "old", "locality_slug": "loma-verde", "published_at": "2026-11-30T12:00:00+00:00"},
+            {"id": "new", "locality_slug": "loma-verde", "published_at": "2026-11-30T15:00:00+00:00"},
+            {"id": "other-day", "locality_slug": "loma-verde", "published_at": "2026-11-29T12:00:00+00:00"},
+        ]
+        result = radar.dedupe_stories(stories)
+        self.assertEqual([s["id"] for s in result], ["new", "other-day"])
 
     def test_page_metadata_collects_publisher_links(self):
         parser = radar.PageMetadata()

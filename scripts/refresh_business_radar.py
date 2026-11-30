@@ -47,13 +47,15 @@ LOCALITIES = [
     {"slug": "24-de-febrero", "name": "24 de Febrero", "aliases": ["barrio 24 de febrero", "24 de febrero escobar"], "query": '"24 de Febrero" Escobar (pyme OR pymes OR comercio OR empresa OR industria OR emprendimiento OR negocio)'},
 ]
 BUSINESS_TERMS = (
-    "pyme", "pymes", "empresa", "empresas", "comercio", "comercios", "comerciante",
-    "industria", "industrial", "fabrica", "produccion", "productivo", "emprendimiento",
-    "emprendedor", "negocio", "negocios", "local comercial", "parque industrial",
-    "inversion", "proveedor", "proveedores", "empleo privado", "comercial",
-    "centro comercial", "shopping", "supermercado", "franquicia", "locales comerciales",
-    "gastronomia", "restaurante", "empresa familiar", "microempresa", "microempresas",
-    "feria de emprendedores", "paseo comercial"
+    "pyme", "pymes", "microempresa", "microempresas", "comercio", "comercios",
+    "comerciante", "comercio local", "emprendimiento", "emprendedor", "negocio local",
+    "negocios locales", "local comercial", "locales comerciales", "nuevo local",
+    "apertura de local", "centro comercial", "paseo comercial", "shopping", "supermercado",
+    "franquicia", "restaurante", "gastronomia", "empresa familiar", "fabrica",
+    "planta industrial", "parque industrial", "industria local", "ronda de negocios",
+    "feria de emprendedores", "feria comercial", "feria de la familia",
+    "puestos comerciales", "mercado popular", "proveedor local", "productor local",
+    "inversion privada"
 )
 BLOCKED_HOSTS = (
     "news.google.", "google.com", "facebook.com", "instagram.com", "x.com",
@@ -281,6 +283,21 @@ def discovery_feeds(locality):
     google = "https://news.google.com/rss/search?q=" + urllib.parse.quote(google_query) + "&hl=es-419&gl=AR&ceid=AR:es-419"
     return [("Bing News RSS", bing), ("Google News RSS", google)]
 
+def dedupe_stories(stories):
+    """Conserva una sola nota por localidad y fecha para evitar republicar el mismo tema."""
+    ordered = sorted(stories, key=lambda s: s.get("published_at", ""), reverse=True)
+    kept = []
+    seen = set()
+    for story in ordered:
+        day = (story.get("published_at", "") or "")[:10]
+        key = (story.get("locality_slug", ""), day)
+        if not day or key in seen:
+            continue
+        seen.add(key)
+        kept.append(story)
+    return kept
+
+
 def latest_by_locality(stories):
     result = {}
     for locality in LOCALITIES:
@@ -417,7 +434,7 @@ def run():
         raise RuntimeError("Fallaron las siete consultas RSS; no se modificó la edición publicada.")
 
     stories.sort(key=lambda s: s.get("published_at", ""), reverse=True)
-    stories = stories[:MAX_STORIES]
+    stories = dedupe_stories(stories)[:MAX_STORIES]
     latest = latest_by_locality(stories)
     covered = [loc["name"] for loc in LOCALITIES if latest[loc["slug"]]]
     gaps = [loc["name"] for loc in LOCALITIES if not latest[loc["slug"]]]
