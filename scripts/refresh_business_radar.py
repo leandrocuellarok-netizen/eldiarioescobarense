@@ -48,8 +48,9 @@ LOCALITIES = [
 ]
 BUSINESS_TERMS = (
     "pyme", "pymes", "microempresa", "microempresas", "comercio", "comercios",
-    "comerciante", "comercio local", "emprendimiento", "emprendedor", "negocio local",
-    "negocios locales", "local comercial", "locales comerciales", "nuevo local",
+    "comerciante", "comercio local", "emprendimientos locales", "emprendedores locales",
+    "emprendedores", "productores locales", "negocio local", "negocios locales",
+    "local comercial", "locales comerciales", "nuevo local",
     "apertura de local", "centro comercial", "paseo comercial", "shopping", "supermercado",
     "franquicia", "restaurante", "gastronomia", "empresa familiar", "fabrica",
     "planta industrial", "parque industrial", "industria local", "ronda de negocios",

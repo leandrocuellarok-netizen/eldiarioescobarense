@@ -30,6 +30,8 @@ class RadarTests(unittest.TestCase):
         self.assertTrue(radar.business_match("Abrió un centro comercial con locales y supermercado"))
         self.assertTrue(radar.business_match("277 empresas participaron de una ronda de negocios"))
         self.assertTrue(radar.business_match("Una planta industrial abrirá en Garín"))
+        self.assertTrue(radar.business_match("Se incorporan emprendimientos locales al mercado"))
+        self.assertFalse(radar.business_match("La planta es un emprendimiento de almacenamiento de energía"))
         self.assertFalse(radar.business_match("Obras en una planta de baterías y suspensión de trabajos"))
         self.assertFalse(radar.business_match("Una jornada deportiva y cultural"))
         self.assertFalse(radar.business_match("Jornada solidaria: vecinos transforman espacios comunitarios"))
