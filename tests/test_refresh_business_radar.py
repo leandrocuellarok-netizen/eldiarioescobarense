@@ -31,9 +31,21 @@ class RadarTests(unittest.TestCase):
 
     def test_blocks_aggregator_and_social_urls(self):
         self.assertTrue(radar.valid_feed_item_url("https://news.google.com/rss/articles/abc"))
+        self.assertTrue(radar.valid_feed_item_url("https://www.bing.com/news/apiclick.aspx?url=https%3A%2F%2Fexample.com%2Farticle"))
         self.assertFalse(radar.valid_article_url("https://news.google.com/rss/articles/abc"))
         self.assertFalse(radar.valid_article_url("https://facebook.com/empresa"))
+        self.assertFalse(radar.valid_article_url("https://www.bing.com/news/apiclick.aspx"))
         self.assertTrue(radar.valid_article_url("https://www.escobar.gob.ar/noticias/empresa"))
+
+    def test_discovery_uses_two_web_rss_providers(self):
+        providers = [provider for provider, _ in radar.discovery_feeds(radar.LOCALITIES[0])]
+        self.assertEqual(providers, ["Bing News RSS", "Google News RSS"])
+
+    def test_page_metadata_collects_publisher_links(self):
+        parser = radar.PageMetadata()
+        parser.feed('<html><head><link rel="canonical" href="/nota"></head><body><a href="https://publisher.example/story">Nota</a></body></html>')
+        self.assertEqual(parser.links, ["https://publisher.example/story"])
+        self.assertEqual(parser.canonical, "/nota")
 
     def test_parse_feed(self):
         xml = """<?xml version="1.0"?><rss><channel><item>
