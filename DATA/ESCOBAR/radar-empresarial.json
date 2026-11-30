@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T21:55:29.701728+00:00",
-  "generated_at_local": "30/11/2026 18:55 ART",
+  "generated_at": "2026-11-30T21:56:55.172907+00:00",
+  "generated_at_local": "30/11/2026 18:56 ART",
   "source_method": "Bing News RSS + Google News RSS fallback; original publisher page metadata and locality/business keyword checks",
   "uses_chatgpt": false,
   "localities": [
@@ -15,12 +15,12 @@
   ],
   "coverage": {
     "with_business_story": [
-      "Ingeniero Maschwitz",
       "Loma Verde"
     ],
     "without_eligible_story": [
       "Belén de Escobar",
       "Garín",
+      "Ingeniero Maschwitz",
       "Maquinista Savio",
       "Matheu",
       "24 de Febrero"
@@ -39,21 +39,6 @@
       "published_at": "2026-11-30T08:19:00+00:00",
       "published_local": "30/11/2026 05:19",
       "discovered_at": "2026-11-30T21:52:32.846573+00:00",
-      "status": "fuente_publica_accesible",
-      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
-    },
-    {
-      "id": "54fb714db67b4aaead9f",
-      "locality": "Ingeniero Maschwitz",
-      "locality_slug": "ingeniero-maschwitz",
-      "title": "Maschwitz: 500 vecinos protestan contra planta de baterías de litio - El Conurbano",
-      "summary": "La posible instalación de una planta de almacenamiento de energía en Ingeniero Maschwitz sigue generando controversia entre los vecinos. El sábado 21 de noviembre, unas 500 personas se movilizaron para manifestar su rechazo a la ubicación propuesta y reclamar que el emprendimiento se traslade a un sector industrial.",
-      "source_name": "elconurbano.com.ar",
-      "source_url": "https://elconurbano.com.ar/maschwitz-unos-500-vecinos-marcharon-contra-la-planta-de-baterias-de-litio/85165/",
-      "source_domain": "elconurbano.com.ar",
-      "published_at": "2026-11-24T05:55:00+00:00",
-      "published_local": "24/11/2026 02:55",
-      "discovered_at": "2026-11-30T21:55:29.701728+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     }
