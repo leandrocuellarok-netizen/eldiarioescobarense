@@ -43,7 +43,7 @@ LOCALITIES = [
     {"slug": "maquinista-savio", "name": "Maquinista Savio", "aliases": ["maquinista savio", "maquinista francisco savio"], "query": '"Maquinista Savio" Escobar (pyme OR pymes OR comercio OR empresa OR industria OR emprendimiento OR negocio)'},
     {"slug": "matheu", "name": "Matheu", "aliases": ["matheu escobar", "matheu, escobar"], "query": 'Matheu Escobar (pyme OR pymes OR comercio OR empresa OR industria OR emprendimiento OR negocio)'},
     {"slug": "loma-verde", "name": "Loma Verde", "aliases": ["loma verde", "loma verde escobar"], "query": '"Loma Verde" Escobar (pyme OR pymes OR comercio OR empresa OR industria OR emprendimiento OR negocio)'},
-    {"slug": "24-de-febrero", "name": "24 de Febrero", "aliases": ["24 de febrero", "barrio 24 de febrero"], "query": '"24 de Febrero" Escobar (pyme OR pymes OR comercio OR empresa OR industria OR emprendimiento OR negocio)'},
+    {"slug": "24-de-febrero", "name": "24 de Febrero", "aliases": ["barrio 24 de febrero", "24 de febrero escobar"], "query": '"24 de Febrero" Escobar (pyme OR pymes OR comercio OR empresa OR industria OR emprendimiento OR negocio)'},
 ]
 BUSINESS_TERMS = (
     "pyme", "pymes", "empresa", "empresas", "comercio", "comercios", "comerciante",
@@ -136,12 +136,23 @@ def parse_feed(xml_text: str):
     return items
 
 
-def valid_article_url(url: str) -> bool:
+def valid_http_url(url: str) -> bool:
     parsed = urllib.parse.urlparse(url or "")
-    host = (parsed.hostname or "").lower()
-    if parsed.scheme not in ("http", "https") or not host or "." not in host:
+    return parsed.scheme in ("http", "https") and bool(parsed.hostname) and "." in (parsed.hostname or "")
+
+
+def valid_article_url(url: str) -> bool:
+    if not valid_http_url(url):
         return False
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
     return not any(host == blocked or host.endswith("." + blocked) or blocked in host for blocked in BLOCKED_HOSTS)
+
+
+def valid_feed_item_url(url: str) -> bool:
+    if not valid_http_url(url):
+        return False
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
+    return host == "news.google.com" or valid_article_url(url)
 
 
 def fetch_text(url: str, limit: int = 1_500_000):
@@ -183,7 +194,7 @@ def make_story(locality, item, now):
     if not published or (now - published).days > MAX_AGE_DAYS or published > now + dt.timedelta(days=1):
         return None
     rss_url = item.get("url", "")
-    if not valid_article_url(rss_url):
+    if not valid_feed_item_url(rss_url):
         return None
     final_url, page = fetch_text(rss_url)
     if not valid_article_url(final_url):
@@ -252,13 +263,13 @@ def render_home_section(data) -> str:
             )
     checked = data.get("generated_at_local", "En actualización")
     return (
-        START_MARKER + '\\n'
+        START_MARKER + '\n'
         '<section class="section" id="radar-empresarial"><div class="section-title"><h2>Radar empresarial por localidad</h2>'
         '<span>Monitoreo web · cada cinco horas</span></div>'
         '<p>Selección automatizada de publicaciones públicas sobre empresas, pymes, comercios e industria. Cada ficha enlaza a la fuente original; no reproduce el artículo completo.</p>'
         '<div class="newsgrid">' + ''.join(cards) + '</div>'
         '<p class="archive-link"><a href="radar-empresarial/">Ver radar empresarial completo</a> · Última consulta: ' + esc(checked) + ' · <a href="DATA/ESCOBAR/radar-empresarial.json">Datos y trazabilidad</a></p>'
-        '</section>\\n' + END_MARKER
+        '</section>\n' + END_MARKER
     )
 
 
@@ -303,7 +314,7 @@ def load_json(path, default):
 
 def write_json(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def run():
