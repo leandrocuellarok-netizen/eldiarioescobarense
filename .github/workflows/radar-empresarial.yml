@@ -1,0 +1,59 @@
+name: Actualizar radar empresarial de La Gaceta
+
+on:
+  schedule:
+    - cron: "0 */5 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/radar-empresarial.yml"
+      - "scripts/refresh_business_radar.py"
+      - "tests/test_refresh_business_radar.py"
+      - "index.html"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: la-gaceta-radar-empresarial
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ejecutar pruebas
+        run: python -m unittest discover -s tests -v
+
+  refresh-and-publish:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validar el sistema
+        run: python -m unittest discover -s tests -v
+      - name: Consultar la web y actualizar el radar
+        run: python scripts/refresh_business_radar.py
+      - name: Publicar cambios en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html DATA/ESCOBAR/radar-empresarial.json DATA/ESCOBAR/radar-empresarial-runs.json radar-empresarial/index.html
+          if git diff --cached --quiet; then
+            echo "No hubo cambios nuevos para publicar."
+          else
+            git commit -m "Actualizar radar empresarial desde fuentes web"
+            git push origin main
+          fi
