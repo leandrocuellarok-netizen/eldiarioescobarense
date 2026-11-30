@@ -1,0 +1,69 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import refresh_business_radar as radar
+
+
+class RadarTests(unittest.TestCase):
+    def test_normalize_accents(self):
+        self.assertEqual(radar.normalize("Belén de Escobar"), "belen de escobar")
+
+    def test_locality_match_all_seven(self):
+        examples = [
+            ("Belén de Escobar", "La actividad de pymes en Belén de Escobar"),
+            ("Garín", "Una empresa abre una planta en Garín, Escobar"),
+            ("Ingeniero Maschwitz", "Comercios de Ingeniero Maschwitz"),
+            ("Maquinista Savio", "Industria y empleo en Maquinista Savio"),
+            ("Matheu", "Un emprendimiento de Matheu, Escobar"),
+            ("Loma Verde", "La fábrica de Loma Verde, Escobar"),
+            ("24 de Febrero", "El barrio 24 de Febrero suma comercios"),
+        ]
+        by_name = {loc["name"]: loc for loc in radar.LOCALITIES}
+        for name, text in examples:
+            with self.subTest(name=name):
+                self.assertTrue(radar.locality_match(by_name[name], text))
+
+    def test_business_terms(self):
+        self.assertTrue(radar.business_match("Una pyme industrial abrió un comercio"))
+        self.assertFalse(radar.business_match("Una jornada deportiva y cultural"))
+
+    def test_blocks_aggregator_and_social_urls(self):
+        self.assertFalse(radar.valid_article_url("https://news.google.com/rss/articles/abc"))
+        self.assertFalse(radar.valid_article_url("https://facebook.com/empresa"))
+        self.assertTrue(radar.valid_article_url("https://www.escobar.gob.ar/noticias/empresa"))
+
+    def test_parse_feed(self):
+        xml = """<?xml version="1.0"?><rss><channel><item>
+        <title>Pyme de Garín</title><link>https://example.com/noticia</link>
+        <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+        <description>Una empresa local amplía su planta.</description>
+        <source url="https://example.com">Medio Local</source>
+        </item></channel></rss>"""
+        items = radar.parse_feed(xml)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["source_name"], "Medio Local")
+        self.assertIn("Pyme", items[0]["title"])
+
+    def test_home_section_covers_seven_zones_and_escapes(self):
+        data = {
+            "generated_at_local": "30/11/2026 18:00 ART",
+            "stories": [{
+                "locality": "Garín", "locality_slug": "garin",
+                "title": "Empresa <script>alert(1)</script>",
+                "summary": "Descripción segura",
+                "source_name": "Medio",
+                "source_url": "https://example.com/noticia",
+                "published_local": "30/11/2026 17:00",
+            }]
+        }
+        rendered = radar.render_home_section(data)
+        for loc in radar.LOCALITIES:
+            self.assertIn(loc["name"], rendered)
+        self.assertNotIn("<script>alert(1)</script>", rendered)
+        self.assertEqual(rendered.count("<article class="), 7)
+
+
+if __name__ == "__main__":
+    unittest.main()
