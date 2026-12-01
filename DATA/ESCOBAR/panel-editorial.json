@@ -1,0 +1,866 @@
+{
+  "schema_version": 1,
+  "published_count": 36,
+  "source_documented_count": 36,
+  "source_missing_count": 0,
+  "consultation_recorded_count": 20,
+  "evidence_note_count": 36,
+  "locality_count": 7,
+  "business_coverage_count": 5,
+  "business_coverage_localities": [
+    "Belén de Escobar",
+    "Garín",
+    "Ingeniero Maschwitz",
+    "Maquinista Savio",
+    "Loma Verde"
+  ],
+  "business_gaps": [
+    "Matheu",
+    "24 de Febrero"
+  ],
+  "district_article_count": 6,
+  "district_business_article_count": 1,
+  "latest_publication": {
+    "title": "Escobar anunció un piloto de inteligencia artificial con infraestructura municipal propia",
+    "locality": "Partido de Escobar",
+    "published_at": "2026-12-01T13:56:00-03:00",
+    "label": "01/12/2026 13:56 ART",
+    "path": "genia-ia-soberana-escobar-piloto-2026.html"
+  },
+  "by_locality": [
+    {
+      "name": "Belén de Escobar",
+      "article_count": 7,
+      "source_documented_count": 7,
+      "business_articles_with_sources": 1,
+      "business_coverage": true
+    },
+    {
+      "name": "Garín",
+      "article_count": 5,
+      "source_documented_count": 5,
+      "business_articles_with_sources": 1,
+      "business_coverage": true
+    },
+    {
+      "name": "Ingeniero Maschwitz",
+      "article_count": 7,
+      "source_documented_count": 7,
+      "business_articles_with_sources": 1,
+      "business_coverage": true
+    },
+    {
+      "name": "Maquinista Savio",
+      "article_count": 5,
+      "source_documented_count": 5,
+      "business_articles_with_sources": 1,
+      "business_coverage": true
+    },
+    {
+      "name": "Matheu",
+      "article_count": 1,
+      "source_documented_count": 1,
+      "business_articles_with_sources": 0,
+      "business_coverage": false
+    },
+    {
+      "name": "Loma Verde",
+      "article_count": 4,
+      "source_documented_count": 4,
+      "business_articles_with_sources": 3,
+      "business_coverage": true
+    },
+    {
+      "name": "24 de Febrero",
+      "article_count": 1,
+      "source_documented_count": 1,
+      "business_articles_with_sources": 0,
+      "business_coverage": false
+    }
+  ],
+  "by_category": [
+    {
+      "name": "Economía y empresas",
+      "count": 3
+    },
+    {
+      "name": "Seguridad y justicia",
+      "count": 3
+    },
+    {
+      "name": "Educación",
+      "count": 2
+    },
+    {
+      "name": "Educación y tecnología",
+      "count": 2
+    },
+    {
+      "name": "Obras públicas y transparencia",
+      "count": 2
+    },
+    {
+      "name": "Ambiente y energía",
+      "count": 1
+    },
+    {
+      "name": "Comercio y economía local",
+      "count": 1
+    },
+    {
+      "name": "Comercio y empresas",
+      "count": 1
+    },
+    {
+      "name": "Comunidad e inclusión",
+      "count": 1
+    },
+    {
+      "name": "Comunidad e instituciones",
+      "count": 1
+    },
+    {
+      "name": "Comunidad y adultos mayores",
+      "count": 1
+    },
+    {
+      "name": "Comunidad y bienestar animal",
+      "count": 1
+    },
+    {
+      "name": "Cultura y comunidad",
+      "count": 1
+    },
+    {
+      "name": "Cultura, turismo y economía local",
+      "count": 1
+    },
+    {
+      "name": "Deportes",
+      "count": 1
+    },
+    {
+      "name": "Deportes y servicios",
+      "count": 1
+    },
+    {
+      "name": "Economía popular y comercio",
+      "count": 1
+    },
+    {
+      "name": "Empresas y sostenibilidad",
+      "count": 1
+    },
+    {
+      "name": "Inclusión y deportes",
+      "count": 1
+    },
+    {
+      "name": "Industria y empleo",
+      "count": 1
+    },
+    {
+      "name": "Innovación pública y tecnología",
+      "count": 1
+    },
+    {
+      "name": "Instituciones y comunidad",
+      "count": 1
+    },
+    {
+      "name": "Obras y servicios",
+      "count": 1
+    },
+    {
+      "name": "Salud",
+      "count": 1
+    },
+    {
+      "name": "Salud e instituciones",
+      "count": 1
+    },
+    {
+      "name": "Salud y comunidad",
+      "count": 1
+    },
+    {
+      "name": "sede legislativa en Belén de Escobar · Política e instituciones",
+      "count": 1
+    },
+    {
+      "name": "Seguridad y políticas de género",
+      "count": 1
+    },
+    {
+      "name": "Transporte y actividad productiva",
+      "count": 1
+    }
+  ],
+  "articles": [
+    {
+      "path": "24-febrero-operativo-investigacion.html",
+      "title": "Dos detenidos tras allanamientos en 24 de Febrero: los datos difundidos por medios locales",
+      "deck": "Dos medios de Escobar informaron que un operativo iniciado tras una denuncia al 0800 Escobar Sin Drogas incluyó dos allanamientos y el secuestro de envoltorios de cocaína y marihuana, Tusi y teléfonos.",
+      "locality": "24 de Febrero",
+      "category": "Seguridad y justicia",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://escobaradiario.com.ar/policiales/350-dosis-de-drogas-secuestradas-y-dos-detenidos/",
+        "https://realidadesdeescobar.com.ar/gracias-a-una-denuncia-al-0800-escobar-sin-drogas-350-dosis-de-drogas-secuestradas-y-dos-detenidos/",
+        "https://www.escobar.gob.ar/golpe-al-narcomenudeo-gracias-a-un-llamado-a-la-linea-municipal-escobar-sin-drogas/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "addnice-planta-industrial-garin-2027.html",
+      "title": "Addnice proyecta trasladar su planta industrial de Tigre a Garín en 2027",
+      "deck": "La Municipalidad anunció el proyecto el 4 de noviembre. La firma prevé instalarse en el predio que anteriormente ocupaba Rosen, pero todavía no informó inversión, dotación laboral ni fecha exacta de puesta en marcha.",
+      "locality": "Garín",
+      "category": "Economía y empresas",
+      "published_at": "2026-11-30T17:00:00-03:00",
+      "published_label": "30/11/2026 17:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
+        "https://www.zonanortediario.com.ar/04/11/2026/grupo-addnice-trasladara-su-planta-de-tigre-a-garin-en-2027-y-ampliara-su-actividad-industrial-en-escobar/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": true
+    },
+    {
+      "path": "bess-maschwitz-suspension-60-dias.html",
+      "title": "El proyecto BESS quedó en pausa: informan una suspensión de obras por 60 días",
+      "deck": "Medios locales reportaron que el Municipio frenó los trabajos preliminares en Ingeniero Maschwitz. El anuncio municipal inicial describía una planta de 40 MW en calle Brasil; todavía no hay una decisión pública final sobre su futuro.",
+      "locality": "Ingeniero Maschwitz",
+      "category": "Ambiente y energía",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://www.escobar.gob.ar/noticias/ingeniero-maschwitz-suma-una-nueva-planta-de-almacenamiento-electrico-/",
+        "https://www.infoban.com.ar/26/11/2026/sujarchuk-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
+        "https://www.redaccionnorte.com.ar/genneia-presento-su-proyecto-de-baterias-en-ingeniero-maschwitz-en-medio-de-la-preocupacion-vecinal/",
+        "https://www.zonanortediario.com.ar/26/11/2026/escobar-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-de-genneia-en-maschwitz/"
+      ],
+      "source_count": 4,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "bomberos-savio-subsidio-jornada-solidaria-2026.html",
+      "title": "Bomberos de Maquinista Savio recibieron un subsidio para avanzar con el cerramiento del destacamento",
+      "deck": "La entrega se realizó durante la cuarta Jornada Solidaria municipal. Los reportes posteriores señalaron que el aporte permitirá continuar una obra en el predio cedido por el Municipio, pero no precisaron el monto.",
+      "locality": "Maquinista Savio",
+      "category": "Instituciones y comunidad",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://noticiasgba.com.ar/escobar-mas-de-350-vecinos-renovaron-12-escuelas-clubes-y-centros-comunitarios-en-una-jornada-solidaria/",
+        "https://sexta.com.ar/buenos-aires/mas-de-350-vecinos-trabajaron-en-una-jornada-solidaria-en-escobar-para-mejorar-espacios-comunitarios",
+        "https://www.escobar.gob.ar/ya-esta-abierta-la-inscripcion-para-la-cuarta-edicion-de-las-jornadas-solidarias/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "centro-papa-francisco-egreso-tratamiento-2026.html",
+      "title": "El Centro Papa Francisco entregó diplomas a personas que completaron el tratamiento por adicciones",
+      "deck": "El acto de egreso se realizó en Belén de Escobar con acompañamiento de familias y equipos interdisciplinarios. El Municipio informa que la admisión al Hospital de Día es sin turno previo.",
+      "locality": "Belén de Escobar",
+      "category": "Salud y comunidad",
+      "published_at": "2026-11-30T15:30:00-03:00",
+      "published_label": "30/11/2026 15:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/pacientes-del-centro-papa-francisco-recibieron-sus-diplomas-tras-completar-el-tratamiento-por-adicciones",
+        "https://www.escobar.gob.ar/municipio/cartilla-de-salud-mental-y-adicciones/",
+        "https://www.escobar.gob.ar/noticias/terapias-grupales-una-linea-de-urgencias-y-un-centro-especializado-com/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "colegio-cereijo-118-egresados.html",
+      "title": "El Colegio Cereijo despidió a 118 egresados y distinguió a 20 estudiantes",
+      "deck": "La ceremonia cerró el ciclo lectivo 2026 en la institución preuniversitaria de la UBA, ubicada en Cervantes 635, Belén de Escobar. También se homenajeó a Ramón Antonio Cereijo, a 30 años de su fallecimiento.",
+      "locality": "Belén de Escobar",
+      "category": "Educación",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://alternativaenpapel.com.ar/2026/11/27/el-colegio-cereijo-despidio-a-118-egresados-en-el-cierre-del-ciclo-lectivo-2026/",
+        "https://eldiariodeescobar.com.ar/article/el-colegio-cereijo-celebro-el-egreso-de-118-estudiantes-y-reconocio-a-sus-alumnos-destacados",
+        "https://www.colegioubaescobar.gob.ar/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "colonia-adultos-mayores-loma-verde-2027.html",
+      "title": "El Club Italiano de Loma Verde será sede de la Colonia de Verano para adultos mayores",
+      "deck": "La propuesta municipal funcionará de 9 a 12 en el club ubicado en Los Italianos y La Escondida. La inscripción se realizará de manera presencial en cualquiera de las sedes deportivas municipales.",
+      "locality": "Loma Verde",
+      "category": "Comunidad y adultos mayores",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
+        "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "colonia-integrada-matheu-2027.html",
+      "title": "Matheu será sede de la Colonia Integrada para personas con discapacidad mayores de 14 años",
+      "deck": "La propuesta funcionará en el Club de Amigos YMCAHUASI, en España 177. La inscripción se realizará de manera presencial en el Polideportivo Luis Monti, en Belén de Escobar.",
+      "locality": "Matheu",
+      "category": "Inclusión y deportes",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
+        "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "colonia-verano-maquinista-savio-2027.html",
+      "title": "La Colonia de Verano 2027 también llegará a Maquinista Savio",
+      "deck": "El Municipio anunció actividades gratuitas en todos los polideportivos. La inscripción general para chicos y adolescentes estará abierta hasta el 4 de diciembre, con preinscripción digital y confirmación presencial.",
+      "locality": "Maquinista Savio",
+      "category": "Deportes y servicios",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://www.escobar.gob.ar/el-municipio-renovo-la-pileta-climatizada-del-polideportivo-de-maquinista-savio/",
+        "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
+        "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "ecosan-planta-modular-loma-verde-180-empleos-2026.html",
+      "title": "Ecosan desarrolla construcción modular en Loma Verde con más de 180 trabajadores",
+      "deck": "La firma fabrica soluciones constructivas industrializadas para proyectos residenciales y comerciales. No se difundió cuántos de sus trabajadores viven específicamente en Loma Verde ni una cifra de inversión asociada a la planta.",
+      "locality": "Loma Verde",
+      "category": "Industria y empleo",
+      "published_at": "2026-11-30T17:00:00-03:00",
+      "published_label": "30/11/2026 17:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://alternativaenpapel.com.ar/2026/11/13/sujarchuk-y-katopodis-recorrieron-obras-clave-en-escobar-pavimentacion-feria-de-la-familia-y-construccion-modular/",
+        "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
+        "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": true
+    },
+    {
+      "path": "eest4-garin-sorteo-vacantes-2027.html",
+      "title": "La Técnica 4 de Garín abrió la inscripción al sorteo de vacantes para 2027",
+      "deck": "Las familias podrán completar el formulario hasta el 10 de diciembre a las 18. La institución informó que el sorteo se realizará el 12 de diciembre con las últimas tres cifras del DNI.",
+      "locality": "Garín",
+      "category": "Educación",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/la-escuela-tecnica-n4-de-garin-abrio-la-inscripcion-para-el-sorteo-de-vacantes-de-primer-ano",
+        "https://forms.gle/RLwgdZFmC84jXQyHA",
+        "https://forms.gle/jDPR3CLPHB9MhQbE7"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "escobar-huella-belen-2026.html",
+      "title": "Escobar Huella tendrá una jornada de adopción y tenencia responsable en Belén",
+      "deck": "La actividad fue anunciada para el miércoles 2 de diciembre desde el mediodía, en Tapia de Cruz y Colón. La convocatoria incluye adopción responsable, identificación de mascotas y orientación sobre normas locales.",
+      "locality": "Belén de Escobar",
+      "category": "Comunidad y bienestar animal",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/se-viene-escobar-huella-una-jornada-al-aire-libre-con-adopcion-responsable-juegos-y-actividades-para-mascotas"
+      ],
+      "source_count": 1,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "escobar-vuela-2026-balance-solidario.html",
+      "title": "Escobar Vuela reunió a miles en Belén y dejó cifras distintas sobre la colecta solidaria",
+      "deck": "La tercera edición del festival aeronáutico se realizó el 29 de noviembre en el aeródromo. Dos medios informaron más de 40.000 asistentes; las estimaciones de alimentos recolectados difieren entre más de 20 y más de 30 toneladas.",
+      "locality": "Belén de Escobar",
+      "category": "Cultura, turismo y economía local",
+      "published_at": "2026-12-01T13:02:00-03:00",
+      "published_label": "01/12/2026 13:02 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://accesonorte.ar/escobar-vuela-convoco-a-mas-de-40-mil-personas-y-reunio-30-toneladas-de-alimentos-en-su-tercera-edicion/",
+        "https://eldiadeescobar.com.ar/escobar-vuela-2026-volvio-a-deslumbrar-al-publico-con-un-show-sorprendente/",
+        "https://www.zonanortediario.com.ar/30/11/2026/mas-de-40-mil-personas-disfrutaron-del-festival-aeronautico-escobar-vuela/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "expo-tecnica-4-garin-robotica-programacion-2026.html",
+      "title": "La Técnica 4 de Garín expuso proyectos de programación, redes y robótica",
+      "deck": "La muestra anual del 26 de noviembre reunió trabajos de estudiantes en software, videojuegos, aplicaciones, hardware y reparación de equipos. Exalumnos organizaron un torneo interno de robótica.",
+      "locality": "Garín",
+      "category": "Educación y tecnología",
+      "published_at": "2026-11-30T15:30:00-03:00",
+      "published_label": "30/11/2026 15:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/la-escuela-tecnica-n4-realizo-su-expo-anual-con-robotica-programacion-y-desarrollo-de-videojuegos",
+        "https://sonde.ar/articulo/la-escuela-tecnica-n4-realizo-su-expo-anual-con-robotica-programacion-y-desarrol-30224"
+      ],
+      "source_count": 2,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "extremas-nueva-sucursal-belen-escobar-2026.html",
+      "title": "Extremas abrió una segunda sucursal en Escobar: el nuevo local está en Belén",
+      "deck": "La cadena inauguró el 25 de noviembre un local de 100 metros cuadrados en Rivadavia y Spadaccini, frente a la terminal de ómnibus. La firma ya tenía una sucursal en Garín; no se difundieron datos de inversión ni de empleo para esta apertura.",
+      "locality": "Belén de Escobar",
+      "category": "Comercio y empresas",
+      "published_at": "2026-12-01T11:00:00-03:00",
+      "published_label": "01/12/2026 11:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiadeescobar.com.ar/combo-de-hamburguesa-a-5-000-extremas-inauguro-un-nuevo-local-en-escobar/",
+        "https://extremas.com.ar/sucursales.php"
+      ],
+      "source_count": 2,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": true
+    },
+    {
+      "path": "feria-familia-savio-346-puestos-2026.html",
+      "title": "La Feria de la Familia proyecta 346 puestos nuevos para Maquinista Savio",
+      "deck": "La ampliación contempla puestos comerciales, sanitarios accesibles, nuevos accesos, iluminación y espacios recreativos. La cifra de casi 700 familias corresponde al conjunto de trabajadores de la feria, no a nuevos empleos confirmados.",
+      "locality": "Maquinista Savio",
+      "category": "Economía popular y comercio",
+      "published_at": "2026-11-30T17:00:00-03:00",
+      "published_label": "30/11/2026 17:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
+        "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
+        "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": true
+    },
+    {
+      "path": "finde-gastronomico-117-locales-escobar-2026.html",
+      "title": "El registro municipal del Finde Gastronómico contabilizó 117 locales adheridos",
+      "deck": "El evento se desarrolló del 19 al 23 de noviembre. El registro municipal consultado el 30 de noviembre mostraba 117 locales adheridos y seis localidades con datos desagregados.",
+      "locality": "Partido de Escobar",
+      "category": "Comercio y economía local",
+      "published_at": "2026-11-30T17:00:00-03:00",
+      "published_label": "30/11/2026 17:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/escobar-se-prepara-para-cinco-dias-de-gastronomia-promociones-y-shows-gratuitos",
+        "https://www.escobar.gob.ar/findegastronomico/",
+        "https://www.escobar.gob.ar/noticias/el-finde-gastronomico-de-escobar-suma-shows-musicales-gratuitos/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "genia-ia-soberana-escobar-piloto-2026.html",
+      "title": "Escobar anunció un piloto de inteligencia artificial con infraestructura municipal propia",
+      "deck": "Medios locales informaron la presentación de GenIA – IA Soberana en el Polo FlyTech. La prueba se desarrollaría entre diciembre de 2026 y febrero de 2027, aunque todavía no se localizaron documentos técnicos ni un presupuesto público del proyecto.",
+      "locality": "Partido de Escobar",
+      "category": "Innovación pública y tecnología",
+      "published_at": "2026-12-01T13:56:00-03:00",
+      "published_label": "01/12/2026 13:56 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://diariobonaerense.com.ar/contenido/7796/escobar-pondra-en-marcha-una-prueba-piloto-de-inteligencia-artificial-con-infrae",
+        "https://www.smnoticias.com/noticias/292018",
+        "https://www.zonanortediario.com.ar/30/11/2026/escobar-implementara-inteligencia-artificial-con-infraestructura-propia-para-mejorar-los-servicios-municipales/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "hospital-bicentenario-garin-sala-formacion.html",
+      "title": "El Hospital del Bicentenario abrió una sala de formación para profesionales de Garín",
+      "deck": "La Cooperadora aportó cerca de $12 millones. El espacio, nombrado en homenaje al cardiólogo Enrique Jorge Testa, se destinará a docencia médica, investigación y reuniones de equipos.",
+      "locality": "Garín",
+      "category": "Salud",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://alternativaenpapel.com.ar/2026/11/26/el-hospital-de-garin-inauguro-un-espacio-de-formacion-con-12-millones-aportados-por-su-cooperadora/",
+        "https://eldiariodeescobar.com.ar/article/el-hospital-del-bicentenario-de-garin-inauguro-una-sala-de-formacion-para-profesionales-de-la-salud",
+        "https://informenorte.com.ar/garin-hospital-bicentenario-inversion/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "hospital-erill-ateneo-bioetica-belen-2026.html",
+      "title": "El Hospital Erill realizó un ateneo sobre decisiones clínicas complejas y bioética",
+      "deck": "El encuentro del Servicio de Terapia Intensiva incluyó el análisis de casos clínicos, la presentación de una guía institucional y una propuesta para impulsar un Comité de Bioética Hospitalaria.",
+      "locality": "Belén de Escobar",
+      "category": "Salud e instituciones",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/el-hospital-erill-realizo-un-ateneo-multidisciplinario-sobre-adecuacion-del-esfuerzo-terapeutico"
+      ],
+      "source_count": 1,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "interceptado-revolver-maquinista-savio-noviembre-2026.html",
+      "title": "Maquinista Savio: reportaron un procedimiento policial con un revólver calibre 32",
+      "deck": "El procedimiento habría ocurrido en la madrugada del 25 de noviembre en la zona de El Ruiseñor y Las Dalias. El reporte periodístico indicó que se secuestró un arma y municiones.",
+      "locality": "Maquinista Savio",
+      "category": "Seguridad y justicia",
+      "published_at": "2026-11-30T15:30:00-03:00",
+      "published_label": "30/11/2026 15:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/interceptaron-a-un-hombre-armado-con-un-revolver-calibre-32-en-maquinista-savio",
+        "https://www.escobar.gob.ar/municipio/telefonos-utiles/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "jornada-discapacidad-belen-escobar-2026.html",
+      "title": "Belén será sede de una jornada deportiva y cultural por el Día de las Personas con Discapacidad",
+      "deck": "El encuentro se realizará el jueves 3 de diciembre desde las 16 en el Playón y Anfiteatro de Colón y Ameghino. La convocatoria reúne al Municipio, el Consejo Local para Personas con Discapacidad y CEDAR.",
+      "locality": "Belén de Escobar",
+      "category": "Comunidad e inclusión",
+      "published_at": "2026-11-30T15:30:00-03:00",
+      "published_label": "30/11/2026 15:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/escobar-conmemorara-el-dia-internacional-de-las-personas-con-discapacidad-con-una-jornada-deportiva-y-cultural"
+      ],
+      "source_count": 1,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "jornadas-solidarias-escobar-12-espacios-2026.html",
+      "title": "Más de 350 vecinos participaron de las Jornadas Solidarias en cinco localidades",
+      "deck": "La crónica posterior informó intervenciones en 12 puntos de Belén, Garín, Ingeniero Maschwitz, Matheu y Maquinista Savio. El anuncio municipal previo había enumerado 13 espacios, una diferencia que no quedó explicada.",
+      "locality": "Partido de Escobar",
+      "category": "Comunidad e instituciones",
+      "published_at": "2026-12-01T11:00:00-03:00",
+      "published_label": "01/12/2026 11:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://escobaradiario.com.ar/gestion-publica/vecinos-se-unieron-para-transformar-espacios-comunitarios-de-sus-barrios/",
+        "https://www.escobar.gob.ar/noticias/ya-esta-abierta-la-inscripcion-para-la-cuarta-edicion-de-las-jornadas-/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "licitacion-cancha-atletismo-polideportivo-maschwitz-74-2026.html",
+      "title": "Maschwitz: licitan por $793 millones una cancha de fútbol y una pista de atletismo",
+      "deck": "La Licitación Pública 74/2026 fija la apertura de ofertas para el 4 de diciembre. El presupuesto oficial incluye IVA y no representa todavía un precio adjudicado ni una obra iniciada.",
+      "locality": "Ingeniero Maschwitz",
+      "category": "Obras públicas y transparencia",
+      "published_at": "2026-12-01T13:56:00-03:00",
+      "published_label": "01/12/2026 13:56 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://boletinoficial.gba.gob.ar/secciones/14517/ver#page=69",
+        "https://dequesetrata.org/boletin-oficial/dfa896d2-f7d3-4d10-94dd-a14802172ffb"
+      ],
+      "source_count": 2,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "licitacion-polideportivo-maschwitz-66-2026.html",
+      "title": "Maschwitz: el Municipio convocó una licitación para poner en valor el polideportivo",
+      "deck": "El presupuesto oficial asciende a $578.102.033,60. El llamado fijó la apertura de ofertas para el 30 de noviembre a las 12; no se localizó un acta pública que confirme el resultado.",
+      "locality": "Ingeniero Maschwitz",
+      "category": "Obras públicas y transparencia",
+      "published_at": "2026-11-30T15:30:00-03:00",
+      "published_label": "30/11/2026 15:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://boletinoficial.gba.gob.ar/secciones/14505/ver",
+        "https://indicadores.ar/contrataciones/llamados/aviso/municipalidad-de-escobar-licitacion-publica-n-66-2026-93cb10"
+      ],
+      "source_count": 2,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "loma-verde-nuevos-centros-comerciales.html",
+      "title": "Loma Verde suma nuevos polos comerciales: QUO abrió y otros dos avanzan",
+      "deck": "Tres desarrollos concentran actividad sobre el corredor de Panamericana. QUO abrió el 24 de noviembre; Paseo Loma Verde proyecta su apertura para el 15 de diciembre y Paseo del Haras continúa en obra.",
+      "locality": "Loma Verde",
+      "category": "Economía y empresas",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://es.linkedin.com/posts/ecosan-argentina_quolomaverde-escobar-gastronomia-activity-7423048086672822272-FU1Y",
+        "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
+        "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": true
+    },
+    {
+      "path": "maschwitz-country-robo-segundo-detenido-2026.html",
+      "title": "Ingeniero Maschwitz: la investigación por el robo en un country sumó un segundo detenido",
+      "deck": "La causa se inició por un asalto ocurrido el 9 de septiembre en Maschwitz Privado. Un segundo sospechoso fue detenido el 19 de noviembre y la investigación continúa bajo intervención judicial.",
+      "locality": "Ingeniero Maschwitz",
+      "category": "Seguridad y justicia",
+      "published_at": "2026-11-30T16:30:00-03:00",
+      "published_label": "30/11/2026 16:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiadeescobar.com.ar/arrestan-a-un-empresario-por-organizar-un-robo-en-un-country-de-maschwitz/",
+        "https://eldiadeescobar.com.ar/detienen-al-novio-de-una-mujer-policia-por-el-robo-en-un-country-de-maschwitz/",
+        "https://www.infobae.com/sociedad/policiales/2026/11/29/una-casa-alquilada-una-ram-y-una-novia-policia-el-sofisticado-plan-de-la-banda-del-country-para-robar-una-casa-en-ingeniero-maschwitz/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "presupuesto-2027-escobar-aprobado.html",
+      "title": "El Concejo aprobó el Presupuesto 2027 por $410.000 millones",
+      "deck": "El HCD informó que el 64,8% de los recursos será de origen municipal y el 35,2% provincial. Infraestructura, salud y seguridad concentrarán el 68,8% del total. La aprobación fue unánime, aunque durante el debate se plantearon pedidos de mayor control del gasto.",
+      "locality": "Partido de Escobar",
+      "category": "sede legislativa en Belén de Escobar · Política e instituciones",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://hcdescobar.gob.ar/se-aprobo-la-ordenananza-fiscal-y-tributaria-junto-al-presupuesto-municipal-de-2027/",
+        "https://semanario-regional.com.ar/gianfrancesco-explico-por-que-la-libertad-avanza-acompano-el-presupuesto-2027-y-cuestiono-el-manejo-del-gasto/",
+        "https://semanario-regional.com.ar/rehl-el-80-del-presupuesto-esta-destinado-a-las-prioridades-de-la-gestion/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "proyecto-comisaria-mujer-maquinista-savio-2026.html",
+      "title": "Maquinista Savio: proyectan una nueva Comisaría de la Mujer y la Familia",
+      "deck": "El anuncio fue atribuido a la Secretaría de Seguridad durante una jornada por el 25N en el espacio Conecta. No se informó fecha de apertura ni sede.",
+      "locality": "Maquinista Savio",
+      "category": "Seguridad y políticas de género",
+      "published_at": "2026-11-30T15:30:00-03:00",
+      "published_label": "30/11/2026 15:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/proyectan-junto-a-la-provincia-crear-una-nueva-comisaria-de-la-mujer-y-la-familia-en-maquinista-savio",
+        "https://www.escobar.gob.ar/municipio/telefonos-utiles/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "raices-provincianas-garin-2026.html",
+      "title": "Raíces Provincianas volverá a Garín del 4 al 6 de diciembre",
+      "deck": "El festival se realizará desde el mediodía en Colectora Oeste y 2 de Abril. La grilla anunciada incluye a Juanjo Abregú, Bruno Arias y Raly Barrionuevo.",
+      "locality": "Garín",
+      "category": "Cultura y comunidad",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/llega-una-nueva-edicin-de-races-provincianas-a-garn-con-shows-de-raly-barrionuevo-bruno-arias-y-juanjo-abreg",
+        "https://www.quepasaweb.com.ar/raly-barrionuevo-bruno-arias-y-juanjo-abregu-se-presentaran-en-el-festival-raices-provincianas-en-escobar-szn2/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "ramal-506-parque-industrial-loma-verde-empleo-2026.html",
+      "title": "La línea 506 incorporó un ramal hacia el Parque Industrial de Loma Verde",
+      "deck": "El nuevo recorrido comenzó a funcionar el 9 de noviembre, según la información municipal sobre el centro logístico y el detalle horario publicado por La Palabra de Matheu el 17 de noviembre.",
+      "locality": "Loma Verde",
+      "category": "Transporte y actividad productiva",
+      "published_at": "2026-11-30T17:00:00-03:00",
+      "published_label": "30/11/2026 17:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://lapalabradematheu.com.ar/ya-funciona-un-nuevo-ramal-de-la-linea-506-hacia-mercado-libre-y-el-parque-industrial-de-loma-verde/",
+        "https://www.escobar.gob.ar/noticias/mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola/",
+        "https://www.smnoticias.com/noticias/291047"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": true
+    },
+    {
+      "path": "red-gas-maschwitz-300-viviendas.html",
+      "title": "Doña Justa: terminó la ampliación de gas y 300 viviendas podrán conectarse",
+      "deck": "La obra incorporó 7.404 metros de cañería y demandó $215 millones. La finalización fue anunciada el 26 de noviembre en Ingeniero Maschwitz.",
+      "locality": "Ingeniero Maschwitz",
+      "category": "Obras y servicios",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://alternativaenpapel.com.ar/2026/11/26/escobar-completo-con-fondos-propios-la-red-de-gas-en-ingeniero-maschwitz-que-nacion-habia-dejado-paralizada/",
+        "https://eldiariodeescobar.com.ar/article/termino-la-ampliacion-de-la-red-de-gas-en-ingeniero-maschwitz-y-300-viviendas-podran-conectarse",
+        "https://semanario-regional.com.ar/maschwitz-el-municipio-invirtio-215-millones-para-completar-la-red-de-gas-que-habia-quedado-paralizada/"
+      ],
+      "source_count": 3,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
+      "title": "Empresas y comercios de Escobar pueden sumarse a la Red Sostenible hasta el 30 de diciembre",
+      "deck": "La Municipalidad abrió la inscripción el 10 de noviembre. Para participar se requiere pertenecer al distrito, completar una capacitación virtual y trabajar activamente en sostenibilidad.",
+      "locality": "Partido de Escobar",
+      "category": "Empresas y sostenibilidad",
+      "published_at": "2026-11-30T17:00:00-03:00",
+      "published_label": "30/11/2026 17:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://www.escobar.gob.ar/noticias/escobar-abrio-la-convocatoria-para-que-empresas-y-comercios-midan-redu/"
+      ],
+      "source_count": 1,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": true
+    },
+    {
+      "path": "ronda-negocios-277-empresas-maschwitz-2026.html",
+      "title": "Una ronda de negocios en Maschwitz reunió a 277 empresas y entidades",
+      "deck": "El encuentro multisectorial convocó a más de 350 personas y representantes de 33 ramas productivas. 72 inscriptos pertenecían a Escobar, que fue el distrito con mayor participación.",
+      "locality": "Ingeniero Maschwitz",
+      "category": "Economía y empresas",
+      "published_at": "2026-11-30T15:30:00-03:00",
+      "published_label": "30/11/2026 15:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
+        "https://eldiariodeescobar.com.ar/article/escobar-fue-sede-de-una-ronda-de-negocios-con-277-empresas-inscriptas-de-toda-la-provincia",
+        "https://www.sonde.ar/articulo/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multise-28380"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": true
+    },
+    {
+      "path": "taekwondo-maschwitz-66-medallas-panamericano-2026.html",
+      "title": "La delegación de taekwondo de Ingeniero Maschwitz obtuvo 66 medallas en el Panamericano",
+      "deck": "Más de 40 competidores de la sede local sumaron 28 medallas de oro, 22 de plata y 16 de bronce en el certamen disputado en Mendoza, con representantes de 11 países.",
+      "locality": "Ingeniero Maschwitz",
+      "category": "Deportes",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/la-escuela-de-taekwondo-de-ingeniero-maschwitz-gano-66-medallas-en-el-panamericano-de-mendoza",
+        "https://www.radiodeportesescobar.com/panamericano-de-taekwondo-ata-66-medallas-para-la-delegacion-de-maschwitz/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "tecnicatura-ciencia-datos-ia-escobar-2027.html",
+      "title": "Abrió la preinscripción a la Tecnicatura en Ciencia de Datos e IA para 2027",
+      "deck": "La carrera del Instituto Superior Municipal Julieta Lanteri dura tres años, es presencial y arancelada. El portal oficial informa cursada de lunes a viernes de 18 a 22 en el Colegio del Faro y título de validez nacional.",
+      "locality": "Partido de Escobar",
+      "category": "Educación y tecnología",
+      "published_at": "2026-12-01T11:00:00-03:00",
+      "published_label": "01/12/2026 11:00 ART",
+      "event_date": null,
+      "source_urls": [
+        "https://escobar360.escobar.gob.ar/servicio.aspx?identificador=CienciadeDatos2027",
+        "https://escobaradiario.com.ar/gestion-publica/ciencia-de-datos-e-ia-en-escobar-abrio-la-preinscripcion-a-la-carrera-del-futuro/"
+      ],
+      "source_count": 2,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    }
+  ],
+  "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad."
+}
