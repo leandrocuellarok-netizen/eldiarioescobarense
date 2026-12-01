@@ -21,12 +21,35 @@
 <header class="wrap">
   <div class="masthead"><div class="edition">Edición del día · 1 de diciembre de 2026</div><a class="brand" href="../index.html">La Gaceta de Escobar</a><p class="motto">Noticias · Comunidad · República</p><div class="rule"></div></div>
   <nav class="site-nav"><a href="../index.html">Portada</a><a href="index.html">Archivo</a></nav>
-  <div class="editionline"><span>36 notas publicadas</span><span>Última actualización 13:56 · Hora argentina</span><span>Partido de Escobar</span></div>
+  <div class="editionline"><span>36 notas publicadas</span><span>Archivo revisado 15:58 · Hora argentina</span><span>Partido de Escobar</span></div>
 </header>
-<main class="wrap archive">
+<main class="wrap archive" id="archive-results">
   <p class="kicker">Archivo de la edición</p>
   <h1>Las noticias de Escobar, localidad por localidad</h1>
-  <p class="archive-intro">El archivo reúne 36 notas originales: 30 incorporadas en cinco ediciones del 30 de noviembre y seis nuevas en la edición del 1 de diciembre. Esta actualización suma una noticia sobre el piloto municipal GenIA – IA Soberana y otra sobre la Licitación Pública 74/2026 para el Polideportivo de Ingeniero Maschwitz, además de las cuatro notas incorporadas durante la mañana. Las notas conservan sus URLs permanentes; la portada muestra titulares y bajadas breves, sin reproducir los artículos completos.</p>
+  <p class="archive-intro">El archivo reúne 36 notas originales: 30 incorporadas en cinco ediciones del 30 de noviembre y seis nuevas en la edición del 1 de diciembre. Las notas conservan sus URLs permanentes; la portada muestra titulares y bajadas breves, sin reproducir los artículos completos. Ahora podés buscar por palabras, filtrar por localidad y categoría, y consultar cuántas notas coinciden con cada selección.</p>
+
+  <section class="archive-tools" aria-label="Buscar y filtrar noticias">
+    <div class="archive-field">
+      <label for="archive-search">Buscar en titulares y bajadas</label>
+      <input id="archive-search" type="search" placeholder="Ej.: empleo, obras, cultura…" autocomplete="off" aria-controls="archive-results">
+    </div>
+    <div class="archive-field">
+      <label for="archive-locality">Localidad</label>
+      <select id="archive-locality" aria-controls="archive-results">
+        <option value="">Todas las localidades</option>
+      </select>
+    </div>
+    <div class="archive-field">
+      <label for="archive-category">Categoría</label>
+      <select id="archive-category" aria-controls="archive-results">
+        <option value="">Todas las categorías</option>
+      </select>
+    </div>
+    <button type="button" id="archive-clear">Limpiar filtros</button>
+    <p class="archive-count" id="archive-count" role="status" aria-live="polite">36 notas en el archivo.</p>
+  </section>
+  <p class="archive-empty" id="archive-empty" hidden>No hay notas que coincidan. Probá con otra palabra o limpiá los filtros.</p>
+
 
   <section class="archive-group"><h2>Partido de Escobar</h2>
     <article class="archive-item"><div class="tag">Innovación pública y tecnología<br>13:56 · 1 dic 2026</div><div><h3><a href="genia-ia-soberana-escobar-piloto-2026.html">Escobar anunció un piloto de inteligencia artificial con infraestructura municipal propia</a></h3><p>Medios locales informaron la presentación de GenIA – IA Soberana en el Polo FlyTech. La prueba se desarrollaría entre diciembre de 2026 y febrero de 2027; no se localizaron documentos técnicos ni presupuesto público.</p><a href="genia-ia-soberana-escobar-piloto-2026.html">Leer nota completa</a></div></article>
@@ -92,5 +115,95 @@
   <div class="backline"><a href="../index.html">← Volver a la portada</a></div>
 </main>
 <footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gaceta de Escobar</a><p>Información local con fuentes, atribución y contexto.</p></div></footer>
+
+<script>
+(() => {
+  const groups = Array.from(document.querySelectorAll(".archive-group"));
+  const search = document.getElementById("archive-search");
+  const locality = document.getElementById("archive-locality");
+  const category = document.getElementById("archive-category");
+  const clear = document.getElementById("archive-clear");
+  const count = document.getElementById("archive-count");
+  const empty = document.getElementById("archive-empty");
+  if (!groups.length || !search || !locality || !category || !clear || !count || !empty) return;
+
+  const normalize = value => (value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+
+  const records = [];
+  const localities = new Set();
+  const categories = new Set();
+
+  groups.forEach(group => {
+    const place = (group.querySelector("h2")?.textContent || "Sin localidad").trim();
+    const cards = Array.from(group.querySelectorAll(".archive-item"));
+    if (cards.length) localities.add(place);
+    cards.forEach(card => {
+      const tag = card.querySelector(".tag");
+      const categoryName = (tag?.innerText || tag?.textContent || "Sin categoría").split("\n")[0].trim();
+      const searchable = normalize([
+        place,
+        categoryName,
+        card.querySelector("h3")?.innerText || "",
+        card.querySelector("p")?.innerText || ""
+      ].join(" "));
+      categories.add(categoryName);
+      records.push({card, group, place, categoryName, searchable});
+    });
+  });
+
+  Array.from(localities).sort((a,b) => a.localeCompare(b,"es")).forEach(place => {
+    const option = document.createElement("option");
+    option.value = place;
+    option.textContent = place;
+    locality.appendChild(option);
+  });
+  Array.from(categories).sort((a,b) => a.localeCompare(b,"es")).forEach(name => {
+    const option = document.createElement("option");
+    option.value = name;
+    option.textContent = name;
+    category.appendChild(option);
+  });
+
+  const applyFilters = () => {
+    const term = normalize(search.value);
+    const selectedPlace = locality.value;
+    const selectedCategory = category.value;
+    let visible = 0;
+
+    records.forEach(record => {
+      const matches = (!term || record.searchable.includes(term))
+        && (!selectedPlace || record.place === selectedPlace)
+        && (!selectedCategory || record.categoryName === selectedCategory);
+      record.card.hidden = !matches;
+      if (matches) visible += 1;
+    });
+
+    groups.forEach(group => {
+      group.hidden = !group.querySelector(".archive-item:not([hidden])");
+    });
+
+    count.textContent = visible + (visible === 1 ? " nota coincide con los filtros." : " notas coinciden con los filtros.");
+    empty.hidden = visible !== 0;
+  };
+
+  search.addEventListener("input", applyFilters);
+  locality.addEventListener("change", applyFilters);
+  category.addEventListener("change", applyFilters);
+  clear.addEventListener("click", () => {
+    search.value = "";
+    locality.value = "";
+    category.value = "";
+    applyFilters();
+    search.focus();
+  });
+
+  applyFilters();
+})();
+</script>
+
 </body>
 </html>
