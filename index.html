@@ -47,6 +47,12 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 @media(max-width:800px){.editorial-dashboard .dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.editorial-dashboard .dashboard-localities{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.editorial-dashboard .dashboard-stats{grid-template-columns:1fr}.editorial-dashboard .dashboard-localities{grid-template-columns:1fr}}
 
+
+.editorial-dashboard .dashboard-categories{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px}
+.editorial-dashboard .dashboard-category{border:1px solid var(--line);padding:5px 8px;background:rgba(255,255,255,.16);font:11px 'Oswald',sans-serif;color:var(--muted)}
+.editorial-dashboard .dashboard-category-heading{font:700 11px 'Oswald',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.editorial-dashboard .dashboard-latest a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
 </style>
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="La Gaceta de Escobar">
@@ -112,14 +118,25 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
    card.append(el("small","",item.business_coverage?"Cobertura empresarial registrada":"Brecha empresarial"));
    localities.append(card);
   }
-  const latest=el("p","dashboard-latest",data.latest_publication
-   ?"Última publicación: "+data.latest_publication.title+" · "+data.latest_publication.locality+" · "+data.latest_publication.label
-   :"No hay fecha de publicación identificable en las fichas.");
+  const latest=el("p","dashboard-latest","");
+  if(data.latest_publication){
+   latest.append(document.createTextNode("Última publicación: "));
+   const latestLink=el("a","",data.latest_publication.title);
+   latestLink.href="noticias/"+data.latest_publication.path;
+   latest.append(latestLink,document.createTextNode(" · "+data.latest_publication.locality+" · "+data.latest_publication.label));
+  }else{
+   latest.textContent="No hay fecha de publicación identificable en las fichas.";
+  }
   const gaps=el("p","dashboard-gaps",data.business_gaps.length
    ?"Brechas empresariales: "+data.business_gaps.join(" · ")
    :"Las siete localidades tienen al menos una nota empresarial con fuente enlazada.");
+  const categories=el("div","dashboard-categories","");
+  categories.append(el("span","dashboard-category-heading","Categorías"));
+  for(const item of data.by_category.slice(0,6)){
+   categories.append(el("span","dashboard-category",item.name+" · "+String(item.count)));
+  }
   panel.className="";
-  panel.replaceChildren(stats,localities,latest,gaps);
+  panel.replaceChildren(stats,localities,latest,gaps,categories);
  }catch(error){
   panel.className="dashboard-loading";
   panel.textContent="Panel en actualización. No se muestran cifras estimadas.";
