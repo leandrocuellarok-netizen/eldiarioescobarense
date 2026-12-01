@@ -82,7 +82,7 @@ class ArticleMetadataParser(HTMLParser):
 
         if tag == "section" and "sources" in classes:
             self.in_sources = True
-        elif tag == "div" and "editorial-note" in classes:
+        if "editorial-note" in classes:
             self.evidence_note_present = True
 
         if tag == "a" and self.in_sources:
