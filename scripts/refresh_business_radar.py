@@ -333,7 +333,7 @@ def render_home_section(data) -> str:
     return (
         START_MARKER + '\n'
         '<section class="section" id="radar-empresarial"><div class="section-title"><h2>Radar empresarial por localidad</h2>'
-        '<span>Monitoreo web · cada cinco horas</span></div>'
+        '<span>Monitoreo web · cada hora</span></div>'
         '<p>Selección automatizada de publicaciones públicas sobre empresas, pymes, comercios e industria. Cada ficha enlaza a la fuente original; no reproduce el artículo completo.</p>'
         '<div class="newsgrid">' + ''.join(cards) + '</div>'
         '<p class="archive-link"><a href="radar-empresarial/">Ver radar empresarial completo</a> · Última consulta: ' + esc(checked) + ' · <a href="DATA/ESCOBAR/radar-empresarial.json">Datos y trazabilidad</a></p>'
