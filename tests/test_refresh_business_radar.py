@@ -93,6 +93,7 @@ class RadarTests(unittest.TestCase):
             self.assertIn(loc["name"], rendered)
         self.assertNotIn("<script>alert(1)</script>", rendered)
         self.assertEqual(rendered.count("<article class="), 7)
+        self.assertIn("Monitoreo web · cada hora", rendered)
 
 
 if __name__ == "__main__":
