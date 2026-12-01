@@ -158,7 +158,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
     const link=el("a","",item.title);
     link.href="noticias/"+item.path;
     entry.append(link);
-    entry.append(el("p","dashboard-queue-meta",String(item.locality)+" · "+String(item.published_label||"Fecha no identificada")+" · "+String(item.source_count)+" fuente(s)+"+" · "+String(item.record_status)));
+    entry.append(el("p","dashboard-queue-meta",String(item.locality)+" · "+String(item.published_label||"Fecha no identificada")+" · "+String(item.source_count)+" fuente(s) · "+String(item.record_status)));
     entry.append(el("p","dashboard-queue-action",item.next_action||"Revisar la ficha y registrar el alcance de la evidencia."));
     queue.append(entry);
    }
