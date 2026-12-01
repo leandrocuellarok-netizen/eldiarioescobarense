@@ -164,7 +164,10 @@ def parse_article_html(content: str, filename: str) -> dict:
     if not kicker or " · " not in kicker or not title:
         raise ValueError(f"Ficha sin localidad/categoría o título: {filename}")
 
-    locality, category = (part.strip() for part in kicker.split(" · ", 1))
+    kicker_parts = [part.strip() for part in kicker.split(" · ")]
+    locality = kicker_parts[0]
+    category = kicker_parts[-1]
+    location_detail = " · ".join(kicker_parts[1:-1]) or None
     published_at, published_label = parse_publication_date(editionline or story_meta)
 
     event_match = re.search(
@@ -194,6 +197,7 @@ def parse_article_html(content: str, filename: str) -> dict:
         "title": title,
         "deck": deck,
         "locality": locality,
+        "location_detail": location_detail,
         "category": category,
         "published_at": published_at,
         "published_label": published_label,
