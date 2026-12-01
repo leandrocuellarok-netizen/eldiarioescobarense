@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 38,
-  "source_documented_count": 38,
+  "published_count": 39,
+  "source_documented_count": 39,
   "source_missing_count": 0,
-  "consultation_recorded_count": 13,
-  "source_consulted_at_count": 13,
+  "consultation_recorded_count": 14,
+  "source_consulted_at_count": 14,
   "consultation_pending_count": 25,
   "event_date_recorded_count": 2,
-  "source_publication_date_count": 36,
-  "record_quality_complete_count": 13,
+  "source_publication_date_count": 37,
+  "record_quality_complete_count": 14,
   "record_quality_pending_count": 25,
-  "evidence_note_count": 38,
+  "evidence_note_count": 39,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -27,11 +27,11 @@
   "district_article_count": 6,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "Belén: el HCD sancionó cambios de circulación y estacionamiento",
-    "locality": "Belén de Escobar",
-    "published_at": "2026-12-01T18:13:00-03:00",
-    "label": "01/12/2026 18:13 ART",
-    "path": "ordenanza-6560-circulacion-estacionamiento-belen-2026.html"
+    "title": "Matheu: el Foro Vecinal de Seguridad retomó su actividad y convoca a vecinos y comerciantes",
+    "locality": "Matheu",
+    "published_at": "2026-12-01T18:28:00-03:00",
+    "label": "01/12/2026 18:28 ART",
+    "path": "foro-seguridad-matheu-2026.html"
   },
   "by_locality": [
     {
@@ -64,8 +64,8 @@
     },
     {
       "name": "Matheu",
-      "article_count": 1,
-      "source_documented_count": 1,
+      "article_count": 2,
+      "source_documented_count": 2,
       "business_articles_with_sources": 0,
       "business_coverage": false
     },
@@ -131,6 +131,10 @@
     },
     {
       "name": "Comunidad y bienestar animal",
+      "count": 1
+    },
+    {
+      "name": "Comunidad y seguridad",
       "count": 1
     },
     {
@@ -896,6 +900,34 @@
       "business_category": false
     },
     {
+      "path": "foro-seguridad-matheu-2026.html",
+      "title": "Matheu: el Foro Vecinal de Seguridad retomó su actividad y convoca a vecinos y comerciantes",
+      "deck": "El espacio volvió a funcionar tras casi dos años sin actividad operativa. Su presidente describió siete meses de trabajo y encuentros mensuales en Conecta Matheu; su diagnóstico sobre la seguridad comercial es una declaración, no una estadística oficial.",
+      "locality": "Matheu",
+      "location_detail": null,
+      "category": "Comunidad y seguridad",
+      "published_at": "2026-12-01T18:28:00-03:00",
+      "published_label": "01/12/2026 18:28 ART",
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://eldiariodeescobar.com.ar/article/el-foro-de-seguridad-de-matheu-volvio-a-funcionar-y-reune-a-vecinos-y-autoridades"
+      ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/el-foro-de-seguridad-de-matheu-volvio-a-funcionar-y-reune-a-vecinos-y-autoridades",
+          "attribution": "El Diario de Escobar: “El Foro de Seguridad de Matheu volvió a funcionar y reúne a vecinos y autoridades”. Publicación: 17 de noviembre de 2026. Entrevista al presidente del Foro Vecinal de Seguridad de Matheu.",
+          "publication_date": "2026-11-17"
+        }
+      ],
+      "source_count": 1,
+      "source_consulted_at": "2026-12-01T18:28:00-03:00",
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
+      "business_category": false
+    },
+    {
       "path": "genia-ia-soberana-escobar-piloto-2026.html",
       "title": "Escobar anunció un piloto de inteligencia artificial con infraestructura municipal propia",
       "deck": "Medios locales informaron la presentación de GenIA – IA Soberana en el Polo FlyTech. La prueba se desarrollaría entre diciembre de 2026 y febrero de 2027, aunque todavía no se localizaron documentos técnicos ni un presupuesto público del proyecto.",
@@ -1607,5 +1639,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 38
+  "archive_group_match_count": 39
 }
