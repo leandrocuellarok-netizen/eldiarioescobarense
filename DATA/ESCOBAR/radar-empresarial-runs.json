@@ -289,6 +289,69 @@
           "error": "HTTP Error 429: Too Many Requests"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-01T15:06:55.407254+00:00",
+      "checked_at_local": "01/12/2026 12:06 ART",
+      "feeds_ok": 13,
+      "items_checked": 65,
+      "new_stories": 1,
+      "new_localities": [
+        "loma-verde"
+      ],
+      "covered_localities": [
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Belén de Escobar",
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS",
+        "Google News RSS"
+      ],
+      "rejection_counts": {
+        "enlace_editorial_no_resuelto": 37,
+        "contenido_no_empresarial_en_titular_o_bajada": 11,
+        "fuera_de_ventana_temporal": 1,
+        "mencion_territorial_no_confirmada": 2
+      },
+      "errors": [
+        {
+          "locality": "Ingeniero Maschwitz",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Ingeniero Maschwitz",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ]
     }
   ]
 }
