@@ -151,6 +151,38 @@
         "mencion_territorial_no_confirmada": 2
       },
       "errors": []
+    },
+    {
+      "checked_at": "2026-12-01T12:52:33.885247+00:00",
+      "checked_at_local": "01/12/2026 09:52 ART",
+      "feeds_ok": 13,
+      "items_checked": 67,
+      "new_stories": 1,
+      "new_localities": [
+        "loma-verde"
+      ],
+      "covered_localities": [
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Belén de Escobar",
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS",
+        "Google News RSS"
+      ],
+      "rejection_counts": {
+        "enlace_editorial_no_resuelto": 44,
+        "contenido_no_empresarial_en_titular_o_bajada": 11,
+        "fuera_de_ventana_temporal": 2,
+        "mencion_territorial_no_confirmada": 2
+      },
+      "errors": []
     }
   ]
 }
