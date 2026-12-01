@@ -898,5 +898,6 @@
       "business_category": false
     }
   ],
-  "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad."
+  "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
+  "archive_group_match_count": 36
 }
