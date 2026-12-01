@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 39,
-  "source_documented_count": 39,
+  "published_count": 40,
+  "source_documented_count": 40,
   "source_missing_count": 0,
-  "consultation_recorded_count": 14,
-  "source_consulted_at_count": 14,
+  "consultation_recorded_count": 15,
+  "source_consulted_at_count": 15,
   "consultation_pending_count": 25,
-  "event_date_recorded_count": 2,
-  "source_publication_date_count": 37,
-  "record_quality_complete_count": 14,
+  "event_date_recorded_count": 3,
+  "source_publication_date_count": 39,
+  "record_quality_complete_count": 15,
   "record_quality_pending_count": 25,
-  "evidence_note_count": 39,
+  "evidence_note_count": 40,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -27,18 +27,103 @@
   "district_article_count": 6,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "Matheu: el Foro Vecinal de Seguridad retomó su actividad y convoca a vecinos y comerciantes",
-    "locality": "Matheu",
-    "published_at": "2026-12-01T18:28:00-03:00",
-    "label": "01/12/2026 18:28 ART",
-    "path": "foro-seguridad-matheu-2026.html"
+    "title": "Vital inauguró en Belén su mayor sucursal y confirmó 150 incorporaciones locales",
+    "locality": "Belén de Escobar",
+    "published_at": "2026-12-01T18:55:00-03:00",
+    "label": "01/12/2026 18:55 ART",
+    "path": "vital-mayorista-belen-150-empleos-2026.html"
   },
+  "verification_queue_count": 25,
+  "verification_queue_limit": 8,
+  "verification_queue_omitted_count": 17,
+  "verification_queue": [
+    {
+      "path": "24-febrero-operativo-investigacion.html",
+      "title": "Dos detenidos tras allanamientos en 24 de Febrero: los datos difundidos por medios locales",
+      "locality": "24 de Febrero",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 3,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "bess-maschwitz-suspension-60-dias.html",
+      "title": "El proyecto BESS quedó en pausa: informan una suspensión de obras por 60 días",
+      "locality": "Ingeniero Maschwitz",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 4,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "colegio-cereijo-118-egresados.html",
+      "title": "El Colegio Cereijo despidió a 118 egresados y distinguió a 20 estudiantes",
+      "locality": "Belén de Escobar",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 3,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "hospital-bicentenario-garin-sala-formacion.html",
+      "title": "El Hospital del Bicentenario abrió una sala de formación para profesionales de Garín",
+      "locality": "Garín",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 3,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "loma-verde-nuevos-centros-comerciales.html",
+      "title": "Loma Verde suma nuevos polos comerciales: QUO abrió y otros dos avanzan",
+      "locality": "Loma Verde",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 3,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "presupuesto-2027-escobar-aprobado.html",
+      "title": "El Concejo aprobó el Presupuesto 2027 por $410.000 millones",
+      "locality": "Partido de Escobar",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 3,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "raices-provincianas-garin-2026.html",
+      "title": "Raíces Provincianas volverá a Garín del 4 al 6 de diciembre",
+      "locality": "Garín",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 2,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "red-gas-maschwitz-300-viviendas.html",
+      "title": "Doña Justa: terminó la ampliación de gas y 300 viviendas podrán conectarse",
+      "locality": "Ingeniero Maschwitz",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 3,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    }
+  ],
   "by_locality": [
     {
       "name": "Belén de Escobar",
-      "article_count": 8,
-      "source_documented_count": 8,
-      "business_articles_with_sources": 1,
+      "article_count": 9,
+      "source_documented_count": 9,
+      "business_articles_with_sources": 2,
       "business_coverage": true
     },
     {
@@ -94,6 +179,10 @@
       "count": 3
     },
     {
+      "name": "Comercio y empresas",
+      "count": 2
+    },
+    {
       "name": "Educación",
       "count": 2
     },
@@ -111,10 +200,6 @@
     },
     {
       "name": "Comercio y economía local",
-      "count": 1
-    },
-    {
-      "name": "Comercio y empresas",
       "count": 1
     },
     {
@@ -1636,8 +1721,42 @@
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
       "business_category": false
+    },
+    {
+      "path": "vital-mayorista-belen-150-empleos-2026.html",
+      "title": "Vital inauguró en Belén su mayor sucursal y confirmó 150 incorporaciones locales",
+      "deck": "La sucursal número 21 de la cadena funciona en la Colectora Este, a la altura del kilómetro 47,5. La empresa informó que incorporó 150 colaboradores de Escobar; el complejo reúne un salón de ventas de 12.000 metros cuadrados y un centro de distribución de 30.000.",
+      "locality": "Belén de Escobar",
+      "location_detail": null,
+      "category": "Comercio y empresas",
+      "published_at": "2026-12-01T18:55:00-03:00",
+      "published_label": "01/12/2026 18:55 ART",
+      "event_date": "2026-12-01",
+      "event_date_status": "identificada",
+      "source_urls": [
+        "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
+        "https://www.zonanortediario.com.ar/01/12/2026/vital-inauguro-en-escobar-el-supermercado-mayorista-mas-grande-de-su-cadena-con-obras-viales-y-un-nuevo-acceso/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.zonanortediario.com.ar/01/12/2026/vital-inauguro-en-escobar-el-supermercado-mayorista-mas-grande-de-su-cadena-con-obras-viales-y-un-nuevo-acceso/",
+          "attribution": "Zona Norte Diario: “Vital inauguró en Escobar el supermercado mayorista más grande de su cadena con obras viales y un nuevo acceso”. Publicación: 1 de diciembre de 2026. Informa la inauguración, las dimensiones del complejo y la confirmación empresarial de 150 colaboradores de Escobar.",
+          "publication_date": "2026-12-01"
+        },
+        {
+          "url": "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
+          "attribution": "Que Pasa Web: “Un reconocido mayorista abrió una nueva sucursal en Escobar”. Publicación: 30 de noviembre de 2026. Confirma que la sucursal ya atendía al público desde el viernes 27, su ubicación en Belén de Escobar y el acuerdo por las obras viales.",
+          "publication_date": "2026-11-30"
+        }
+      ],
+      "source_count": 2,
+      "source_consulted_at": "2026-12-01T18:55:00-03:00",
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
+      "business_category": true
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 39
+  "archive_group_match_count": 40
 }
