@@ -2,7 +2,7 @@ name: Actualizar radar empresarial de La Gaceta
 
 on:
   schedule:
-    - cron: "0 */5 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
