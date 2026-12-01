@@ -98,6 +98,35 @@ class EditorialDashboardTests(unittest.TestCase):
         self.assertEqual(matheu_row["business_articles_with_sources"], 0)
 
 
+    def test_dashboard_builds_oldest_first_actionable_verification_queue(self):
+        older = dashboard.parse_article_html(SAMPLE_ARTICLE, "older.html")
+        older["published_at"] = "2026-11-20T11:00:00-03:00"
+        older["published_label"] = "20/11/2026 11:00 ART"
+        older["source_consulted_at"] = None
+        older["consultation_recorded"] = False
+        older["record_status"] = "consulta_pendiente"
+
+        newer = dashboard.parse_article_html(SAMPLE_ARTICLE, "newer.html")
+        newer["published_at"] = "2026-11-30T11:00:00-03:00"
+        newer["published_label"] = "30/11/2026 11:00 ART"
+        newer["source_consulted_at"] = None
+        newer["consultation_recorded"] = False
+        newer["record_status"] = "consulta_pendiente"
+
+        completed = dashboard.parse_article_html(SAMPLE_ARTICLE, "completed.html")
+        result = dashboard.build_dashboard([newer, completed, older])
+
+        self.assertEqual(result["verification_queue_count"], 2)
+        self.assertEqual(result["verification_queue_omitted_count"], 0)
+        self.assertEqual(
+            [item["path"] for item in result["verification_queue"]],
+            ["older.html", "newer.html"],
+        )
+        self.assertEqual(
+            result["verification_queue"][0]["next_action"],
+            "Abrir las fuentes originales y registrar fecha y hora de consulta.",
+        )
+
     def test_archive_group_map_rejects_locality_mismatch(self):
         archive = """<main>
         <section class="archive-group"><h2>Partido de Escobar</h2>
