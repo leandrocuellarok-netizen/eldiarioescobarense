@@ -33,7 +33,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 @media(max-width:480px){.wrap{width:min(100% - 24px,1200px)}.newsgrid{grid-template-columns:1fr}.three{grid-template-columns:1fr}.nav{gap:9px;font-size:12px}.utility .wrap{font-size:10px}.mast h1{font-size:48px}}
  .archive-link{margin:14px 0 0;font:600 12px 'Oswald',sans-serif;text-transform:uppercase;text-align:right}.article h3 a{text-decoration:none}.article h3 a:hover{text-decoration:underline}
 
-.editorial-dashboard .dashboard-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.editorial-dashboard .dashboard-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
 .editorial-dashboard .dashboard-stat{border:1px solid var(--line);padding:11px 13px;background:rgba(255,255,255,.16);min-width:0}
 .editorial-dashboard .dashboard-stat strong{display:block;font:600 28px/1.1 'Oswald',sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
 .editorial-dashboard .dashboard-stat span{display:block;margin-top:5px;font:11px 'Oswald',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
@@ -44,7 +44,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 .editorial-dashboard .dashboard-locality small{font:11px 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--red)}
 .editorial-dashboard .dashboard-latest,.editorial-dashboard .dashboard-gaps{font-size:12px;margin:10px 0 0}
 .editorial-dashboard .dashboard-loading{font-size:13px;color:var(--muted);padding:12px 0}
-@media(max-width:800px){.editorial-dashboard .dashboard-localities{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.editorial-dashboard .dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.editorial-dashboard .dashboard-localities{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.editorial-dashboard .dashboard-stats{grid-template-columns:1fr}.editorial-dashboard .dashboard-localities{grid-template-columns:1fr}}
 
 </style>
@@ -101,6 +101,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
   const addStat=(value,label)=>{const card=el("div","dashboard-stat","");card.append(el("strong","",value),el("span","",label));stats.append(card);};
   addStat(data.published_count,"Notas publicadas");
   addStat(data.source_documented_count,"Con fuente original enlazada");
+  addStat(data.consultation_recorded_count,"Con consulta de fuentes registrada");
   addStat(String(data.business_coverage_count)+"/"+String(data.locality_count),"Localidades con nota empresarial y fuente");
   const localities=document.createElement("div");
   localities.className="dashboard-localities";
