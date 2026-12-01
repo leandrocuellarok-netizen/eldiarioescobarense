@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "published_count": 36,
-  "source_documented_count": 36,
+  "published_count": 37,
+  "source_documented_count": 37,
   "source_missing_count": 0,
-  "consultation_recorded_count": 20,
-  "evidence_note_count": 36,
+  "consultation_recorded_count": 21,
+  "evidence_note_count": 37,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -21,11 +21,11 @@
   "district_article_count": 6,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "Escobar anunció un piloto de inteligencia artificial con infraestructura municipal propia",
-    "locality": "Partido de Escobar",
-    "published_at": "2026-12-01T13:56:00-03:00",
-    "label": "01/12/2026 13:56 ART",
-    "path": "genia-ia-soberana-escobar-piloto-2026.html"
+    "title": "El Dorado: vecinos de Maschwitz cuestionan la pavimentación por su impacto ambiental",
+    "locality": "Ingeniero Maschwitz",
+    "published_at": "2026-12-01T17:15:00-03:00",
+    "label": "01/12/2026 17:15 ART",
+    "path": "el-dorado-maschwitz-debate-ambiental-pavimentacion-2026.html"
   },
   "by_locality": [
     {
@@ -44,8 +44,8 @@
     },
     {
       "name": "Ingeniero Maschwitz",
-      "article_count": 7,
-      "source_documented_count": 7,
+      "article_count": 8,
+      "source_documented_count": 8,
       "business_articles_with_sources": 1,
       "business_coverage": true
     },
@@ -165,6 +165,10 @@
     },
     {
       "name": "Instituciones y comunidad",
+      "count": 1
+    },
+    {
+      "name": "Obras públicas y ambiente",
       "count": 1
     },
     {
@@ -409,6 +413,26 @@
         "https://eldiariodeescobar.com.ar/article/la-escuela-tecnica-n4-de-garin-abrio-la-inscripcion-para-el-sorteo-de-vacantes-de-primer-ano",
         "https://forms.gle/RLwgdZFmC84jXQyHA",
         "https://forms.gle/jDPR3CLPHB9MhQbE7"
+      ],
+      "source_count": 3,
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "business_category": false
+    },
+    {
+      "path": "el-dorado-maschwitz-debate-ambiental-pavimentacion-2026.html",
+      "title": "El Dorado: vecinos de Maschwitz cuestionan la pavimentación por su impacto ambiental",
+      "deck": "La obra busca mejorar la conexión con Tigre. Vecinos de Las Glorias advierten sobre el tránsito pesado y el corredor natural; las fuentes consultadas difieren en extensión e inversión.",
+      "locality": "Ingeniero Maschwitz",
+      "location_detail": null,
+      "category": "Obras públicas y ambiente",
+      "published_at": "2026-12-01T17:15:00-03:00",
+      "published_label": "01/12/2026 17:15 ART",
+      "event_date": "2026-11-02",
+      "source_urls": [
+        "https://eldiadeescobar.com.ar/vecinos-de-maschwitz-se-oponen-a-la-pavimentacion-de-la-avenida-el-dorado/",
+        "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/",
+        "https://www.quepasaweb.com.ar/sujarchuk-y-katopodis-recorrieron-obras-y-anunciaron-avances-para-nuevos-trabajos-en-escobar-szn2/"
       ],
       "source_count": 3,
       "consultation_recorded": true,
@@ -899,5 +923,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 36
+  "archive_group_match_count": 37
 }
