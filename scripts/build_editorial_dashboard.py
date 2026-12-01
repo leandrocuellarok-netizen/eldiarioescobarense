@@ -321,6 +321,44 @@ def build_dashboard(articles: list[dict]) -> dict:
     dated = [a for a in articles if a["published_at"]]
     latest = max(dated, key=lambda a: a["published_at"]) if dated else None
 
+    verification_priority = {
+        "sin_fuente": 0,
+        "fecha_publicacion_no_identificada": 1,
+        "consulta_pendiente": 2,
+        "alcance_no_documentado": 3,
+    }
+    next_actions = {
+        "sin_fuente": "Incorporar y comprobar una fuente original.",
+        "fecha_publicacion_no_identificada": "Confirmar la fecha y hora de publicación de la ficha.",
+        "consulta_pendiente": "Abrir las fuentes originales y registrar fecha y hora de consulta.",
+        "alcance_no_documentado": "Precisar qué está confirmado y qué datos siguen sin evidencia.",
+    }
+    pending_articles = [
+        article for article in articles
+        if article.get("record_status") != "consulta_y_alcance_registrados"
+    ]
+    pending_articles.sort(
+        key=lambda article: (
+            verification_priority.get(article.get("record_status"), 4),
+            article.get("published_at") or "0000-00-00",
+        )
+    )
+    verification_queue = []
+    for article in pending_articles[:8]:
+        status = article.get("record_status", "pendiente")
+        verification_queue.append({
+            "path": article["path"],
+            "title": article["title"],
+            "locality": article["locality"],
+            "published_at": article.get("published_at"),
+            "published_label": article.get("published_label"),
+            "record_status": status,
+            "source_count": article.get("source_count", 0),
+            "next_action": next_actions.get(
+                status, "Revisar los metadatos y documentar el alcance de la evidencia."
+            ),
+        })
+
     category_counts: dict[str, int] = {}
     for article in articles:
         category_counts[article["category"]] = category_counts.get(article["category"], 0) + 1
@@ -362,6 +400,10 @@ def build_dashboard(articles: list[dict]) -> dict:
             }
             if latest else None
         ),
+        "verification_queue_count": len(pending_articles),
+        "verification_queue_limit": 8,
+        "verification_queue_omitted_count": max(0, len(pending_articles) - 8),
+        "verification_queue": verification_queue,
         "by_locality": by_locality,
         "by_category": [
             {"name": name, "count": count}
