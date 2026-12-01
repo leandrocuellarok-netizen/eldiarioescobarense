@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 37,
-  "source_documented_count": 37,
+  "published_count": 38,
+  "source_documented_count": 38,
   "source_missing_count": 0,
-  "consultation_recorded_count": 12,
-  "source_consulted_at_count": 12,
+  "consultation_recorded_count": 13,
+  "source_consulted_at_count": 13,
   "consultation_pending_count": 25,
-  "event_date_recorded_count": 1,
-  "source_publication_date_count": 35,
-  "record_quality_complete_count": 12,
+  "event_date_recorded_count": 2,
+  "source_publication_date_count": 36,
+  "record_quality_complete_count": 13,
   "record_quality_pending_count": 25,
-  "evidence_note_count": 37,
+  "evidence_note_count": 38,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -27,17 +27,17 @@
   "district_article_count": 6,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "El Dorado: vecinos de Maschwitz cuestionan la pavimentación por su impacto ambiental",
-    "locality": "Ingeniero Maschwitz",
-    "published_at": "2026-12-01T17:15:00-03:00",
-    "label": "01/12/2026 17:15 ART",
-    "path": "el-dorado-maschwitz-debate-ambiental-pavimentacion-2026.html"
+    "title": "Belén: el HCD sancionó cambios de circulación y estacionamiento",
+    "locality": "Belén de Escobar",
+    "published_at": "2026-12-01T18:13:00-03:00",
+    "label": "01/12/2026 18:13 ART",
+    "path": "ordenanza-6560-circulacion-estacionamiento-belen-2026.html"
   },
   "by_locality": [
     {
       "name": "Belén de Escobar",
-      "article_count": 7,
-      "source_documented_count": 7,
+      "article_count": 8,
+      "source_documented_count": 8,
       "business_articles_with_sources": 1,
       "business_coverage": true
     },
@@ -203,6 +203,10 @@
     },
     {
       "name": "Transporte y actividad productiva",
+      "count": 1
+    },
+    {
+      "name": "Tránsito y gestión pública",
       "count": 1
     }
   ],
@@ -1244,6 +1248,40 @@
       "business_category": false
     },
     {
+      "path": "ordenanza-6560-circulacion-estacionamiento-belen-2026.html",
+      "title": "Belén: el HCD sancionó cambios de circulación y estacionamiento",
+      "deck": "La Ordenanza 6560/26 fija sentidos únicos para Peirano y Callao y agrega restricciones de estacionamiento en tramos de otras calles del centro. El texto faculta al Ejecutivo a colocar señalización, pero no establece una fecha de implementación.",
+      "locality": "Belén de Escobar",
+      "location_detail": null,
+      "category": "Tránsito y gestión pública",
+      "published_at": "2026-12-01T18:13:00-03:00",
+      "published_label": "01/12/2026 18:13 ART",
+      "event_date": "2026-11-27",
+      "event_date_status": "identificada",
+      "source_urls": [
+        "https://hcdescobar.gob.ar/",
+        "https://hcdescobar.gob.ar/wp-content/uploads/ordenanzas/O-6560.pdf"
+      ],
+      "source_records": [
+        {
+          "url": "https://hcdescobar.gob.ar/wp-content/uploads/ordenanzas/O-6560.pdf",
+          "attribution": "Honorable Concejo Deliberante de Escobar: texto íntegro de la Ordenanza 6560/26, expediente 18849/26, sancionada el 27 de noviembre de 2026",
+          "publication_date": "2026-11-27"
+        },
+        {
+          "url": "https://hcdescobar.gob.ar/",
+          "attribution": "Honorable Concejo Deliberante de Escobar: listado institucional de últimas ordenanzas, donde figura la 6560/26 con fecha 27/11/2026",
+          "publication_date": null
+        }
+      ],
+      "source_count": 2,
+      "source_consulted_at": "2026-12-01T18:13:00-03:00",
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
+      "business_category": false
+    },
+    {
       "path": "presupuesto-2027-escobar-aprobado.html",
       "title": "El Concejo aprobó el Presupuesto 2027 por $410.000 millones",
       "deck": "El HCD informó que el 64,8% de los recursos será de origen municipal y el 35,2% provincial. Infraestructura, salud y seguridad concentrarán el 68,8% del total. La aprobación fue unánime, aunque durante el debate se plantearon pedidos de mayor control del gasto.",
@@ -1569,5 +1607,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 37
+  "archive_group_match_count": 38
 }

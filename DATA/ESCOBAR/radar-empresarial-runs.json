@@ -578,6 +578,70 @@
         "mencion_territorial_no_confirmada": 2
       },
       "errors": []
+    },
+    {
+      "checked_at": "2026-12-01T21:20:13.389625+00:00",
+      "checked_at_local": "01/12/2026 18:20 ART",
+      "feeds_ok": 6,
+      "items_checked": 16,
+      "new_stories": 0,
+      "new_localities": [],
+      "covered_localities": [
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Belén de Escobar",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS"
+      ],
+      "rejection_counts": {
+        "contenido_no_empresarial_en_titular_o_bajada": 11,
+        "fuera_de_ventana_temporal": 2,
+        "mencion_territorial_no_confirmada": 2
+      },
+      "errors": [
+        {
+          "locality": "Belén de Escobar",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "Garín",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "Loma Verde",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Loma Verde",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "locality": "24 de Febrero",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ]
     }
   ]
 }
