@@ -285,6 +285,48 @@ def build_dashboard(articles: list[dict]) -> dict:
     }
 
 
+
+def parse_archive_group_map(archive_html: str) -> dict[str, str]:
+    mapping: dict[str, str] = {}
+    groups = re.finditer(
+        r'<section class="archive-group"><h2>([^<]+)</h2>([\s\S]*?)(?=<section class="archive-group"|</main>)',
+        archive_html,
+    )
+    for group_match in groups:
+        locality = group_match.group(1).strip()
+        blocks = re.findall(
+            r'<article class="archive-item">([\s\S]*?)</article>',
+            group_match.group(2),
+        )
+        for block in blocks:
+            href_match = re.search(r'<h3><a href="([^"]+)"', block)
+            if not href_match:
+                continue
+            filename = Path(urlsplit(href_match.group(1)).path).name
+            if filename in mapping:
+                raise ValueError(f"Nota duplicada en el archivo: {filename}")
+            mapping[filename] = locality
+    return mapping
+
+
+def validate_archive_group_map(archive_html: str, articles: list[dict]) -> dict[str, str]:
+    mapping = parse_archive_group_map(archive_html)
+    article_paths = {article["path"] for article in articles}
+    missing = sorted(article_paths - set(mapping))
+    extra = sorted(set(mapping) - article_paths)
+    mismatches = [
+        (article["path"], article["locality"], mapping.get(article["path"]))
+        for article in articles
+        if mapping.get(article["path"]) != article["locality"]
+    ]
+    if missing or extra or mismatches:
+        raise ValueError(
+            "El archivo y las fichas individuales no coinciden. "
+            f"Faltan en el índice: {missing}; sobran en el índice: {extra}; "
+            f"localidades inconsistentes (ficha, índice): {mismatches}"
+        )
+    return mapping
+
 def main() -> None:
     if not ARCHIVE_FILE.exists():
         raise FileNotFoundError("No se encontró noticias/index.html")
@@ -305,7 +347,9 @@ def main() -> None:
     if not articles:
         raise RuntimeError("No hay páginas individuales para construir el panel.")
 
+    archive_groups = validate_archive_group_map(archive_html, articles)
     dashboard = build_dashboard(articles)
+    dashboard["archive_group_match_count"] = len(archive_groups)
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_FILE.write_text(
         json.dumps(dashboard, ensure_ascii=False, indent=2) + "\n",

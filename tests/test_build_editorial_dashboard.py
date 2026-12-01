@@ -83,6 +83,24 @@ class EditorialDashboardTests(unittest.TestCase):
         matheu_row = next(x for x in result["by_locality"] if x["name"] == "Matheu")
         self.assertEqual(matheu_row["business_articles_with_sources"], 0)
 
+
+    def test_archive_group_map_rejects_locality_mismatch(self):
+        archive = """<main>
+        <section class="archive-group"><h2>Partido de Escobar</h2>
+        <article class="archive-item"><h3><a href="presupuesto.html">Presupuesto</a></h3></article>
+        </section>
+        </main>"""
+        article = {"path": "presupuesto.html", "locality": "Partido de Escobar"}
+        mapping = dashboard.validate_archive_group_map(archive, [article])
+        self.assertEqual(mapping["presupuesto.html"], "Partido de Escobar")
+
+        wrong_archive = archive.replace(
+            "<h2>Partido de Escobar</h2>",
+            "<h2>Belén de Escobar</h2>",
+        )
+        with self.assertRaisesRegex(ValueError, "localidades inconsistentes"):
+            dashboard.validate_archive_group_map(wrong_archive, [article])
+
     def test_business_categories_are_explicit(self):
         self.assertTrue(dashboard.is_business_category("Economía popular y comercio"))
         self.assertTrue(dashboard.is_business_category("Industria y empleo"))
