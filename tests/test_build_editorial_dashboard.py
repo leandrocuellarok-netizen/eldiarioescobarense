@@ -35,6 +35,18 @@ class EditorialDashboardTests(unittest.TestCase):
         self.assertTrue(article["evidence_note_present"])
         self.assertTrue(article["business_category"])
 
+
+    def test_parse_article_keeps_district_scope_and_local_detail_separate(self):
+        html = SAMPLE_ARTICLE.replace(
+            "Garín · Economía e industria",
+            "Partido de Escobar · sede legislativa en Belén de Escobar · Política e instituciones",
+        )
+        article = dashboard.parse_article_html(html, "presupuesto-escobar.html")
+        self.assertEqual(article["locality"], "Partido de Escobar")
+        self.assertEqual(article["location_detail"], "sede legislativa en Belén de Escobar")
+        self.assertEqual(article["category"], "Política e instituciones")
+        self.assertFalse(article["business_category"])
+
     def test_dashboard_does_not_assign_district_news_to_localities(self):
         garin = dashboard.parse_article_html(SAMPLE_ARTICLE, "pyme-garin.html")
         matheu = {
