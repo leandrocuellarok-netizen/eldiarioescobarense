@@ -1,9 +1,15 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "published_count": 37,
   "source_documented_count": 37,
   "source_missing_count": 0,
-  "consultation_recorded_count": 21,
+  "consultation_recorded_count": 12,
+  "source_consulted_at_count": 12,
+  "consultation_pending_count": 25,
+  "event_date_recorded_count": 1,
+  "source_publication_date_count": 35,
+  "record_quality_complete_count": 12,
+  "record_quality_pending_count": 25,
   "evidence_note_count": 37,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -211,14 +217,34 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://escobaradiario.com.ar/policiales/350-dosis-de-drogas-secuestradas-y-dos-detenidos/",
         "https://realidadesdeescobar.com.ar/gracias-a-una-denuncia-al-0800-escobar-sin-drogas-350-dosis-de-drogas-secuestradas-y-dos-detenidos/",
         "https://www.escobar.gob.ar/golpe-al-narcomenudeo-gracias-a-un-llamado-a-la-linea-municipal-escobar-sin-drogas/"
       ],
+      "source_records": [
+        {
+          "url": "https://escobaradiario.com.ar/policiales/350-dosis-de-drogas-secuestradas-y-dos-detenidos/",
+          "attribution": "Escobar a Diario: dos detenidos y secuestro de sustancias tras allanamientos en 24 de Febrero",
+          "publication_date": null
+        },
+        {
+          "url": "https://realidadesdeescobar.com.ar/gracias-a-una-denuncia-al-0800-escobar-sin-drogas-350-dosis-de-drogas-secuestradas-y-dos-detenidos/",
+          "attribution": "Realidades de Escobar: información sobre el operativo y los elementos secuestrados",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.escobar.gob.ar/golpe-al-narcomenudeo-gracias-a-un-llamado-a-la-linea-municipal-escobar-sin-drogas/",
+          "attribution": "Municipalidad de Escobar: información institucional sobre la línea 0800 Escobar Sin Drogas",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -231,13 +257,28 @@
       "published_at": "2026-11-30T17:00:00-03:00",
       "published_label": "30/11/2026 17:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
         "https://www.zonanortediario.com.ar/04/11/2026/grupo-addnice-trasladara-su-planta-de-tigre-a-garin-en-2027-y-ampliara-su-actividad-industrial-en-escobar/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
+          "attribution": "Municipalidad de Escobar: “Garín sumará una nueva planta industrial y fortalecerá su perfil productivo”. Publicación: 4 de noviembre de 2026. Hecho informado: anuncio y recorrida por las instalaciones.",
+          "publication_date": "2026-11-04"
+        },
+        {
+          "url": "https://www.zonanortediario.com.ar/04/11/2026/grupo-addnice-trasladara-su-planta-de-tigre-a-garin-en-2027-y-ampliara-su-actividad-industrial-en-escobar/",
+          "attribution": "Zona Norte Diario: “Grupo Addnice trasladará su planta de Tigre a Garín en 2027”. Publicación: 4 de noviembre de 2026. Corroboración periodística y detalle de los datos aún no informados.",
+          "publication_date": "2026-11-04"
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": "2026-11-30T17:00:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": true
     },
     {
@@ -250,15 +291,40 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://www.escobar.gob.ar/noticias/ingeniero-maschwitz-suma-una-nueva-planta-de-almacenamiento-electrico-/",
         "https://www.infoban.com.ar/26/11/2026/sujarchuk-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
         "https://www.redaccionnorte.com.ar/genneia-presento-su-proyecto-de-baterias-en-ingeniero-maschwitz-en-medio-de-la-preocupacion-vecinal/",
         "https://www.zonanortediario.com.ar/26/11/2026/escobar-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-de-genneia-en-maschwitz/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.redaccionnorte.com.ar/genneia-presento-su-proyecto-de-baterias-en-ingeniero-maschwitz-en-medio-de-la-preocupacion-vecinal/",
+          "attribution": "Redacción Norte: reunión informativa de Genneia con vecinos, 20 de noviembre de 2026",
+          "publication_date": "2026-11-20"
+        },
+        {
+          "url": "https://www.escobar.gob.ar/noticias/ingeniero-maschwitz-suma-una-nueva-planta-de-almacenamiento-electrico-/",
+          "attribution": "Municipalidad de Escobar: presentación inicial del proyecto BESS Maschwitz",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.infoban.com.ar/26/11/2026/sujarchuk-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
+          "attribution": "InfoBAN: suspensión por 60 días de las obras del centro de almacenamiento",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.zonanortediario.com.ar/26/11/2026/escobar-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-de-genneia-en-maschwitz/",
+          "attribution": "Zona Norte Diario: pausa del proyecto de Genneia en Maschwitz",
+          "publication_date": null
+        }
+      ],
       "source_count": 4,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -271,14 +337,34 @@
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://noticiasgba.com.ar/escobar-mas-de-350-vecinos-renovaron-12-escuelas-clubes-y-centros-comunitarios-en-una-jornada-solidaria/",
         "https://sexta.com.ar/buenos-aires/mas-de-350-vecinos-trabajaron-en-una-jornada-solidaria-en-escobar-para-mejorar-espacios-comunitarios",
         "https://www.escobar.gob.ar/ya-esta-abierta-la-inscripcion-para-la-cuarta-edicion-de-las-jornadas-solidarias/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/ya-esta-abierta-la-inscripcion-para-la-cuarta-edicion-de-las-jornadas-solidarias/",
+          "attribution": "Municipalidad de Escobar: convocatoria a la cuarta Jornada Solidaria y listado de espacios",
+          "publication_date": null
+        },
+        {
+          "url": "https://noticiasgba.com.ar/escobar-mas-de-350-vecinos-renovaron-12-escuelas-clubes-y-centros-comunitarios-en-una-jornada-solidaria/",
+          "attribution": "Noticias GBA: balance de la jornada y subsidio a Bomberos de Maquinista Savio",
+          "publication_date": null
+        },
+        {
+          "url": "https://sexta.com.ar/buenos-aires/mas-de-350-vecinos-trabajaron-en-una-jornada-solidaria-en-escobar-para-mejorar-espacios-comunitarios",
+          "attribution": "Sexta: más de 350 vecinos trabajaron en 12 instituciones de Escobar",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -291,14 +377,34 @@
       "published_at": "2026-11-30T15:30:00-03:00",
       "published_label": "30/11/2026 15:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/pacientes-del-centro-papa-francisco-recibieron-sus-diplomas-tras-completar-el-tratamiento-por-adicciones",
         "https://www.escobar.gob.ar/municipio/cartilla-de-salud-mental-y-adicciones/",
         "https://www.escobar.gob.ar/noticias/terapias-grupales-una-linea-de-urgencias-y-un-centro-especializado-com/"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/pacientes-del-centro-papa-francisco-recibieron-sus-diplomas-tras-completar-el-tratamiento-por-adicciones",
+          "attribution": "El Diario: egreso de pacientes del Hospital de Día en Adicciones",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.escobar.gob.ar/municipio/cartilla-de-salud-mental-y-adicciones/",
+          "attribution": "Municipalidad de Escobar: cartilla de Salud Mental y Adicciones",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.escobar.gob.ar/noticias/terapias-grupales-una-linea-de-urgencias-y-un-centro-especializado-com/",
+          "attribution": "Municipalidad de Escobar: herramientas gratuitas de salud mental y adicciones",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -311,14 +417,34 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://alternativaenpapel.com.ar/2026/11/27/el-colegio-cereijo-despidio-a-118-egresados-en-el-cierre-del-ciclo-lectivo-2026/",
         "https://eldiariodeescobar.com.ar/article/el-colegio-cereijo-celebro-el-egreso-de-118-estudiantes-y-reconocio-a-sus-alumnos-destacados",
         "https://www.colegioubaescobar.gob.ar/"
       ],
+      "source_records": [
+        {
+          "url": "https://alternativaenpapel.com.ar/2026/11/27/el-colegio-cereijo-despidio-a-118-egresados-en-el-cierre-del-ciclo-lectivo-2026/",
+          "attribution": "Alternativa en Papel: egreso de 118 estudiantes del Colegio Cereijo",
+          "publication_date": null
+        },
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/el-colegio-cereijo-celebro-el-egreso-de-118-estudiantes-y-reconocio-a-sus-alumnos-destacados",
+          "attribution": "El Diario: ceremonia de egreso y reconocimientos",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.colegioubaescobar.gob.ar/",
+          "attribution": "Colegio Preuniversitario Dr. Ramón A. Cereijo: sitio institucional y dirección",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -331,13 +457,28 @@
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
         "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
+          "attribution": "Municipalidad de Escobar: Colonia de Verano 2027 y sede del Club Italiano en Loma Verde",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/",
+          "attribution": "Radio Deportes Escobar: horarios y modalidades de inscripción",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -350,13 +491,28 @@
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
         "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
+          "attribution": "Municipalidad de Escobar: inscripción, sedes y modalidades de la Colonia de Verano 2027",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/",
+          "attribution": "Radio Deportes Escobar: detalles de la Colonia de Verano 2027 y la sede YMCAHUASI",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -369,14 +525,34 @@
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://www.escobar.gob.ar/el-municipio-renovo-la-pileta-climatizada-del-polideportivo-de-maquinista-savio/",
         "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
         "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/escobar-abre-la-inscripcion-para-la-colonia-de-verano-2027-y-anuncia-los-horarios-de-las-piletas-municipales/",
+          "attribution": "Municipalidad de Escobar: Colonia de Verano 2027, edades, fechas e inscripción",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.escobar.gob.ar/el-municipio-renovo-la-pileta-climatizada-del-polideportivo-de-maquinista-savio/",
+          "attribution": "Municipalidad de Escobar: Polideportivo Juan Domingo Perón de Maquinista Savio",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.radiodeportesescobar.com/colonia-de-verano-2027-en-escobar-abrieron-las-inscripciones-para-actividades-gratuitas-y-uso-de-piletas/",
+          "attribution": "Radio Deportes Escobar: detalles de inscripción y modalidades de la Colonia 2027",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -389,14 +565,34 @@
       "published_at": "2026-11-30T17:00:00-03:00",
       "published_label": "30/11/2026 17:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://alternativaenpapel.com.ar/2026/11/13/sujarchuk-y-katopodis-recorrieron-obras-clave-en-escobar-pavimentacion-feria-de-la-familia-y-construccion-modular/",
         "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
         "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
+          "attribution": "Municipalidad de Escobar: recorrida por obras y visita a la planta de Ecosan. Publicación: 16 de noviembre de 2026. Hecho informado: visita institucional a la planta de Loma Verde.",
+          "publication_date": "2026-11-16"
+        },
+        {
+          "url": "https://alternativaenpapel.com.ar/2026/11/13/sujarchuk-y-katopodis-recorrieron-obras-clave-en-escobar-pavimentacion-feria-de-la-familia-y-construccion-modular/",
+          "attribution": "Alternativa en Papel: “Sujarchuk y Katopodis recorrieron obras clave en Escobar”. Publicación: 13 de noviembre de 2026. Detalla la actividad de la planta y la dotación informada.",
+          "publication_date": "2026-11-13"
+        },
+        {
+          "url": "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
+          "attribution": "Informe Norte: recorrida por la planta de Ecosan en Loma Verde. Publicación: 13 de noviembre de 2026. Corroboración de la actividad y de la dotación laboral declarada.",
+          "publication_date": "2026-11-13"
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": "2026-11-30T17:00:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": true
     },
     {
@@ -409,14 +605,34 @@
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/la-escuela-tecnica-n4-de-garin-abrio-la-inscripcion-para-el-sorteo-de-vacantes-de-primer-ano",
         "https://forms.gle/RLwgdZFmC84jXQyHA",
         "https://forms.gle/jDPR3CLPHB9MhQbE7"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/la-escuela-tecnica-n4-de-garin-abrio-la-inscripcion-para-el-sorteo-de-vacantes-de-primer-ano",
+          "attribution": "El Diario: inscripción para el sorteo de vacantes de primer año de la Técnica N.º 4",
+          "publication_date": null
+        },
+        {
+          "url": "https://forms.gle/RLwgdZFmC84jXQyHA",
+          "attribution": "Formulario difundido en la convocatoria escolar",
+          "publication_date": null
+        },
+        {
+          "url": "https://forms.gle/jDPR3CLPHB9MhQbE7",
+          "attribution": "Segundo formulario difundido en la convocatoria escolar",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -429,14 +645,34 @@
       "published_at": "2026-12-01T17:15:00-03:00",
       "published_label": "01/12/2026 17:15 ART",
       "event_date": "2026-11-02",
+      "event_date_status": "identificada",
       "source_urls": [
         "https://eldiadeescobar.com.ar/vecinos-de-maschwitz-se-oponen-a-la-pavimentacion-de-la-avenida-el-dorado/",
         "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/",
         "https://www.quepasaweb.com.ar/sujarchuk-y-katopodis-recorrieron-obras-y-anunciaron-avances-para-nuevos-trabajos-en-escobar-szn2/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/",
+          "attribution": "Municipalidad de Escobar: “Sujarchuk y Katopodis visitaron importantes obras de infraestructura en Escobar” · 16 de noviembre de 2026",
+          "publication_date": "2026-11-16"
+        },
+        {
+          "url": "https://eldiadeescobar.com.ar/vecinos-de-maschwitz-se-oponen-a-la-pavimentacion-de-la-avenida-el-dorado/",
+          "attribution": "El Día de Escobar: “Vecinos de Maschwitz se oponen a la pavimentación de la avenida El Dorado” · 13 de noviembre de 2026",
+          "publication_date": "2026-11-13"
+        },
+        {
+          "url": "https://www.quepasaweb.com.ar/sujarchuk-y-katopodis-recorrieron-obras-y-anunciaron-avances-para-nuevos-trabajos-en-escobar-szn2/",
+          "attribution": "Que Pasa Web: “Sujarchuk y Katopodis recorrieron obras y anunciaron avances para nuevos trabajos en Escobar” · 13 de noviembre de 2026",
+          "publication_date": "2026-11-13"
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": "2026-12-01T17:15:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": false
     },
     {
@@ -449,12 +685,22 @@
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/se-viene-escobar-huella-una-jornada-al-aire-libre-con-adopcion-responsable-juegos-y-actividades-para-mascotas"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/se-viene-escobar-huella-una-jornada-al-aire-libre-con-adopcion-responsable-juegos-y-actividades-para-mascotas",
+          "attribution": "El Diario: convocatoria a Escobar Huella para el 2 de diciembre",
+          "publication_date": null
+        }
+      ],
       "source_count": 1,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -467,14 +713,34 @@
       "published_at": "2026-12-01T13:02:00-03:00",
       "published_label": "01/12/2026 13:02 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://accesonorte.ar/escobar-vuela-convoco-a-mas-de-40-mil-personas-y-reunio-30-toneladas-de-alimentos-en-su-tercera-edicion/",
         "https://eldiadeescobar.com.ar/escobar-vuela-2026-volvio-a-deslumbrar-al-publico-con-un-show-sorprendente/",
         "https://www.zonanortediario.com.ar/30/11/2026/mas-de-40-mil-personas-disfrutaron-del-festival-aeronautico-escobar-vuela/"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiadeescobar.com.ar/escobar-vuela-2026-volvio-a-deslumbrar-al-publico-con-un-show-sorprendente/",
+          "attribution": "El Día de Escobar: “Escobar Vuela 2026 volvió a deslumbrar al público con un show sorprendente”. Publicación: 30 de noviembre de 2026. Informa más de veinte toneladas de alimentos y describe el desarrollo del festival.",
+          "publication_date": "2026-11-30"
+        },
+        {
+          "url": "https://www.zonanortediario.com.ar/30/11/2026/mas-de-40-mil-personas-disfrutaron-del-festival-aeronautico-escobar-vuela/",
+          "attribution": "Zona Norte Diario: “Más de 40 mil personas disfrutaron del festival aeronáutico Escobar Vuela”. Publicación: 30 de noviembre de 2026. Informa más de 40.000 asistentes y más de 30 toneladas de alimentos.",
+          "publication_date": "2026-11-30"
+        },
+        {
+          "url": "https://accesonorte.ar/escobar-vuela-convoco-a-mas-de-40-mil-personas-y-reunio-30-toneladas-de-alimentos-en-su-tercera-edicion/",
+          "attribution": "Acceso Norte: “Escobar Vuela convocó a más de 40 mil personas y reunió 30 toneladas de alimentos en su tercera edición”. Publicación: 30 de noviembre de 2026. Corrobora la cifra difundida por Zona Norte Diario.",
+          "publication_date": "2026-11-30"
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": "2026-12-01T13:02:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": false
     },
     {
@@ -487,13 +753,28 @@
       "published_at": "2026-11-30T15:30:00-03:00",
       "published_label": "30/11/2026 15:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/la-escuela-tecnica-n4-realizo-su-expo-anual-con-robotica-programacion-y-desarrollo-de-videojuegos",
         "https://sonde.ar/articulo/la-escuela-tecnica-n4-realizo-su-expo-anual-con-robotica-programacion-y-desarrol-30224"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/la-escuela-tecnica-n4-realizo-su-expo-anual-con-robotica-programacion-y-desarrollo-de-videojuegos",
+          "attribution": "El Diario: Expo Técnica 4 con robótica, programación y desarrollo de videojuegos",
+          "publication_date": null
+        },
+        {
+          "url": "https://sonde.ar/articulo/la-escuela-tecnica-n4-realizo-su-expo-anual-con-robotica-programacion-y-desarrol-30224",
+          "attribution": "SondeAR: cobertura complementaria de la muestra técnica",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -506,13 +787,28 @@
       "published_at": "2026-12-01T11:00:00-03:00",
       "published_label": "01/12/2026 11:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiadeescobar.com.ar/combo-de-hamburguesa-a-5-000-extremas-inauguro-un-nuevo-local-en-escobar/",
         "https://extremas.com.ar/sucursales.php"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiadeescobar.com.ar/combo-de-hamburguesa-a-5-000-extremas-inauguro-un-nuevo-local-en-escobar/",
+          "attribution": "El Día de Escobar: “Combo de hamburguesa a $5.000: Extremas inauguró un nuevo local en Escobar”. Publicación: 25 de noviembre de 2026. Fuente de la fecha de apertura, dirección y superficie informada.",
+          "publication_date": "2026-11-25"
+        },
+        {
+          "url": "https://extremas.com.ar/sucursales.php",
+          "attribution": "Extremas: directorio público de sucursales. Consulta: 1 de diciembre de 2026. La ficha consultada mostraba el local de Garín, sin una ficha visible para Belén.",
+          "publication_date": "2026-12-01"
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": "2026-12-01T10:58:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": true
     },
     {
@@ -525,14 +821,34 @@
       "published_at": "2026-11-30T17:00:00-03:00",
       "published_label": "30/11/2026 17:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
         "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
         "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
+          "attribution": "Municipalidad de Escobar: “Sujarchuk y Katopodis visitaron importantes obras de infraestructura en Escobar”. Publicación: 16 de noviembre de 2026. Hecho informado: inicio de la segunda etapa y alcance del proyecto.",
+          "publication_date": "2026-11-16"
+        },
+        {
+          "url": "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
+          "attribution": "Diario La Primera: “Maquinista Savio: proyectan 346 puestos para la Feria de la Familia”. Publicación: 17 de noviembre de 2026. Aporta precisiones sobre asignación y calendario todavía pendientes.",
+          "publication_date": "2026-11-17"
+        },
+        {
+          "url": "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
+          "attribution": "Informe Norte: recorrida por obras y segunda etapa de la Feria de la Familia. Publicación: 22 de noviembre de 2026. Corrobora la cifra de familias y las características de la obra.",
+          "publication_date": "2026-11-22"
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": "2026-11-30T17:00:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": true
     },
     {
@@ -545,14 +861,34 @@
       "published_at": "2026-11-30T17:00:00-03:00",
       "published_label": "30/11/2026 17:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/escobar-se-prepara-para-cinco-dias-de-gastronomia-promociones-y-shows-gratuitos",
         "https://www.escobar.gob.ar/findegastronomico/",
         "https://www.escobar.gob.ar/noticias/el-finde-gastronomico-de-escobar-suma-shows-musicales-gratuitos/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/findegastronomico/",
+          "attribution": "Municipalidad de Escobar: página oficial “Finde Gastronómico”. Evento: 19 al 23 de noviembre de 2026. Consulta: 30 de noviembre de 2026, 17:00. Fuente del total de 117 locales y del desglose territorial.",
+          "publication_date": "2026-11-23"
+        },
+        {
+          "url": "https://www.escobar.gob.ar/noticias/el-finde-gastronomico-de-escobar-suma-shows-musicales-gratuitos/",
+          "attribution": "Municipalidad de Escobar: “El Finde Gastronómico de Escobar suma shows musicales gratuitos”. Publicación: 13 de noviembre de 2026. Detalla las actividades y ferias por localidad.",
+          "publication_date": "2026-11-13"
+        },
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/escobar-se-prepara-para-cinco-dias-de-gastronomia-promociones-y-shows-gratuitos",
+          "attribution": "El Diario: “Escobar se prepara para cinco días de gastronomía, promociones y shows gratuitos”. Publicación: 13 de noviembre de 2026. Corrobora el alcance territorial anunciado.",
+          "publication_date": "2026-11-13"
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": "2026-11-30T17:00:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": false
     },
     {
@@ -565,14 +901,34 @@
       "published_at": "2026-12-01T13:56:00-03:00",
       "published_label": "01/12/2026 13:56 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://diariobonaerense.com.ar/contenido/7796/escobar-pondra-en-marcha-una-prueba-piloto-de-inteligencia-artificial-con-infrae",
         "https://www.smnoticias.com/noticias/292018",
         "https://www.zonanortediario.com.ar/30/11/2026/escobar-implementara-inteligencia-artificial-con-infraestructura-propia-para-mejorar-los-servicios-municipales/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.zonanortediario.com.ar/30/11/2026/escobar-implementara-inteligencia-artificial-con-infraestructura-propia-para-mejorar-los-servicios-municipales/",
+          "attribution": "Zona Norte Diario: “Escobar implementará inteligencia artificial con infraestructura propia para mejorar los servicios municipales”. Publicación: 30 de noviembre de 2026. Página abierta y consultada el 1 de diciembre de 2026.",
+          "publication_date": "2026-11-30"
+        },
+        {
+          "url": "https://www.smnoticias.com/noticias/292018",
+          "attribution": "SM Noticias: “Con una prueba piloto, Escobar implementa infraestructura soberana de Inteligencia Artificial para mejorar los servicios y la atención a los vecinos”. Publicación: 1 de diciembre de 2026.",
+          "publication_date": "2026-12-01"
+        },
+        {
+          "url": "https://diariobonaerense.com.ar/contenido/7796/escobar-pondra-en-marcha-una-prueba-piloto-de-inteligencia-artificial-con-infrae",
+          "attribution": "Diario Bonaerense: “Escobar pondrá en marcha una prueba piloto de inteligencia artificial con infraestructura propia”. Publicación: 1 de diciembre de 2026.",
+          "publication_date": "2026-12-01"
+        }
+      ],
       "source_count": 3,
-      "consultation_recorded": false,
+      "source_consulted_at": "2026-12-01T13:56:00-03:00",
+      "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": false
     },
     {
@@ -585,14 +941,34 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://alternativaenpapel.com.ar/2026/11/26/el-hospital-de-garin-inauguro-un-espacio-de-formacion-con-12-millones-aportados-por-su-cooperadora/",
         "https://eldiariodeescobar.com.ar/article/el-hospital-del-bicentenario-de-garin-inauguro-una-sala-de-formacion-para-profesionales-de-la-salud",
         "https://informenorte.com.ar/garin-hospital-bicentenario-inversion/"
       ],
+      "source_records": [
+        {
+          "url": "https://alternativaenpapel.com.ar/2026/11/26/el-hospital-de-garin-inauguro-un-espacio-de-formacion-con-12-millones-aportados-por-su-cooperadora/",
+          "attribution": "Alternativa en Papel: apertura de la sala y aporte de la Cooperadora",
+          "publication_date": null
+        },
+        {
+          "url": "https://informenorte.com.ar/garin-hospital-bicentenario-inversion/",
+          "attribution": "Informe Norte: nueva sala de formación médica en el Hospital del Bicentenario",
+          "publication_date": null
+        },
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/el-hospital-del-bicentenario-de-garin-inauguro-una-sala-de-formacion-para-profesionales-de-la-salud",
+          "attribution": "El Diario: inauguración del espacio de formación",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -605,12 +981,22 @@
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/el-hospital-erill-realizo-un-ateneo-multidisciplinario-sobre-adecuacion-del-esfuerzo-terapeutico"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/el-hospital-erill-realizo-un-ateneo-multidisciplinario-sobre-adecuacion-del-esfuerzo-terapeutico",
+          "attribution": "El Diario: ateneo multidisciplinario sobre adecuación del esfuerzo terapéutico en el Hospital Erill",
+          "publication_date": null
+        }
+      ],
       "source_count": 1,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -623,13 +1009,28 @@
       "published_at": "2026-11-30T15:30:00-03:00",
       "published_label": "30/11/2026 15:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/interceptaron-a-un-hombre-armado-con-un-revolver-calibre-32-en-maquinista-savio",
         "https://www.escobar.gob.ar/municipio/telefonos-utiles/"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/interceptaron-a-un-hombre-armado-con-un-revolver-calibre-32-en-maquinista-savio",
+          "attribution": "El Diario: procedimiento policial y secuestro de un revólver en Maquinista Savio",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.escobar.gob.ar/municipio/telefonos-utiles/",
+          "attribution": "Municipalidad de Escobar: ubicación y contacto de la Comisaría 4.ª",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -642,12 +1043,22 @@
       "published_at": "2026-11-30T15:30:00-03:00",
       "published_label": "30/11/2026 15:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/escobar-conmemorara-el-dia-internacional-de-las-personas-con-discapacidad-con-una-jornada-deportiva-y-cultural"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/escobar-conmemorara-el-dia-internacional-de-las-personas-con-discapacidad-con-una-jornada-deportiva-y-cultural",
+          "attribution": "El Diario: convocatoria a la jornada deportiva y cultural del 3 de diciembre",
+          "publication_date": null
+        }
+      ],
       "source_count": 1,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -660,13 +1071,28 @@
       "published_at": "2026-12-01T11:00:00-03:00",
       "published_label": "01/12/2026 11:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://escobaradiario.com.ar/gestion-publica/vecinos-se-unieron-para-transformar-espacios-comunitarios-de-sus-barrios/",
         "https://www.escobar.gob.ar/noticias/ya-esta-abierta-la-inscripcion-para-la-cuarta-edicion-de-las-jornadas-/"
       ],
+      "source_records": [
+        {
+          "url": "https://escobaradiario.com.ar/gestion-publica/vecinos-se-unieron-para-transformar-espacios-comunitarios-de-sus-barrios/",
+          "attribution": "Escobar a Diario: “Vecinos se unieron para transformar espacios comunitarios de sus barrios”. Publicación: 24 de noviembre de 2026. Fuente del balance posterior, participación y sedes mencionadas.",
+          "publication_date": "2026-11-24"
+        },
+        {
+          "url": "https://www.escobar.gob.ar/noticias/ya-esta-abierta-la-inscripcion-para-la-cuarta-edicion-de-las-jornadas-/",
+          "attribution": "Municipalidad de Escobar: “Ya está abierta la inscripción para la cuarta edición de las Jornadas Solidarias”. Publicación: 16 de noviembre de 2026. Fuente del cronograma previo de 13 espacios y horario anunciado.",
+          "publication_date": "2026-11-16"
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": "2026-12-01T10:58:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": false
     },
     {
@@ -679,13 +1105,28 @@
       "published_at": "2026-12-01T13:56:00-03:00",
       "published_label": "01/12/2026 13:56 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://boletinoficial.gba.gob.ar/secciones/14517/ver#page=69",
         "https://dequesetrata.org/boletin-oficial/dfa896d2-f7d3-4d10-94dd-a14802172ffb"
       ],
+      "source_records": [
+        {
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14517/ver#page=69",
+          "attribution": "Boletín Oficial de la Provincia de Buenos Aires, edición del 18 de noviembre de 2026, página 69: Municipalidad de Escobar, Secretaría de Planificación e Infraestructura, Licitación Pública 74/2026.",
+          "publication_date": "2026-11-18"
+        },
+        {
+          "url": "https://dequesetrata.org/boletin-oficial/dfa896d2-f7d3-4d10-94dd-a14802172ffb",
+          "attribution": "DeQuéSeTrata: reproducción del aviso de Licitación Pública 74/26, utilizada como apoyo de lectura.",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -698,13 +1139,28 @@
       "published_at": "2026-11-30T15:30:00-03:00",
       "published_label": "30/11/2026 15:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://boletinoficial.gba.gob.ar/secciones/14505/ver",
         "https://indicadores.ar/contrataciones/llamados/aviso/municipalidad-de-escobar-licitacion-publica-n-66-2026-93cb10"
       ],
+      "source_records": [
+        {
+          "url": "https://boletinoficial.gba.gob.ar/secciones/14505/ver",
+          "attribution": "Boletín Oficial de la Provincia de Buenos Aires: Licitación Pública N.º 66/2026",
+          "publication_date": null
+        },
+        {
+          "url": "https://indicadores.ar/contrataciones/llamados/aviso/municipalidad-de-escobar-licitacion-publica-n-66-2026-93cb10",
+          "attribution": "Indicadores Argentina: reproducción del aviso y datos del procedimiento",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -717,14 +1173,34 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://es.linkedin.com/posts/ecosan-argentina_quolomaverde-escobar-gastronomia-activity-7423048086672822272-FU1Y",
         "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
         "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
+          "attribution": "iProfesional: detalles de QUO, Paseo Loma Verde y Paseo del Haras",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/",
+          "attribution": "Zona Norte Diario: inversiones y fechas de apertura de los tres desarrollos",
+          "publication_date": null
+        },
+        {
+          "url": "https://es.linkedin.com/posts/ecosan-argentina_quolomaverde-escobar-gastronomia-activity-7423048086672822272-FU1Y",
+          "attribution": "Ecosan: comunicación institucional sobre QUO Loma Verde",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": true
     },
     {
@@ -737,14 +1213,34 @@
       "published_at": "2026-11-30T16:30:00-03:00",
       "published_label": "30/11/2026 16:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiadeescobar.com.ar/arrestan-a-un-empresario-por-organizar-un-robo-en-un-country-de-maschwitz/",
         "https://eldiadeescobar.com.ar/detienen-al-novio-de-una-mujer-policia-por-el-robo-en-un-country-de-maschwitz/",
         "https://www.infobae.com/sociedad/policiales/2026/11/29/una-casa-alquilada-una-ram-y-una-novia-policia-el-sofisticado-plan-de-la-banda-del-country-para-robar-una-casa-en-ingeniero-maschwitz/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.infobae.com/sociedad/policiales/2026/11/29/una-casa-alquilada-una-ram-y-una-novia-policia-el-sofisticado-plan-de-la-banda-del-country-para-robar-una-casa-en-ingeniero-maschwitz/",
+          "attribution": "Infobae, 29 de noviembre de 2026: actualización sobre la investigación",
+          "publication_date": "2026-11-29"
+        },
+        {
+          "url": "https://eldiadeescobar.com.ar/detienen-al-novio-de-una-mujer-policia-por-el-robo-en-un-country-de-maschwitz/",
+          "attribution": "El Día de Escobar, 25 de noviembre de 2026: detención del segundo sospechoso",
+          "publication_date": "2026-11-25"
+        },
+        {
+          "url": "https://eldiadeescobar.com.ar/arrestan-a-un-empresario-por-organizar-un-robo-en-un-country-de-maschwitz/",
+          "attribution": "El Día de Escobar, 6 de noviembre de 2026: primera detención informada",
+          "publication_date": "2026-11-06"
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -757,14 +1253,34 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://hcdescobar.gob.ar/se-aprobo-la-ordenananza-fiscal-y-tributaria-junto-al-presupuesto-municipal-de-2027/",
         "https://semanario-regional.com.ar/gianfrancesco-explico-por-que-la-libertad-avanza-acompano-el-presupuesto-2027-y-cuestiono-el-manejo-del-gasto/",
         "https://semanario-regional.com.ar/rehl-el-80-del-presupuesto-esta-destinado-a-las-prioridades-de-la-gestion/"
       ],
+      "source_records": [
+        {
+          "url": "https://hcdescobar.gob.ar/se-aprobo-la-ordenananza-fiscal-y-tributaria-junto-al-presupuesto-municipal-de-2027/",
+          "attribution": "HCD Escobar: aprobación del Presupuesto 2027 y ordenanzas Fiscal y Tributaria",
+          "publication_date": null
+        },
+        {
+          "url": "https://semanario-regional.com.ar/rehl-el-80-del-presupuesto-esta-destinado-a-las-prioridades-de-la-gestion/",
+          "attribution": "Semanario Regional: exposición de Javier Rehl sobre las prioridades presupuestarias",
+          "publication_date": null
+        },
+        {
+          "url": "https://semanario-regional.com.ar/gianfrancesco-explico-por-que-la-libertad-avanza-acompano-el-presupuesto-2027-y-cuestiono-el-manejo-del-gasto/",
+          "attribution": "Semanario Regional: fundamentos del voto de La Libertad Avanza y cuestionamientos al gasto",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -777,13 +1293,28 @@
       "published_at": "2026-11-30T15:30:00-03:00",
       "published_label": "30/11/2026 15:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/proyectan-junto-a-la-provincia-crear-una-nueva-comisaria-de-la-mujer-y-la-familia-en-maquinista-savio",
         "https://www.escobar.gob.ar/municipio/telefonos-utiles/"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/proyectan-junto-a-la-provincia-crear-una-nueva-comisaria-de-la-mujer-y-la-familia-en-maquinista-savio",
+          "attribution": "El Diario: proyecto de una Comisaría de la Mujer y la Familia en Maquinista Savio",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.escobar.gob.ar/municipio/telefonos-utiles/",
+          "attribution": "Municipalidad de Escobar: teléfonos útiles y dependencias de seguridad",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -796,13 +1327,28 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/llega-una-nueva-edicin-de-races-provincianas-a-garn-con-shows-de-raly-barrionuevo-bruno-arias-y-juanjo-abreg",
         "https://www.quepasaweb.com.ar/raly-barrionuevo-bruno-arias-y-juanjo-abregu-se-presentaran-en-el-festival-raices-provincianas-en-escobar-szn2/"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/llega-una-nueva-edicin-de-races-provincianas-a-garn-con-shows-de-raly-barrionuevo-bruno-arias-y-juanjo-abreg",
+          "attribution": "El Diario: programación de Raíces Provincianas en Garín",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.quepasaweb.com.ar/raly-barrionuevo-bruno-arias-y-juanjo-abregu-se-presentaran-en-el-festival-raices-provincianas-en-escobar-szn2/",
+          "attribution": "Que Pasa Web: artistas y actividades anunciadas para el festival",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -815,14 +1361,34 @@
       "published_at": "2026-11-30T17:00:00-03:00",
       "published_label": "30/11/2026 17:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://lapalabradematheu.com.ar/ya-funciona-un-nuevo-ramal-de-la-linea-506-hacia-mercado-libre-y-el-parque-industrial-de-loma-verde/",
         "https://www.escobar.gob.ar/noticias/mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola/",
         "https://www.smnoticias.com/noticias/291047"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/noticias/mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola/",
+          "attribution": "Municipalidad de Escobar: “Mercado Libre ya funciona en Escobar”. Publicación: 28 de octubre de 2026. Informa que el nuevo servicio de la línea 506 comenzaría el 9 de noviembre.",
+          "publication_date": "2026-10-28"
+        },
+        {
+          "url": "https://lapalabradematheu.com.ar/ya-funciona-un-nuevo-ramal-de-la-linea-506-hacia-mercado-libre-y-el-parque-industrial-de-loma-verde/",
+          "attribution": "La Palabra de Matheu: “Ya funciona un nuevo ramal de la línea 506 hacia Mercado Libre y el Parque Industrial de Loma Verde”. Publicación: 17 de noviembre de 2026. Detalla recorrido y horarios.",
+          "publication_date": "2026-11-17"
+        },
+        {
+          "url": "https://www.smnoticias.com/noticias/291047",
+          "attribution": "SM Noticias: “Ya funciona un nuevo ramal de la línea 506 hacia Mercado Libre y el Parque Industrial de Loma Verde”. Publicación: 18 de noviembre de 2026. Corrobora la puesta en marcha y el destino del servicio.",
+          "publication_date": "2026-11-18"
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": "2026-11-30T17:00:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": true
     },
     {
@@ -835,14 +1401,34 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://alternativaenpapel.com.ar/2026/11/26/escobar-completo-con-fondos-propios-la-red-de-gas-en-ingeniero-maschwitz-que-nacion-habia-dejado-paralizada/",
         "https://eldiariodeescobar.com.ar/article/termino-la-ampliacion-de-la-red-de-gas-en-ingeniero-maschwitz-y-300-viviendas-podran-conectarse",
         "https://semanario-regional.com.ar/maschwitz-el-municipio-invirtio-215-millones-para-completar-la-red-de-gas-que-habia-quedado-paralizada/"
       ],
+      "source_records": [
+        {
+          "url": "https://semanario-regional.com.ar/maschwitz-el-municipio-invirtio-215-millones-para-completar-la-red-de-gas-que-habia-quedado-paralizada/",
+          "attribution": "Semanario Regional: inversión municipal y finalización de la red en Doña Justa",
+          "publication_date": null
+        },
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/termino-la-ampliacion-de-la-red-de-gas-en-ingeniero-maschwitz-y-300-viviendas-podran-conectarse",
+          "attribution": "El Diario: 300 viviendas podrán conectarse al gas natural",
+          "publication_date": null
+        },
+        {
+          "url": "https://alternativaenpapel.com.ar/2026/11/26/escobar-completo-con-fondos-propios-la-red-de-gas-en-ingeniero-maschwitz-que-nacion-habia-dejado-paralizada/",
+          "attribution": "Alternativa en Papel: finalización de la obra con fondos municipales",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -855,12 +1441,22 @@
       "published_at": "2026-11-30T17:00:00-03:00",
       "published_label": "30/11/2026 17:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://www.escobar.gob.ar/noticias/escobar-abrio-la-convocatoria-para-que-empresas-y-comercios-midan-redu/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/noticias/escobar-abrio-la-convocatoria-para-que-empresas-y-comercios-midan-redu/",
+          "attribution": "Municipalidad de Escobar: “Escobar abrió la convocatoria para que empresas y comercios midan, reduzcan y compensen su huella de carbono”. Publicación: 10 de noviembre de 2026. Consulta: 30 de noviembre de 2026, 17:00.",
+          "publication_date": "2026-11-10"
+        }
+      ],
       "source_count": 1,
+      "source_consulted_at": "2026-11-30T17:00:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": true
     },
     {
@@ -873,14 +1469,34 @@
       "published_at": "2026-11-30T15:30:00-03:00",
       "published_label": "30/11/2026 15:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
         "https://eldiariodeescobar.com.ar/article/escobar-fue-sede-de-una-ronda-de-negocios-con-277-empresas-inscriptas-de-toda-la-provincia",
         "https://www.sonde.ar/articulo/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multise-28380"
       ],
+      "source_records": [
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/escobar-fue-sede-de-una-ronda-de-negocios-con-277-empresas-inscriptas-de-toda-la-provincia",
+          "attribution": "El Diario: ronda de negocios con 277 empresas y entidades",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.sonde.ar/articulo/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multise-28380",
+          "attribution": "SondeAR: datos de participación y sectores productivos",
+          "publication_date": null
+        },
+        {
+          "url": "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
+          "attribution": "Alternativa en Papel: cobertura de la ronda multisectorial",
+          "publication_date": null
+        }
+      ],
       "source_count": 3,
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": true
     },
     {
@@ -893,13 +1509,28 @@
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://eldiariodeescobar.com.ar/article/la-escuela-de-taekwondo-de-ingeniero-maschwitz-gano-66-medallas-en-el-panamericano-de-mendoza",
         "https://www.radiodeportesescobar.com/panamericano-de-taekwondo-ata-66-medallas-para-la-delegacion-de-maschwitz/"
       ],
+      "source_records": [
+        {
+          "url": "https://www.radiodeportesescobar.com/panamericano-de-taekwondo-ata-66-medallas-para-la-delegacion-de-maschwitz/",
+          "attribution": "Radio Deportes Escobar: 66 medallas para la delegación de Maschwitz",
+          "publication_date": null
+        },
+        {
+          "url": "https://eldiariodeescobar.com.ar/article/la-escuela-de-taekwondo-de-ingeniero-maschwitz-gano-66-medallas-en-el-panamericano-de-mendoza",
+          "attribution": "El Diario: la escuela de taekwondo de Ingeniero Maschwitz ganó 66 medallas",
+          "publication_date": null
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
@@ -912,13 +1543,28 @@
       "published_at": "2026-12-01T11:00:00-03:00",
       "published_label": "01/12/2026 11:00 ART",
       "event_date": null,
+      "event_date_status": "no_identificada",
       "source_urls": [
         "https://escobar360.escobar.gob.ar/servicio.aspx?identificador=CienciadeDatos2027",
         "https://escobaradiario.com.ar/gestion-publica/ciencia-de-datos-e-ia-en-escobar-abrio-la-preinscripcion-a-la-carrera-del-futuro/"
       ],
+      "source_records": [
+        {
+          "url": "https://escobar360.escobar.gob.ar/servicio.aspx?identificador=CienciadeDatos2027",
+          "attribution": "Escobar 360: ficha oficial de la Tecnicatura Superior en Ciencia de Datos e Inteligencia Artificial 2027. Consulta: 1 de diciembre de 2026. Fuente de duración, modalidad, horario, sede, requisitos y validez del título.",
+          "publication_date": "2026-12-01"
+        },
+        {
+          "url": "https://escobaradiario.com.ar/gestion-publica/ciencia-de-datos-e-ia-en-escobar-abrio-la-preinscripcion-a-la-carrera-del-futuro/",
+          "attribution": "Escobar a Diario: “Ciencia de Datos e IA en Escobar: abrió la preinscripción a la carrera del futuro”. Publicación: 24 de noviembre de 2026. Fuente del período de preinscripción informado.",
+          "publication_date": "2026-11-24"
+        }
+      ],
       "source_count": 2,
+      "source_consulted_at": "2026-12-01T10:58:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": false
     }
   ],
