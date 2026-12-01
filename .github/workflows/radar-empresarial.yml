@@ -9,12 +9,18 @@ on:
     paths:
       - ".github/workflows/radar-empresarial.yml"
       - "scripts/refresh_business_radar.py"
+      - "scripts/build_editorial_dashboard.py"
       - "tests/test_refresh_business_radar.py"
+      - "tests/test_build_editorial_dashboard.py"
+      - "noticias/**"
   pull_request:
     paths:
       - ".github/workflows/radar-empresarial.yml"
       - "scripts/refresh_business_radar.py"
+      - "scripts/build_editorial_dashboard.py"
       - "tests/test_refresh_business_radar.py"
+      - "tests/test_build_editorial_dashboard.py"
+      - "noticias/**"
       - "index.html"
 
 permissions:
@@ -52,11 +58,13 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Consultar la web y actualizar el radar
         run: python scripts/refresh_business_radar.py
+      - name: Construir el panel editorial desde las notas publicadas
+        run: python scripts/build_editorial_dashboard.py
       - name: Publicar cambios en el repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html DATA/ESCOBAR/radar-empresarial.json DATA/ESCOBAR/radar-empresarial-runs.json radar-empresarial/index.html
+          git add index.html DATA/ESCOBAR/radar-empresarial.json DATA/ESCOBAR/radar-empresarial-runs.json DATA/ESCOBAR/panel-editorial.json radar-empresarial/index.html
           if git diff --cached --quiet; then
             echo "No hubo cambios nuevos para publicar."
           else
