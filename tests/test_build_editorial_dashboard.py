@@ -1,0 +1,82 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import build_editorial_dashboard as dashboard
+
+
+SAMPLE_ARTICLE = """<!doctype html>
+<html lang="es"><body>
+<div class="editionline"><span>Edición 1 de diciembre de 2026</span><span>Publicada 11:00 · Hora argentina</span></div>
+<article class="story">
+<p class="kicker">Garín · Economía e industria</p>
+<h1>Una pyme amplía su planta</h1>
+<p class="deck">La firma anunció una inversión.</p>
+<div class="story-meta"><span>Localidad: Garín</span><span>Categoría: Economía e industria</span><span>1 de diciembre de 2026 · 11:00 ART</span></div>
+<p>Fecha del hecho: 25/11/2026.</p>
+<section class="sources"><h2>Fuentes consultadas</h2>
+<ul><li><a href="https://www.escobar.gob.ar/noticias/empresa/">Municipalidad</a></li></ul>
+<p class="editorial-note">Consulta de fuentes realizada el 1 de diciembre de 2026 a las 10:58, hora argentina.</p>
+</section>
+</article></body></html>"""
+
+
+class EditorialDashboardTests(unittest.TestCase):
+    def test_parse_article_extracts_locality_dates_and_source(self):
+        article = dashboard.parse_article_html(SAMPLE_ARTICLE, "pyme-garin.html")
+        self.assertEqual(article["locality"], "Garín")
+        self.assertEqual(article["category"], "Economía e industria")
+        self.assertEqual(article["title"], "Una pyme amplía su planta")
+        self.assertEqual(article["source_count"], 1)
+        self.assertEqual(article["event_date"], "2026-11-25")
+        self.assertEqual(article["published_label"], "01/12/2026 11:00 ART")
+        self.assertTrue(article["consultation_recorded"])
+        self.assertTrue(article["evidence_note_present"])
+        self.assertTrue(article["business_category"])
+
+    def test_dashboard_does_not_assign_district_news_to_localities(self):
+        garin = dashboard.parse_article_html(SAMPLE_ARTICLE, "pyme-garin.html")
+        matheu = {
+            "path": "actividad-matheu.html",
+            "title": "Actividad comunitaria",
+            "deck": "Una actividad local.",
+            "locality": "Matheu",
+            "category": "Comunidad",
+            "published_at": "2026-12-01T12:00:00-03:00",
+            "published_label": "01/12/2026 12:00 ART",
+            "event_date": None,
+            "source_urls": ["https://example.org/comunidad"],
+            "source_count": 1,
+            "consultation_recorded": True,
+            "evidence_note_present": True,
+            "business_category": False,
+        }
+        district = {
+            **garin,
+            "path": "programa-distrital.html",
+            "locality": "Partido de Escobar",
+            "category": "Empresas y sostenibilidad",
+            "business_category": True,
+        }
+        result = dashboard.build_dashboard([garin, matheu, district])
+        self.assertEqual(result["published_count"], 3)
+        self.assertEqual(result["source_documented_count"], 3)
+        self.assertEqual(result["business_coverage_count"], 1)
+        self.assertIn("Matheu", result["business_gaps"])
+        self.assertIn("24 de Febrero", result["business_gaps"])
+        self.assertEqual(result["district_business_article_count"], 1)
+        garin_row = next(x for x in result["by_locality"] if x["name"] == "Garín")
+        self.assertEqual(garin_row["business_articles_with_sources"], 1)
+        matheu_row = next(x for x in result["by_locality"] if x["name"] == "Matheu")
+        self.assertEqual(matheu_row["business_articles_with_sources"], 0)
+
+    def test_business_categories_are_explicit(self):
+        self.assertTrue(dashboard.is_business_category("Economía popular y comercio"))
+        self.assertTrue(dashboard.is_business_category("Industria y empleo"))
+        self.assertFalse(dashboard.is_business_category("Cultura y comunidad"))
+        self.assertFalse(dashboard.is_business_category("Seguridad y justicia"))
+
+
+if __name__ == "__main__":
+    unittest.main()
