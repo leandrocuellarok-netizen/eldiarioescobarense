@@ -52,6 +52,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 .editorial-dashboard .dashboard-category{border:1px solid var(--line);padding:5px 8px;background:rgba(255,255,255,.16);font:11px 'Oswald',sans-serif;color:var(--muted)}
 .editorial-dashboard .dashboard-category-heading{font:700 11px 'Oswald',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
 .editorial-dashboard .dashboard-latest a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.editorial-dashboard .dashboard-record-quality{font-size:11px;line-height:1.5;color:var(--muted);margin:6px 0 0;padding:8px 10px;border-left:3px solid var(--line);background:rgba(255,255,255,.12)}
 
 </style>
 <meta property="og:locale" content="es_AR">
@@ -107,7 +108,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
   const addStat=(value,label)=>{const card=el("div","dashboard-stat","");card.append(el("strong","",value),el("span","",label));stats.append(card);};
   addStat(data.published_count,"Notas publicadas");
   addStat(data.source_documented_count,"Con fuente original enlazada");
-  addStat(data.consultation_recorded_count,"Con consulta de fuentes registrada");
+  addStat(data.source_consulted_at_count??data.consultation_recorded_count,"Con hora de consulta registrada");
   addStat(String(data.business_coverage_count)+"/"+String(data.locality_count),"Localidades con nota empresarial y fuente");
   const localities=document.createElement("div");
   localities.className="dashboard-localities";
@@ -127,6 +128,11 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
   }else{
    latest.textContent="No hay fecha de publicación identificable en las fichas.";
   }
+  const quality=el("p","dashboard-record-quality",
+   "Control de fichas: "+String(data.event_date_recorded_count)+"/"+String(data.published_count)+" con fecha del hecho identificada · "+
+   String(data.source_publication_date_count)+" fuentes con fecha de publicación identificada · "+
+   String(data.consultation_pending_count)+" sin hora de consulta registrada."
+  );
   const gaps=el("p","dashboard-gaps",data.business_gaps.length
    ?"Brechas empresariales: "+data.business_gaps.join(" · ")
    :"Las siete localidades tienen al menos una nota empresarial con fuente enlazada.");
@@ -136,7 +142,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
    categories.append(el("span","dashboard-category",item.name+" · "+String(item.count)));
   }
   panel.className="";
-  panel.replaceChildren(stats,localities,latest,gaps,categories);
+  panel.replaceChildren(stats,localities,latest,quality,gaps,categories);
  }catch(error){
   panel.className="dashboard-loading";
   panel.textContent="Panel en actualización. No se muestran cifras estimadas.";

@@ -16,7 +16,7 @@ SAMPLE_ARTICLE = """<!doctype html>
 <div class="story-meta"><span>Localidad: Garín</span><span>Categoría: Economía e industria</span><span>1 de diciembre de 2026 · 11:00 ART</span></div>
 <p>Fecha del hecho: 25/11/2026.</p>
 <section class="sources"><h2>Fuentes consultadas</h2>
-<ul><li><a href="https://www.escobar.gob.ar/noticias/empresa/">Municipalidad</a></li></ul>
+<ul><li><a href="https://www.escobar.gob.ar/noticias/empresa/">Municipalidad: “Nueva planta”. Publicación: 4 de noviembre de 2026.</a></li></ul>
 <p class="editorial-note">Consulta de fuentes realizada el 1 de diciembre de 2026 a las 10:58, hora argentina.</p>
 </section>
 </article></body></html>"""
@@ -29,12 +29,26 @@ class EditorialDashboardTests(unittest.TestCase):
         self.assertEqual(article["category"], "Economía e industria")
         self.assertEqual(article["title"], "Una pyme amplía su planta")
         self.assertEqual(article["source_count"], 1)
+        self.assertEqual(article["source_records"][0]["url"], "https://www.escobar.gob.ar/noticias/empresa/")
+        self.assertEqual(article["source_records"][0]["publication_date"], "2026-11-04")
         self.assertEqual(article["event_date"], "2026-11-25")
         self.assertEqual(article["published_label"], "01/12/2026 11:00 ART")
+        self.assertEqual(article["source_consulted_at"], "2026-12-01T10:58:00-03:00")
+        self.assertEqual(article["record_status"], "consulta_y_alcance_registrados")
         self.assertTrue(article["consultation_recorded"])
         self.assertTrue(article["evidence_note_present"])
         self.assertTrue(article["business_category"])
 
+
+    def test_missing_consultation_time_is_flagged_without_inference(self):
+        html = SAMPLE_ARTICLE.replace(
+            "Consulta de fuentes realizada el 1 de diciembre de 2026 a las 10:58, hora argentina.",
+            "Fuentes enlazadas para consulta editorial.",
+        )
+        article = dashboard.parse_article_html(html, "sin-consulta.html")
+        self.assertIsNone(article["source_consulted_at"])
+        self.assertFalse(article["consultation_recorded"])
+        self.assertEqual(article["record_status"], "consulta_pendiente")
 
     def test_parse_article_keeps_district_scope_and_local_detail_separate(self):
         html = SAMPLE_ARTICLE.replace(

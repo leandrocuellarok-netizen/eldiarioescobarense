@@ -73,6 +73,8 @@ class ArticleMetadataParser(HTMLParser):
         }
         self.full_text: list[str] = []
         self.source_urls: list[str] = []
+        self.source_records: list[dict] = []
+        self.current_link: dict | None = None
         self.in_sources = False
         self.evidence_note_present = False
 
@@ -90,6 +92,7 @@ class ArticleMetadataParser(HTMLParser):
             parsed = urlsplit(href)
             if parsed.scheme in {"http", "https"} and parsed.netloc:
                 self.source_urls.append(href)
+                self.current_link = {"url": href, "attribution": ""}
 
         if tag == "p" and "kicker" in classes:
             self.capture = "kicker"
@@ -106,8 +109,16 @@ class ArticleMetadataParser(HTMLParser):
         self.full_text.append(data)
         if self.capture:
             self.parts[self.capture].append(data)
+        if self.current_link is not None:
+            self.current_link["attribution"] += data
 
     def handle_endtag(self, tag: str) -> None:
+        if tag == "a" and self.current_link is not None:
+            self.current_link["attribution"] = re.sub(
+                r"\s+", " ", self.current_link["attribution"]
+            ).strip()
+            self.source_records.append(self.current_link)
+            self.current_link = None
         if tag == "section" and self.in_sources:
             self.in_sources = False
         if tag == "p" and self.capture in {"kicker", "deck"}:
@@ -150,6 +161,50 @@ def parse_publication_date(value: str) -> tuple[str | None, str | None]:
     return published.isoformat(), label
 
 
+def parse_spanish_date(value: str) -> str | None:
+    normalized = normalize(value)
+    match = re.search(
+        r"\b(\d{1,2})\s+de\s+([a-z]+)\s+de\s+(\d{4})\b",
+        normalized,
+    )
+    if not match:
+        return None
+    day = int(match.group(1))
+    month = MONTHS.get(match.group(2))
+    year = int(match.group(3))
+    if not month:
+        return None
+    try:
+        return dt.date(year, month, day).isoformat()
+    except ValueError:
+        return None
+
+
+def parse_source_consulted_at(value: str) -> str | None:
+    normalized = normalize(value)
+    patterns = (
+        r"consulta de fuentes(?: realizada| registrada| efectuada)?\s*(?:el\s*)?(\d{1,2})\s+de\s+([a-z]+)\s+de\s+(\d{4})(?:\s+a\s+las|\s*,)\s*(\d{1,2}):(\d{2})",
+        r"consulta y control editorial\s*[:\-]?\s*(\d{1,2})\s+de\s+([a-z]+)\s+de\s+(\d{4})(?:\s+a\s+las|\s*,)\s*(\d{1,2}):(\d{2})",
+        r"fuentes consultadas\s*(?:el\s*)?(\d{1,2})\s+de\s+([a-z]+)\s+de\s+(\d{4})(?:\s+a\s+las|\s*,)\s*(\d{1,2}):(\d{2})",
+    )
+    for pattern in patterns:
+        match = re.search(pattern, normalized)
+        if not match:
+            continue
+        day, month_name, year, hour, minute = match.groups()
+        month = MONTHS.get(month_name)
+        if not month:
+            continue
+        try:
+            consulted = dt.datetime(
+                int(year), month, int(day), int(hour), int(minute), tzinfo=LOCAL_TZ
+            )
+        except ValueError:
+            continue
+        return consulted.isoformat()
+    return None
+
+
 def parse_article_html(content: str, filename: str) -> dict:
     parser = ArticleMetadataParser()
     parser.feed(content)
@@ -186,11 +241,32 @@ def parse_article_html(content: str, filename: str) -> dict:
             event_date = None
 
     source_urls = sorted(set(parser.source_urls))
-    normalized_text = normalize(full_text)
-    consultation_recorded = (
-        "consulta de fuentes" in normalized_text
-        or "fuentes consultadas el" in normalized_text
-    )
+    source_records = []
+    seen_source_urls = set()
+    for source in parser.source_records:
+        url = source["url"]
+        if url in seen_source_urls:
+            continue
+        seen_source_urls.add(url)
+        attribution = source["attribution"]
+        source_records.append({
+            "url": url,
+            "attribution": attribution,
+            "publication_date": parse_spanish_date(attribution),
+        })
+
+    source_consulted_at = parse_source_consulted_at(full_text)
+    consultation_recorded = bool(source_consulted_at)
+    if not published_at:
+        record_status = "fecha_publicacion_no_identificada"
+    elif not source_urls:
+        record_status = "sin_fuente"
+    elif not source_consulted_at:
+        record_status = "consulta_pendiente"
+    elif not parser.evidence_note_present:
+        record_status = "alcance_no_documentado"
+    else:
+        record_status = "consulta_y_alcance_registrados"
 
     return {
         "path": filename,
@@ -202,10 +278,14 @@ def parse_article_html(content: str, filename: str) -> dict:
         "published_at": published_at,
         "published_label": published_label,
         "event_date": event_date,
+        "event_date_status": "identificada" if event_date else "no_identificada",
         "source_urls": source_urls,
+        "source_records": source_records,
         "source_count": len(source_urls),
+        "source_consulted_at": source_consulted_at,
         "consultation_recorded": consultation_recorded,
         "evidence_note_present": parser.evidence_note_present,
+        "record_status": record_status,
         "business_category": is_business_category(category),
     }
 
@@ -246,11 +326,25 @@ def build_dashboard(articles: list[dict]) -> dict:
         category_counts[article["category"]] = category_counts.get(article["category"], 0) + 1
 
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "published_count": len(articles),
         "source_documented_count": len(source_documented),
         "source_missing_count": len(source_missing),
         "consultation_recorded_count": sum(a["consultation_recorded"] for a in articles),
+        "source_consulted_at_count": sum(bool(a.get("source_consulted_at")) for a in articles),
+        "consultation_pending_count": sum(not a.get("source_consulted_at") for a in articles),
+        "event_date_recorded_count": sum(bool(a.get("event_date")) for a in articles),
+        "source_publication_date_count": sum(
+            bool(source.get("publication_date"))
+            for article in articles
+            for source in article.get("source_records", [])
+        ),
+        "record_quality_complete_count": sum(
+            a.get("record_status") == "consulta_y_alcance_registrados" for a in articles
+        ),
+        "record_quality_pending_count": sum(
+            a.get("record_status") != "consulta_y_alcance_registrados" for a in articles
+        ),
         "evidence_note_count": sum(a["evidence_note_present"] for a in articles),
         "locality_count": len(LOCALITIES),
         "business_coverage_count": len(business_localities),
@@ -359,6 +453,11 @@ def main() -> None:
         "published_count": dashboard["published_count"],
         "source_documented_count": dashboard["source_documented_count"],
         "source_missing_count": dashboard["source_missing_count"],
+        "source_consulted_at_count": dashboard["source_consulted_at_count"],
+        "consultation_pending_count": dashboard["consultation_pending_count"],
+        "event_date_recorded_count": dashboard["event_date_recorded_count"],
+        "source_publication_date_count": dashboard["source_publication_date_count"],
+        "record_quality_complete_count": dashboard["record_quality_complete_count"],
         "business_coverage_count": dashboard["business_coverage_count"],
         "business_gaps": dashboard["business_gaps"],
         "latest_publication": dashboard["latest_publication"],
