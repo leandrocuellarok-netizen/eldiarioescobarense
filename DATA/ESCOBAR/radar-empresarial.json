@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T20:09:20.501143+00:00",
-  "generated_at_local": "01/12/2026 17:09 ART",
+  "generated_at": "2026-12-01T20:11:06.870405+00:00",
+  "generated_at_local": "01/12/2026 17:11 ART",
   "source_method": "Bing News RSS + Google News RSS fallback; original publisher page metadata and locality/business keyword checks",
   "uses_chatgpt": false,
   "localities": [
@@ -15,12 +15,12 @@
   ],
   "coverage": {
     "with_business_story": [
+      "Garín",
       "Ingeniero Maschwitz",
       "Loma Verde"
     ],
     "without_eligible_story": [
       "Belén de Escobar",
-      "Garín",
       "Maquinista Savio",
       "Matheu",
       "24 de Febrero"
@@ -54,6 +54,21 @@
       "published_at": "2026-11-24T11:39:00+00:00",
       "published_local": "24/11/2026 08:39",
       "discovered_at": "2026-12-01T20:09:20.501143+00:00",
+      "status": "fuente_publica_accesible",
+      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
+    },
+    {
+      "id": "3ce989cd8d730a6c0ebb",
+      "locality": "Garín",
+      "locality_slug": "garin",
+      "title": "Finde Gastronómico en Escobar: más de 100 locales adheridos y estacionamiento medido suspendido",
+      "summary": "Con promociones 2x1, descuentos, combos, menús especiales y estacionamiento medido gratuito, se viene el Finde Gastronómico de Escobar, una propuesta de la Municipalidad para impulsar la actividad comercial y promover la gastronomía local. El evento se desarrollará del jueves 19 al lunes 23 de noviembre, contará con la",
+      "source_name": "zonanortehoy.com",
+      "source_url": "https://www.zonanortehoy.com/escobar/finde-gastronomico-en-escobar-mas-de-100-locales-adheridos-y-estacionamiento-medido-suspendido/",
+      "source_domain": "www.zonanortehoy.com",
+      "published_at": "2026-11-17T13:45:00+00:00",
+      "published_local": "17/11/2026 10:45",
+      "discovered_at": "2026-12-01T20:11:06.870405+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     }
