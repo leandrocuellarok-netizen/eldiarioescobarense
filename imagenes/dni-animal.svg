@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-label="COMUNIDAD: Identificación y adopción responsable">
+ <rect width="340" height="210" fill="#eee5d4"/><path d="M0 170 H340" stroke="#c8bba7" stroke-width="2"/>
+ <circle cx="170" cy="98" r="77" fill="#6b2924" opacity=".13"/>
+ <g fill="#6b2924"><circle cx="170" cy="82" r="25"/><circle cx="132" cy="55" r="12"/><circle cx="157" cy="40" r="12"/><circle cx="184" cy="42" r="12"/><circle cx="207" cy="59" r="12"/></g>
+ <path d="M20 20 H320 M20 190 H320" stroke="#6b2924" stroke-width="1" opacity=".45"/>
+ <text x="22" y="32" fill="#6b2924" font-family="Georgia,serif" font-size="11" letter-spacing="2">COMUNIDAD</text>
+ <text x="22" y="194" fill="#29251f" font-family="Georgia,serif" font-size="12">Identificación y adopción responsable</text>
+ </svg>
