@@ -3,13 +3,13 @@
   "published_count": 49,
   "source_documented_count": 49,
   "source_missing_count": 0,
-  "consultation_recorded_count": 23,
-  "source_consulted_at_count": 23,
-  "consultation_pending_count": 26,
+  "consultation_recorded_count": 22,
+  "source_consulted_at_count": 22,
+  "consultation_pending_count": 27,
   "event_date_recorded_count": 13,
   "source_publication_date_count": 76,
-  "record_quality_complete_count": 23,
-  "record_quality_pending_count": 26,
+  "record_quality_complete_count": 22,
+  "record_quality_pending_count": 27,
   "evidence_note_count": 49,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -33,9 +33,9 @@
     "label": "02/12/2026 16:00 ART",
     "path": "martin-fierro-salud-escobar-acceso-equitativo-2026.html"
   },
-  "verification_queue_count": 26,
+  "verification_queue_count": 27,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 18,
+  "verification_queue_omitted_count": 19,
   "verification_queue": [
     {
       "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
@@ -2062,30 +2062,30 @@
       "source_records": [
         {
           "url": "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
-          "attribution": "Escobar a Diario: cobertura del encuentro; publicación 24 de noviembre de 2026.",
-          "publication_date": "2026-11-24"
+          "attribution": "Escobar a Diario: ronda multisectorial con 277 empresas y entidades",
+          "publication_date": null
         },
         {
           "url": "https://www.sonde.ar/articulo/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multise-28380",
-          "attribution": "SondeAR: datos de participación, fecha 24 de noviembre de 2026, 17:00.",
-          "publication_date": "2026-11-24"
+          "attribution": "SondeAR: datos de participación y sectores productivos",
+          "publication_date": null
         },
         {
           "url": "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
-          "attribution": "Alternativa en Papel: cobertura publicada el 24 de noviembre de 2026.",
-          "publication_date": "2026-11-24"
+          "attribution": "Alternativa en Papel: cobertura de la ronda multisectorial",
+          "publication_date": null
         },
         {
           "url": "https://produba.com/index.php/2026/11/25/escobar-mas-de-280-pymes-de-la-region-participaron-de-una-nueva-ronda-de-negocios/",
-          "attribution": "ProduBA, portal especializado en producción: publicado el 25 de noviembre de 2026. Informa más de 280 pymes y cooperativas y 1.250 entrevistas formales; enlaza una publicación de la cuenta del Ministerio de Producción bonaerense. Las entrevistas no equivalen a ventas ni contratos.",
+          "attribution": "ProduBA (publicado el 25 de noviembre de 2026): más de 280 pymes y cooperativas y 1.250 entrevistas formales; enlaza la publicación de @produccionpba",
           "publication_date": "2026-11-25"
         }
       ],
       "source_count": 4,
-      "source_consulted_at": "2026-12-02T18:00:00-03:00",
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
-      "record_status": "consulta_y_alcance_registrados",
+      "record_status": "consulta_pendiente",
       "business_category": true
     },
     {
