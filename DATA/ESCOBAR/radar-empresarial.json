@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T03:02:04.921372+00:00",
-  "generated_at_local": "02/12/2026 00:02 ART",
+  "generated_at": "2026-12-02T04:03:52.053460+00:00",
+  "generated_at_local": "02/12/2026 01:03 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -136,7 +136,7 @@
       "locality": "Loma Verde",
       "locality_slug": "loma-verde",
       "title": "Loma Verde suma nuevos polos comerciales: QUO abrió y otros dos avanzan",
-      "summary": "Tres desarrollos concentran actividad sobre el corredor de Panamericana. QUO abrió el 24 de noviembre; Paseo Loma Verde proyecta su apertura para el 15 de diciembre y Paseo del Haras continúa en obra.",
+      "summary": "QUO abrió el 24 de noviembre. MDZ informó que cinco espacios gastronómicos iniciaron actividad en la primera etapa; Paseo Loma Verde y Paseo del Haras siguen en distintas fases de desarrollo.",
       "category": "Economía y empresas",
       "article_path": "loma-verde-nuevos-centros-comerciales.html",
       "article_url": "noticias/loma-verde-nuevos-centros-comerciales.html",
@@ -152,8 +152,8 @@
       "source_url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
       "source_domain": "www.iprofesional.com",
       "source_count": 3,
-      "source_consulted_at": "2026-12-01T22:07:00-03:00",
-      "source_consulted_local": "01/12/2026 22:07 ART"
+      "source_consulted_at": "2026-12-02T00:59:00-03:00",
+      "source_consulted_local": "02/12/2026 00:59 ART"
     }
   ],
   "stories": [
