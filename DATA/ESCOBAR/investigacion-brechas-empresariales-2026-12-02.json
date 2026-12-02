@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "created_at": "2026-12-02T02:55:54Z",
-  "created_at_local": "01/12/2026 23:55 ART",
+  "created_at": "2026-12-02T05:01:00Z",
+  "created_at_local": "02/12/2026 02:01 ART",
   "purpose": "Documentar la investigación de cobertura empresarial pendiente en Matheu y 24 de Febrero. Este registro no constituye una noticia ni suma localidades al indicador de cobertura.",
   "editorial_rule": "No convertir directorios, promociones vencidas o servicios permanentes en noticias de aperturas, inversiones, empleo o actividad empresarial reciente. No duplicar notas ya publicadas.",
   "localities": {
@@ -77,6 +77,24 @@
           "related_source_url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
           "related_source_title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
           "related_source_publication_date": "16/09/2026"
+        },
+        {
+          "type": "directorio_comercial_actualizado",
+          "detail": "La página municipal de Comercios locales consultada el 02/12/2026 muestra comercios con dirección en Matheu, entre ellos Motobel Escobar (Juan León 304), Taller GNC 9 de Marzo (Moreno 22), Dietética Danna's (San Martín 81), Cen Cop (avenida Nazarre 126), Tina Estudio Gráfico (Córdoba 352), The Green Bookstore / Papelería artesanal (Alem 98), De Madera Somos (Matheu, sin calle indicada), Naimir (Domingo Nazarre 430), Tejidos Martu (Juan B. Justo 809), Pics.forweb (Los Ceibos 159), Lola Perfumería (Nazarre 183) y Peluquería Preciosa (avenida Nazarre 126). La lista permite identificar potenciales fuentes empresariales locales, pero no acredita por sí misma aperturas, inversiones, cambios de actividad ni otros hechos periodísticos recientes.",
+          "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+          "source_title": "Comercios locales · Municipalidad de Escobar",
+          "source_publication_date": "No indicada en la página consultada",
+          "event_date": "No informada",
+          "consulted_at": "2026-12-02T05:01:00Z"
+        },
+        {
+          "type": "mercado_popular_vigente",
+          "detail": "La página oficial del Mercado Popular publica dos puntos semanales en Matheu: Canesi 290, los lunes y jueves, de 9 a 14. Es una oferta de comercio directo organizada por el Municipio, pero la página no identifica a los comercializadores que concurren ni anuncia una novedad empresarial fechada. No se contabiliza como noticia de una pyme.",
+          "source_url": "https://www.escobar.gob.ar/mercado-popular/",
+          "source_title": "Mercado Popular · Municipalidad de Escobar",
+          "source_publication_date": "No indicada en la página consultada",
+          "event_date": "Servicio semanal vigente al 02/12/2026; fecha de inicio no informada",
+          "consulted_at": "2026-12-02T05:01:00Z"
         }
       ],
       "next_verification": "Verificar si Molino Matheu puso en marcha el molino harinero anunciado como proyectado; buscar anuncios fechados de producción, inversión, contrataciones o exportaciones de Molino Matheu, Molino Mayal, Don Acero y otros negocios identificados. Revisar si el proyecto Centro Huertas fue seleccionado y ejecutado cuando el Municipio publique resultados; no tratarlo como hecho mientras siga siendo una propuesta."
@@ -114,6 +132,15 @@
           "related_source_title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
           "related_source_publication_date": "16/09/2026",
           "published_article_url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/24-febrero-conecta-votacion-proyectos-2026.html"
+        },
+        {
+          "type": "mercado_popular_vigente",
+          "detail": "La página oficial del Mercado Popular publica un punto semanal en 24 de Febrero, en Pablo Marín e Islas Malvinas, los martes de 9 a 14. El Municipio describe el sistema como comercio directo itinerante y pone a disposición espacio público, logística y puestos para comercializadores. La fuente no identifica las pymes o puestos participantes ni informa una novedad empresarial fechada; no se contabiliza como noticia empresarial.",
+          "source_url": "https://www.escobar.gob.ar/mercado-popular/",
+          "source_title": "Mercado Popular · Municipalidad de Escobar",
+          "source_publication_date": "No indicada en la página consultada",
+          "event_date": "Servicio semanal vigente al 02/12/2026; fecha de inicio no informada",
+          "consulted_at": "2026-12-02T05:01:00Z"
         }
       ],
       "excluded_leads": [
@@ -138,7 +165,8 @@
       "Matheu",
       "24 de Febrero"
     ],
-    "reason": "Se publicó una nota sobre la discrepancia entre la página de CONECTA, que todavía muestra abierta la votación, y el aviso municipal del 16/09, que extendió el plazo hasta el 25/09. Las propuestas productivas y comerciales identificadas en Matheu y 24 de Febrero no tienen resultados o ejecución acreditados; no se encontró una novedad empresarial reciente que permita cubrir esas dos localidades."
+    "reason": "Se publicó una nota de transporte de interés local para Matheu. La investigación comercial amplió las pistas verificables, pero no encontró novedades empresariales recientes elegibles en Matheu o 24 de Febrero.",
+    "other_articles_published": 1
   },
   "latest_run": {
     "consulted_at_utc": "2026-12-02T03:59:51Z",
@@ -222,5 +250,77 @@
       "Identificar comerciantes o productores con domicilio verificable en 24 de Febrero; el Mercado Popular no identifica a sus participantes.",
       "Revisar si se publican resultados o actas de adjudicación de CONECTA antes de tratar Centro Huertas o el corredor comercial como proyectos seleccionados."
     ]
+  },
+  "this_run": {
+    "run_date": "2026-12-02",
+    "verified_at": "2026-12-02T05:01:00Z",
+    "verified_at_local": "02/12/2026 02:01 ART",
+    "new_articles_published": [
+      {
+        "path": "noticias/ramal-503-matheu-estacion-2026.html",
+        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/ramal-503-matheu-estacion-2026.html",
+        "title": "La línea 503 sumó un ramal que conecta la terminal de Escobar con la estación de Matheu",
+        "locality": "Matheu",
+        "category": "Transporte y movilidad",
+        "event_date": "Semana del 9 al 15 de noviembre de 2026; día exacto no informado",
+        "publication_date": "2026-12-02",
+        "publication_time": "02:01 ART",
+        "is_business_coverage": false
+      }
+    ],
+    "sources_consulted": [
+      {
+        "url": "https://www.escobar.gob.ar/noticias/transporte-publico-escobar-suma-dos-nuevos-ramales-y-mas-colectivos-0-/",
+        "title": "Transporte público: Escobar suma dos nuevos ramales y más colectivos 0 km",
+        "publication_date": "2026-11-03",
+        "type": "fuente oficial"
+      },
+      {
+        "url": "https://eldiadeescobar.com.ar/transporte-urbano-lanzan-nuevos-servicios-desde-escobar-a-matheu-y-loma-verde/",
+        "title": "Transporte urbano: lanzan nuevos servicios desde Escobar a Matheu y Loma Verde",
+        "publication_date": "2026-11-03",
+        "type": "medio local"
+      },
+      {
+        "url": "https://www.siemprefly.com/dos-lineas-de-colectivos-de-escobar-suman-nuevos-ramales-como-seran-los-recorridos/",
+        "title": "Dos líneas de colectivos de Escobar suman nuevos ramales: cómo serán los recorridos",
+        "publication_date": "2026-11-11",
+        "type": "medio local"
+      },
+      {
+        "url": "https://norteonline.com.ar/escobar-sujarchuk-nuevos-ramales-colectivos-503-506/",
+        "title": "Escobar: Sujarchuk presentó nuevos ramales y defendió la coordinación con PBA y las empresas",
+        "publication_date": "2026-11-03",
+        "type": "medio local"
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "title": "Comercios locales",
+        "publication_date": null,
+        "type": "directorio oficial; pista, no noticia"
+      },
+      {
+        "url": "https://www.escobar.gob.ar/mercado-popular/",
+        "title": "Mercado Popular",
+        "publication_date": null,
+        "type": "servicio recurrente; pista, no noticia"
+      }
+    ],
+    "business_gap_decision": "Matheu y 24 de Febrero continúan sin una novedad empresarial reciente, fechada y no duplicada que cumpla el estándar de publicación. La cobertura empresarial permanece en 5/7.",
+    "five_pillars": {
+      "executive_dashboard": "Se conserva el conteo derivado de fichas verificadas; la nueva nota de transporte no suma cobertura empresarial.",
+      "geographic_discovery": "La nueva nota se incorpora al grupo territorial Matheu y enlaza una conexión comprobada; no se agregan pines ni límites inferidos.",
+      "distinctive_typography": "Evaluada; sin cambios para preservar cabecera gótica, papel marfil y serif editorial.",
+      "intelligence_records": "Nueva ficha individual con fecha del anuncio, ventana de inicio, fuentes y límites explícitos.",
+      "navigation_time_to_value": "La nueva ficha se agrega al archivo filtrable por localidad y a las ocho tarjetas de actualidad de portada."
+    },
+    "quality_gates": {
+      "source_pages_opened": true,
+      "duplicate_check": "Sin duplicado de la línea 503; la ficha existente de la línea 506 se mantiene separada por localidad y recorrido.",
+      "business_coverage_count_changed": false,
+      "automated_tests": "Pendientes de ejecución del workflow activado por el commit.",
+      "deployment": "Pendiente de confirmación de GitHub Pages.",
+      "live_visual_check": "La URL pública de GitHub Pages no fue accesible al verificador web en esta sesión."
+    }
   }
 }
