@@ -2,7 +2,7 @@
   "schema_version": 1,
   "product": "Vilanova AI Map Escobar",
   "description": "Directorio geográfico de comercios, empresas, universidades, centros culturales e instituciones municipales del Partido de Escobar.",
-  "updated_at": "2026-12-02T13:39:00-03:00",
+  "updated_at": "2026-12-02T19:56:00-03:00",
   "attribution": "Cartografía base © OpenStreetMap contributors. Los registros deben incluir fuente verificable y fecha de última verificación.",
   "policy": "No extraer ni copiar masivamente datos de Google Maps. Usar Google Maps únicamente como enlace externo de consulta. Incorporar registros con ubicación comprobada desde fuentes institucionales, directorios abiertos, OpenStreetMap u otras fuentes autorizadas.",
   "places": [
@@ -57,14 +57,32 @@
       "phone": "+54 348 462-4625",
       "website": "https://www.coto.com.ar/",
       "status": "publicado"
+    },
+    {
+      "id": "loma-verde-plaza-industrial-escobar",
+      "name": "Plaza Industrial Escobar",
+      "category": "empresa",
+      "category_label": "Parque industrial",
+      "locality": "Loma Verde",
+      "address": "Autopista Panamericana (RN 9), km 57,5, Loma Verde, Partido de Escobar, Buenos Aires, Argentina",
+      "lat": -34.30977,
+      "lon": -58.86249,
+      "source_url": "https://www.navarreteprop.com.ar/d/31204-PLAZA-INDUSTRIAL-ESCOBAR-en-Loma-Verde",
+      "source_name": "Navarrete Propiedades: ficha del emprendimiento, dirección y localidad; coordenadas del objeto industrial de OpenStreetMap consultadas mediante Mapcarta",
+      "coordinate_source_url": "https://mapcarta.com/es/W1135593555",
+      "verified_at": "2026-12-02T19:56:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Industrial+Escobar%2C+Panamericana+km+57.5%2C+Loma+Verde%2C+Escobar%2C+Argentina",
+      "website": "https://www.plazaindustrial.com.ar/",
+      "status": "publicado",
+      "coordinate_note": "Punto representativo del polígono industrial OSM way 1135593555; no representa la entrada ni una empresa individual."
     }
   ],
   "coverage_notes": {
-    "locality": "Garín",
-    "focus_area": "Avenida General Belgrano, corredor comercial",
-    "phase": "primera carga",
-    "added_count": 3,
-    "coverage_limit": "Se incorporan solo fichas con dirección y coordenadas explícitas contrastables. Otros comercios identificados sobre Belgrano quedan pendientes de georreferenciación individual; no se les asignan coordenadas aproximadas.",
+    "locality": "Cobertura parcial del Partido de Escobar",
+    "focus_area": "Garín (Avenida General Belgrano) y Loma Verde (Plaza Industrial Escobar)",
+    "phase": "segunda carga",
+    "added_count": 1,
+    "coverage_limit": "Cuatro fichas georreferenciadas verificadas: tres comercios en Garín y un polígono de parque industrial en Loma Verde. El punto de Plaza Industrial es el centro del objeto industrial OSM, no la entrada ni una firma radicada. Las otras cinco localidades todavía no tienen fichas completas. No se incorporan lugares sin fuente y coordenadas verificables.",
     "directories_consulted": [
       {
         "name": "Escobar Municipio — Comercios Locales",
@@ -126,6 +144,28 @@
         "source_url": "https://www.google.com/maps/search/?api=1&query=Tendy+Bazar+Av+General+Belgrano+402+Garin",
         "reason": "Ficha de negocio en Google Maps; falta corroboración de coordenada con fuente abierta."
       }
+    ],
+    "last_verification": "2026-12-02T19:56:00-03:00",
+    "latest_sources": [
+      {
+        "name": "Navarrete Propiedades — Plaza Industrial Escobar",
+        "url": "https://www.navarreteprop.com.ar/d/31204-PLAZA-INDUSTRIAL-ESCOBAR-en-Loma-Verde"
+      },
+      {
+        "name": "Mapcarta — objeto Plaza Industrial Escobar basado en OpenStreetMap",
+        "url": "https://mapcarta.com/es/W1135593555"
+      },
+      {
+        "name": "OpenStreetMap — way 1135593555",
+        "url": "https://www.openstreetmap.org/way/1135593555"
+      }
+    ],
+    "pending_localities": [
+      "Belén de Escobar",
+      "Ingeniero Maschwitz",
+      "Maquinista Savio",
+      "Matheu",
+      "24 de Febrero"
     ]
   }
 }
