@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "product": "Vilanova AI Map Escobar",
+  "description": "Directorio geográfico de comercios, empresas, universidades, centros culturales e instituciones municipales del Partido de Escobar.",
+  "updated_at": null,
+  "attribution": "Cartografía base © OpenStreetMap contributors. Los registros deben incluir fuente verificable y fecha de última verificación.",
+  "policy": "No extraer ni copiar masivamente datos de Google Maps. Usar Google Maps únicamente como enlace externo de consulta. Incorporar registros con ubicación comprobada desde fuentes institucionales, directorios abiertos, OpenStreetMap u otras fuentes autorizadas.",
+  "places": []
+}
