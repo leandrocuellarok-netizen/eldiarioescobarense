@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T14:30:26.868658+00:00",
-  "generated_at_local": "02/12/2026 11:30 ART",
+  "generated_at": "2026-12-02T15:02:20Z",
+  "generated_at_local": "02/12/2026 12:02 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -31,11 +31,11 @@
   "discovery_coverage": {
     "with_external_lead": [
       "Ingeniero Maschwitz",
-      "Loma Verde"
+      "Loma Verde",
+      "Garín"
     ],
     "without_external_lead": [
       "Belén de Escobar",
-      "Garín",
       "Maquinista Savio",
       "Matheu",
       "24 de Febrero"
@@ -161,6 +161,29 @@
       "source_count": 5,
       "source_consulted_at": "2026-12-02T08:02:00-03:00",
       "source_consulted_local": "02/12/2026 08:02 ART"
+    },
+    {
+      "locality": "Garín",
+      "locality_slug": "garin",
+      "title": "Hönecker cerró su planta en Garín y frenó un proyecto industrial en Belén",
+      "summary": "La empresa desactivó la fábrica donde trabajaban más de 30 personas y redujo su producción. Las fuentes no informaron la situación laboral individual; la planta de Ingeniero Maschwitz continúa operativa.",
+      "category": "Economía e industria",
+      "article_path": "honecker-cierre-planta-garin-2026.html",
+      "article_url": "noticias/honecker-cierre-planta-garin-2026.html",
+      "event_date": "2026-11",
+      "event_date_local": "Noviembre de 2026 · día exacto no informado",
+      "published_at": "2026-12-02T12:02:00-03:00",
+      "published_local": "02/12/2026 12:02 ART",
+      "source_urls": [
+        "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
+        "https://www.iprofesional.com/actualidad/469574-reconocida-marca-de-alfajores-cerro-cinco-locales-y-una-fabrica",
+        "https://www.canal26.com/economia/2026/11/23/una-reconocida-fabrica-argentina-de-alfajores-cerro-cinco-sucursales-bajo-su-produccion-y-freno-una-nueva-planta-industrial/"
+      ],
+      "source_url": "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
+      "source_domain": "eldiadeescobar.com.ar",
+      "source_count": 3,
+      "source_consulted_at": "2026-12-02T15:02:20Z",
+      "source_consulted_local": "02/12/2026 12:02 ART"
     }
   ],
   "stories": [
@@ -193,6 +216,21 @@
       "discovered_at": "2026-12-01T20:09:20.501143+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
+    },
+    {
+      "id": "honecker-garin-2026-11",
+      "locality": "Garín",
+      "locality_slug": "garin",
+      "title": "Hönecker cerró su planta en Garín y frenó un proyecto industrial en Belén",
+      "summary": "El Día de Escobar informó el cierre de la planta de Garín, donde trabajaban más de 30 personas; iProfesional y Canal 26 corroboraron el cierre y la continuidad de la producción en Ingeniero Maschwitz.",
+      "source_name": "eldiadeescobar.com.ar",
+      "source_url": "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
+      "source_domain": "eldiadeescobar.com.ar",
+      "published_at": "2026-11-18T00:00:00Z",
+      "published_local": "18/11/2026",
+      "discovered_at": "2026-12-02T15:02:20Z",
+      "status": "fuente_publica_accesible",
+      "method": "Búsqueda web actual, apertura de la nota local y corroboración con iProfesional y Canal 26; ficha individual publicada en La Gaceta."
     }
   ]
 }
