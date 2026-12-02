@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "created_at": "2026-12-02T02:46:00Z",
-  "created_at_local": "01/12/2026 23:46 ART",
+  "created_at": "2026-12-02T02:55:54Z",
+  "created_at_local": "01/12/2026 23:55 ART",
   "purpose": "Documentar la investigación de cobertura empresarial pendiente en Matheu y 24 de Febrero. Este registro no constituye una noticia ni suma localidades al indicador de cobertura.",
   "editorial_rule": "No convertir directorios, promociones vencidas o servicios permanentes en noticias de aperturas, inversiones, empleo o actividad empresarial reciente. No duplicar notas ya publicadas.",
   "localities": {
@@ -38,9 +38,48 @@
           "source_publication_date": "No indicada",
           "event_date": "No informada",
           "consulted_at": "2026-12-02T02:46:00Z"
+        },
+        {
+          "type": "empresa_identificada_sin_novedad",
+          "detail": "El sitio institucional de Molino Matheu ubica la planta en Matheu y declara 16.000 toneladas de capacidad total de acopio. Informa capacidades nominales de 60 toneladas por hora para descarga, prelimpieza y secado, y 700 toneladas por día para la planta de alimento balanceado. También dice que la construcción del molino harinero de trigo fue contratada a Prillwitz y que se prevé una molienda de 250 toneladas diarias; no confirma que esa unidad esté terminada o en operación. La página no informa una novedad reciente fechada.",
+          "source_url": "https://molinomatheu.com.ar/",
+          "source_title": "Molino Matheu · Planta de almacenamiento de granos y cereales",
+          "source_publication_date": "No indicada",
+          "event_date": "No se identifica un hecho empresarial reciente",
+          "consulted_at": "2026-12-02T02:55:54Z"
+        },
+        {
+          "type": "empresa_identificada_sin_novedad",
+          "detail": "Molino Mayal describe harinas orgánicas de trigo, centeno, espelta y granos antiguos molidos a piedra en su molino de Matheu. El sitio muestra una dirección en avenida Sarmiento 1156 y metadatos de página fechados el 28/10/2026, pero no anuncia una apertura, inversión, contratación, ampliación o lanzamiento reciente.",
+          "source_url": "https://www.molinomayal.com/",
+          "source_title": "Molino Mayal · Harinas orgánicas molidas a piedra",
+          "source_publication_date": "No se identifica fecha de publicación de una noticia; metadatos de página: 28/10/2026",
+          "event_date": "No se identifica un hecho empresarial reciente",
+          "consulted_at": "2026-12-02T02:55:54Z"
+        },
+        {
+          "type": "empresa_identificada_sin_novedad",
+          "detail": "Don Acero se presenta como fabricante de depósitos y armarios de acero galvanizado y publica una dirección en Moreno 28, Matheu. La página institucional describe sus productos y misión, pero no contiene un anuncio empresarial reciente fechado.",
+          "source_url": "https://donacero.com.ar/quienessomos/",
+          "source_title": "Quiénes Somos · Don Acero",
+          "source_publication_date": "No indicada",
+          "event_date": "No se identifica un hecho empresarial reciente",
+          "consulted_at": "2026-12-02T02:55:54Z"
+        },
+        {
+          "type": "propuesta_productiva_sin_ejecucion_acreditada",
+          "detail": "La página oficial de CONECTA lista 33 proyectos para Matheu e incluye Centro Huertas: provisión de herramientas y maquinarias para optimizar la producción hortícola, con 5 puntos en la ficha. La plataforma muestra la votación abierta, pero el aviso oficial del 16/09 había extendido el plazo hasta el 25/09. No se encontró un resultado, una adjudicación ni evidencia de compra o entrega; no se contabiliza como noticia empresarial.",
+          "source_url": "https://www.escobar.gob.ar/conecta/",
+          "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
+          "source_publication_date": "No indicada en la página",
+          "event_date": "Propuesta publicada en el listado consultado el 01/12/2026; ejecución no informada",
+          "consulted_at": "2026-12-02T02:55:54Z",
+          "related_source_url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+          "related_source_title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
+          "related_source_publication_date": "16/09/2026"
         }
       ],
-      "next_verification": "Buscar anuncios fechados de ampliación, inversión, contrataciones, producción, exportaciones, capacitación o cambios comerciales de empresas identificadas en Matheu. No volver a contabilizar el Finde Gastronómico como noticia nueva."
+      "next_verification": "Verificar si Molino Matheu puso en marcha el molino harinero anunciado como proyectado; buscar anuncios fechados de producción, inversión, contrataciones o exportaciones de Molino Matheu, Molino Mayal, Don Acero y otros negocios identificados. Revisar si el proyecto Centro Huertas fue seleccionado y ejecutado cuando el Municipio publique resultados; no tratarlo como hecho mientras siga siendo una propuesta."
     },
     "24 de Febrero": {
       "status": "brecha_de_novedad_empresarial",
@@ -62,6 +101,19 @@
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "No informada",
           "consulted_at": "2026-12-02T02:46:00Z"
+        },
+        {
+          "type": "propuesta_de_mejora_de_zona_comercial_sin_ejecucion_acreditada",
+          "detail": "CONECTA lista 14 proyectos para 24 de Febrero. Entre ellos, 24 de Febrero Corredor Urbano propone reparar veredas existentes en la zona comercial e incorporar mobiliario urbano e iluminación; la ficha le asigna 45 puntos. La misma página muestra la votación como abierta, pero un aviso municipal del 16/09 informó que el plazo se extendía hasta el 25/09. No se localizó una reapertura, nuevo plazo, resultado o ejecución. El puntaje no es dinero ni prueba de selección.",
+          "source_url": "https://www.escobar.gob.ar/conecta/",
+          "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
+          "source_publication_date": "No indicada en la página",
+          "event_date": "Estado de página consultado el 01/12/2026; fecha de ejecución no informada",
+          "consulted_at": "2026-12-02T02:55:54Z",
+          "related_source_url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+          "related_source_title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
+          "related_source_publication_date": "16/09/2026",
+          "published_article_url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/24-febrero-conecta-votacion-proyectos-2026.html"
         }
       ],
       "excluded_leads": [
@@ -73,13 +125,33 @@
           ]
         }
       ],
-      "next_verification": "Identificar, mediante fuentes públicas oficiales y publicaciones empresariales fechadas, comerciantes, productores o cooperativas con domicilio verificable en 24 de Febrero y buscar anuncios recientes. No asignar al barrio negocios de Garín sin dirección comprobada."
+      "next_verification": "Comprobar si el Municipio publica una reapertura, nuevo plazo o resultados del Presupuesto Participativo 2026 y seguir el eventual avance del corredor comercial. Identificar puestos, comerciantes o productores con domicilio verificable en 24 de Febrero; el Mercado Popular y los proyectos de infraestructura no sustituyen una noticia empresarial de una pyme identificada."
     }
   },
   "conclusion": {
-    "new_articles_published": 0,
+    "new_articles_published": 1,
+    "new_article_url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/24-febrero-conecta-votacion-proyectos-2026.html",
+    "new_article_classification": "Actualización de servicio público sobre una inconsistencia entre dos páginas municipales; no es noticia empresarial.",
     "business_coverage_count_change": 0,
     "business_coverage_remains": "5/7",
-    "reason": "No se encontró una novedad empresarial reciente, fechada y no duplicada que cumpla los criterios editoriales para Matheu o 24 de Febrero."
+    "business_gaps": [
+      "Matheu",
+      "24 de Febrero"
+    ],
+    "reason": "Se publicó una nota sobre la discrepancia entre la página de CONECTA, que todavía muestra abierta la votación, y el aviso municipal del 16/09, que extendió el plazo hasta el 25/09. Las propuestas productivas y comerciales identificadas en Matheu y 24 de Febrero no tienen resultados o ejecución acreditados; no se encontró una novedad empresarial reciente que permita cubrir esas dos localidades."
+  },
+  "latest_run": {
+    "consulted_at_utc": "2026-12-02T02:55:54Z",
+    "consulted_at_local": "01/12/2026 23:55 ART",
+    "official_sources_opened": [
+      "https://www.escobar.gob.ar/conecta/",
+      "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+      "https://www.escobar.gob.ar/municipio/comercios-locales/",
+      "https://www.escobar.gob.ar/municipio/mercado-popular/",
+      "https://molinomatheu.com.ar/",
+      "https://www.molinomayal.com/",
+      "https://donacero.com.ar/quienessomos/"
+    ],
+    "limitation": "No se halló una noticia empresarial reciente y fechada para Matheu ni 24 de Febrero. Los sitios empresariales consultados son perfiles institucionales, no anuncios de novedades."
   }
 }
