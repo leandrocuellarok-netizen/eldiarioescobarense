@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-label="TRÁNSITO: Movilidad y normas urbanas">
+ <rect width="340" height="210" fill="#eee5d4"/><path d="M0 170 H340" stroke="#c8bba7" stroke-width="2"/>
+ <circle cx="170" cy="98" r="77" fill="#6b2924" opacity=".13"/>
+ <g fill="#6b2924"><path d="M130 165 L155 40 H185 L210 165Z"/><path d="M170 50 V80 M170 100 V125 M170 145 V160" stroke="#f4ead7" stroke-width="6"/></g>
+ <path d="M20 20 H320 M20 190 H320" stroke="#6b2924" stroke-width="1" opacity=".45"/>
+ <text x="22" y="32" fill="#6b2924" font-family="Georgia,serif" font-size="11" letter-spacing="2">TRÁNSITO</text>
+ <text x="22" y="194" fill="#29251f" font-family="Georgia,serif" font-size="12">Movilidad y normas urbanas</text>
+ </svg>
