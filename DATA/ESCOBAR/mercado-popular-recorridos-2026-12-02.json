@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "record_type": "guia_de_servicio_territorial",
+  "title": "Recorridos del Mercado Popular de Escobar por localidad",
+  "source": {
+    "title": "Mercado Popular de Escobar · Municipalidad de Escobar",
+    "url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+    "publication_date": null,
+    "publication_date_status": "La página consultada no informa fecha de publicación ni de última actualización.",
+    "consulted_at": "2026-12-02T05:58:48Z",
+    "consulted_at_local": "02/12/2026 02:58:48 ART",
+    "evidence": "La Municipalidad describe el mercado como un espacio itinerante de venta directa. Indica que organiza el itinerario y facilita espacio público, logística y puestos; también declara adhesión a Mercados Bonaerenses y descuentos de Cuenta DNI."
+  },
+  "limitations": [
+    "La fuente no identifica por nombre o razón social a los comercializadores ni a los puestos que concurren.",
+    "El cronograma está publicado en una página sin fecha de actualización visible; verificar cambios en la fuente municipal antes de trasladarse.",
+    "Los enlaces de mapas reproducen únicamente ubicaciones publicadas por la Municipalidad. No representan límites oficiales de barrios o localidades."
+  ],
+  "localities": [
+    {
+      "name": "Belén de Escobar",
+      "slug": "belen-de-escobar",
+      "routes": [
+        {
+          "days": "Lunes",
+          "time": "08:00–17:00",
+          "place": "Recorrido por Villa Bourdet, Escuela 4, Villa Marconi, Stone, San Marcos y San Luis",
+          "map_url": null
+        },
+        {
+          "days": "Martes",
+          "time": "14:00–16:00",
+          "place": "Los Robles, Provincias Unidas, Bardessono y Lambertuchi",
+          "map_url": null
+        },
+        {
+          "days": "Miércoles",
+          "time": "14:00–16:00",
+          "place": "La Victoria, Dacunto y Mirador",
+          "map_url": null
+        },
+        {
+          "days": "Jueves",
+          "time": "14:00–17:00",
+          "place": "La Chechela, Villa Bote, El Matadero, Donatelli y Las Lomas; cada 14 días",
+          "map_url": null
+        },
+        {
+          "days": "Viernes",
+          "time": "08:00–17:00",
+          "place": "Villa Vallier, El Candil, Los Cuatro Vientos y Villa Alegre",
+          "map_url": null
+        }
+      ]
+    },
+    {
+      "name": "Garín",
+      "slug": "garin",
+      "routes": [
+        {
+          "days": "Martes",
+          "time": "09:00–14:00",
+          "place": "Barrio Cabot: San Javier y calle 14",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=San+Javier+y+calle+14%2C+Gar%C3%ADn%2C+Escobar%2C+Buenos+Aires"
+        },
+        {
+          "days": "Viernes",
+          "time": "09:00–14:00",
+          "place": "Lamberti y Belgrano",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Lamberti+y+Belgrano%2C+Gar%C3%ADn%2C+Escobar%2C+Buenos+Aires"
+        }
+      ]
+    },
+    {
+      "name": "Ingeniero Maschwitz",
+      "slug": "ingeniero-maschwitz",
+      "routes": [
+        {
+          "days": "Martes",
+          "time": "14:00–17:00",
+          "place": "Plaza de la Rotonda: Lambaré y Carriego",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Lambar%C3%A9+y+Carriego%2C+Ingeniero+Maschwitz%2C+Escobar%2C+Buenos+Aires"
+        },
+        {
+          "days": "Miércoles",
+          "time": "09:00–14:00",
+          "place": "Plaza de la Rotonda: Lambaré y Carriego",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Lambar%C3%A9+y+Carriego%2C+Ingeniero+Maschwitz%2C+Escobar%2C+Buenos+Aires"
+        },
+        {
+          "days": "Sábado, cada 14 días",
+          "time": "09:00–14:00",
+          "place": "Polideportivo: El Dorado y Villanueva",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=El+Dorado+y+Villanueva%2C+Ingeniero+Maschwitz%2C+Escobar%2C+Buenos+Aires"
+        }
+      ]
+    },
+    {
+      "name": "Maquinista Savio",
+      "slug": "maquinista-savio",
+      "routes": [
+        {
+          "days": "Miércoles",
+          "time": "14:00–17:00",
+          "place": "Barrio Amancay: Maipú y El Colibrí, frente a la Escuela 25",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Maip%C3%BA+y+El+Colibr%C3%AD%2C+Maquinista+Savio%2C+Escobar%2C+Buenos+Aires"
+        }
+      ]
+    },
+    {
+      "name": "Matheu",
+      "slug": "matheu",
+      "routes": [
+        {
+          "days": "Lunes y jueves",
+          "time": "09:00–14:00",
+          "place": "Canesi 290",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Canesi+290%2C+Matheu%2C+Escobar%2C+Buenos+Aires"
+        }
+      ]
+    },
+    {
+      "name": "Loma Verde",
+      "slug": "loma-verde",
+      "routes": [
+        {
+          "days": "Sábado",
+          "time": "09:00–14:00",
+          "place": "Los Cerros y Colectora Oeste",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Los+Cerros+y+Colectora+Oeste%2C+Loma+Verde%2C+Escobar%2C+Buenos+Aires"
+        }
+      ]
+    },
+    {
+      "name": "24 de Febrero",
+      "slug": "24-de-febrero",
+      "routes": [
+        {
+          "days": "Martes",
+          "time": "09:00–14:00",
+          "place": "Pablo Marín e Islas Malvinas",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=Pablo+Mar%C3%ADn+e+Islas+Malvinas%2C+Escobar%2C+Buenos+Aires"
+        }
+      ]
+    }
+  ]
+}
