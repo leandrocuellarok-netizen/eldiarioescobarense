@@ -3,13 +3,13 @@
   "published_count": 47,
   "source_documented_count": 47,
   "source_missing_count": 0,
-  "consultation_recorded_count": 25,
-  "source_consulted_at_count": 25,
-  "consultation_pending_count": 22,
+  "consultation_recorded_count": 24,
+  "source_consulted_at_count": 24,
+  "consultation_pending_count": 23,
   "event_date_recorded_count": 11,
-  "source_publication_date_count": 66,
-  "record_quality_complete_count": 25,
-  "record_quality_pending_count": 22,
+  "source_publication_date_count": 67,
+  "record_quality_complete_count": 24,
+  "record_quality_pending_count": 23,
   "evidence_note_count": 47,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -33,10 +33,20 @@
     "label": "02/12/2026 03:58 ART",
     "path": "24-febrero-conecta-votacion-proyectos-2026.html"
   },
-  "verification_queue_count": 22,
+  "verification_queue_count": 23,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 14,
+  "verification_queue_omitted_count": 15,
   "verification_queue": [
+    {
+      "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
+      "title": "Empresas y comercios de Escobar pueden sumarse a la Red Sostenible hasta el 30 de diciembre",
+      "locality": "Partido de Escobar",
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 2,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
+    },
     {
       "path": "bess-maschwitz-suspension-60-dias.html",
       "title": "El proyecto BESS quedó en pausa: informan una suspensión de obras por 60 días",
@@ -101,16 +111,6 @@
       "path": "colonia-adultos-mayores-loma-verde-2027.html",
       "title": "El Club Italiano de Loma Verde será sede de la Colonia de Verano para adultos mayores",
       "locality": "Loma Verde",
-      "published_at": "2026-11-30T14:30:00-03:00",
-      "published_label": "30/11/2026 14:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 2,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
-    },
-    {
-      "path": "colonia-integrada-matheu-2027.html",
-      "title": "Matheu será sede de la Colonia Integrada para personas con discapacidad mayores de 14 años",
-      "locality": "Matheu",
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "record_status": "consulta_pendiente",
@@ -1903,29 +1903,35 @@
     {
       "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
       "title": "Empresas y comercios de Escobar pueden sumarse a la Red Sostenible hasta el 30 de diciembre",
-      "deck": "La Municipalidad abrió la inscripción el 10 de noviembre. Para participar se requiere pertenecer al distrito, completar una capacitación virtual y trabajar activamente en sostenibilidad.",
+      "deck": "La Municipalidad abrió la convocatoria el 10 de noviembre. Está dirigida a industrias, pymes, comercios, hoteles, emprendimientos y otras organizaciones del partido, con incorporación prevista para el primer trimestre de 2027.",
       "locality": "Partido de Escobar",
-      "location_detail": null,
+      "location_detail": "Alcance distrital",
       "category": "Empresas y sostenibilidad",
-      "published_at": "2026-11-30T17:00:00-03:00",
-      "published_label": "30/11/2026 17:00 ART",
+      "published_at": null,
+      "published_label": null,
       "event_date": null,
       "event_date_status": "no_identificada",
       "source_urls": [
+        "https://escobar360.escobar.gob.ar/",
         "https://www.escobar.gob.ar/noticias/escobar-abrio-la-convocatoria-para-que-empresas-y-comercios-midan-redu/"
       ],
       "source_records": [
         {
           "url": "https://www.escobar.gob.ar/noticias/escobar-abrio-la-convocatoria-para-que-empresas-y-comercios-midan-redu/",
-          "attribution": "Municipalidad de Escobar: “Escobar abrió la convocatoria para que empresas y comercios midan, reduzcan y compensen su huella de carbono”. Publicación: 10 de noviembre de 2026. Consulta: 30 de noviembre de 2026, 17:00.",
+          "attribution": "Municipalidad de Escobar: “Escobar abrió la convocatoria para que empresas y comercios midan, reduzcan y compensen su huella de carbono”. Publicación: 10 de noviembre de 2026; la fuente no informa hora de publicación.",
           "publication_date": "2026-11-10"
+        },
+        {
+          "url": "https://escobar360.escobar.gob.ar/",
+          "attribution": "Escobar 360: portal municipal donde figura la tarjeta “Red Sostenible para el Desarrollo”. Consulta: 2 de diciembre de 2026.",
+          "publication_date": "2026-12-02"
         }
       ],
-      "source_count": 1,
-      "source_consulted_at": "2026-11-30T17:00:00-03:00",
-      "consultation_recorded": true,
+      "source_count": 2,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
-      "record_status": "consulta_y_alcance_registrados",
+      "record_status": "fecha_publicacion_no_identificada",
       "business_category": true
     },
     {
