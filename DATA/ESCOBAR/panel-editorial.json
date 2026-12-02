@@ -1383,7 +1383,7 @@
     {
       "path": "loma-verde-nuevos-centros-comerciales.html",
       "title": "Loma Verde suma nuevos polos comerciales: QUO abrió y otros dos avanzan",
-      "deck": "QUO abrió el 24 de noviembre. MDZ informó que cinco espacios gastronómicos iniciaron actividad en la primera etapa; Paseo Loma Verde y Paseo del Haras siguen en distintas fases de desarrollo.",
+      "deck": "QUO abrió el 24 de noviembre y otros dos desarrollos avanzan. El sitio comercial de Portal Haras publica cifras distintas de las difundidas por la prensa sobre el proyecto mixto de Loma Verde; la discrepancia queda expresamente abierta.",
       "locality": "Loma Verde",
       "location_detail": null,
       "category": "Economía y empresas",
@@ -1392,6 +1392,8 @@
       "event_date": "2026-11-24",
       "event_date_status": "identificada",
       "source_urls": [
+        "https://portalharas.com/",
+        "https://skyterra.com.ar/",
         "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
         "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
         "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/"
@@ -1408,13 +1410,23 @@
           "publication_date": null
         },
         {
+          "url": "https://portalharas.com/",
+          "attribution": "Portal Haras: sitio comercial del proyecto; describe los sectores Paseo del Haras y Villa del Haras, su ubicación y su composición actual publicada",
+          "publication_date": null
+        },
+        {
+          "url": "https://skyterra.com.ar/",
+          "attribution": "Skyterra: sitio institucional del estudio, enlazado desde la web de Portal Haras",
+          "publication_date": null
+        },
+        {
           "url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
           "attribution": "MDZ, Sergio Lanzafame, 30/11/2026 13:20: apertura de QUO, cinco espacios gastronómicos en la primera etapa y cronograma previsto de las siguientes etapas",
           "publication_date": null
         }
       ],
-      "source_count": 3,
-      "source_consulted_at": "2026-12-02T00:59:00-03:00",
+      "source_count": 5,
+      "source_consulted_at": "2026-12-02T08:02:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",

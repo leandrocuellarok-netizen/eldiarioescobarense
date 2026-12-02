@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T10:11:58.965348+00:00",
-  "generated_at_local": "02/12/2026 07:11 ART",
+  "generated_at": "2026-12-02T11:06:30.005728+00:00",
+  "generated_at_local": "02/12/2026 08:06 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -141,7 +141,7 @@
       "locality": "Loma Verde",
       "locality_slug": "loma-verde",
       "title": "Loma Verde suma nuevos polos comerciales: QUO abrió y otros dos avanzan",
-      "summary": "QUO abrió el 24 de noviembre. MDZ informó que cinco espacios gastronómicos iniciaron actividad en la primera etapa; Paseo Loma Verde y Paseo del Haras siguen en distintas fases de desarrollo.",
+      "summary": "QUO abrió el 24 de noviembre y otros dos desarrollos avanzan. El sitio comercial de Portal Haras publica cifras distintas de las difundidas por la prensa sobre el proyecto mixto de Loma Verde; la discrepancia queda expresamente abierta.",
       "category": "Economía y empresas",
       "article_path": "loma-verde-nuevos-centros-comerciales.html",
       "article_url": "noticias/loma-verde-nuevos-centros-comerciales.html",
@@ -150,15 +150,17 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_local": "30/11/2026 13:30 ART",
       "source_urls": [
+        "https://portalharas.com/",
+        "https://skyterra.com.ar/",
         "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
         "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
         "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/"
       ],
-      "source_url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
-      "source_domain": "www.iprofesional.com",
-      "source_count": 3,
-      "source_consulted_at": "2026-12-02T00:59:00-03:00",
-      "source_consulted_local": "02/12/2026 00:59 ART"
+      "source_url": "https://portalharas.com/",
+      "source_domain": "portalharas.com",
+      "source_count": 5,
+      "source_consulted_at": "2026-12-02T08:02:00-03:00",
+      "source_consulted_local": "02/12/2026 08:02 ART"
     }
   ],
   "stories": [
