@@ -338,7 +338,7 @@
       "source_records": [
         {
           "url": "https://www.escobar.gob.ar/conecta/",
-          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Consulta editorial: 02/12/2026 10:02 ART. Enumera 14 proyectos para 24 de Febrero, mantiene la etapa 4 de 5 como votación abierta e informa un presupuesto general de $450 millones por localidad. La ficha del corredor comercial conserva 45 puntos. No presenta fecha visible de última actualización.",
+          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Consulta editorial: 02/12/2026 15:10 ART. Enumera 14 proyectos para 24 de Febrero, mantiene la etapa 4 de 5 como votación abierta e informa un presupuesto general de $450 millones por localidad. La ficha del corredor comercial conserva 45 puntos. No presenta fecha visible de última actualización.",
           "publication_date": null
         },
         {
@@ -348,7 +348,7 @@
         }
       ],
       "source_count": 2,
-      "source_consulted_at": "2026-12-02T10:02:00-03:00",
+      "source_consulted_at": "2026-12-02T15:10:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
