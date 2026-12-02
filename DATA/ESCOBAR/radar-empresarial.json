@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T10:09:37.958075+00:00",
-  "generated_at_local": "02/12/2026 07:09 ART",
+  "generated_at": "2026-12-02T10:11:58.965348+00:00",
+  "generated_at_local": "02/12/2026 07:11 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -65,8 +65,8 @@
       "source_url": "https://alternativaenpapel.com.ar/2026/12/01/vital-inauguro-su-nuevo-mayorista-en-escobar-con-una-inversion-de-us-25-millones-y-150-puestos-de-trabajo/",
       "source_domain": "alternativaenpapel.com.ar",
       "source_count": 6,
-      "source_consulted_at": "2026-12-02T07:04:00-03:00",
-      "source_consulted_local": "02/12/2026 07:04 ART"
+      "source_consulted_at": "2026-12-02T07:11:00-03:00",
+      "source_consulted_local": "02/12/2026 07:11 ART"
     },
     {
       "locality": "Garín",
