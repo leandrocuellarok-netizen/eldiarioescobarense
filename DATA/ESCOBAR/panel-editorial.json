@@ -3,13 +3,13 @@
   "published_count": 49,
   "source_documented_count": 49,
   "source_missing_count": 0,
-  "consultation_recorded_count": 23,
-  "source_consulted_at_count": 23,
-  "consultation_pending_count": 26,
+  "consultation_recorded_count": 22,
+  "source_consulted_at_count": 22,
+  "consultation_pending_count": 27,
   "event_date_recorded_count": 13,
   "source_publication_date_count": 76,
-  "record_quality_complete_count": 23,
-  "record_quality_pending_count": 26,
+  "record_quality_complete_count": 22,
+  "record_quality_pending_count": 27,
   "evidence_note_count": 49,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -33,10 +33,20 @@
     "label": "02/12/2026 16:00 ART",
     "path": "martin-fierro-salud-escobar-acceso-equitativo-2026.html"
   },
-  "verification_queue_count": 7,
+  "verification_queue_count": 27,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 0,
+  "verification_queue_omitted_count": 19,
   "verification_queue": [
+    {
+      "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
+      "title": "Empresas y comercios de Escobar pueden sumarse a la Red Sostenible hasta el 30 de diciembre",
+      "locality": "Partido de Escobar",
+      "published_at": null,
+      "published_label": null,
+      "record_status": "fecha_publicacion_no_identificada",
+      "source_count": 2,
+      "next_action": "Confirmar la fecha y hora de publicación de la ficha."
+    },
     {
       "path": "bess-maschwitz-suspension-60-dias.html",
       "title": "El proyecto BESS quedó en pausa: informan una suspensión de obras por 60 días",
@@ -2005,8 +2015,8 @@
       "locality": "Partido de Escobar",
       "location_detail": "Alcance distrital",
       "category": "Empresas y sostenibilidad",
-      "published_at": "2026-11-30T17:00:00-03:00",
-      "published_label": "30/11/2026 17:00 ART",
+      "published_at": null,
+      "published_label": null,
       "event_date": null,
       "event_date_status": "no_identificada",
       "source_urls": [
@@ -2026,10 +2036,10 @@
         }
       ],
       "source_count": 2,
-      "source_consulted_at": "2026-12-02T19:00:00-03:00",
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
-      "record_status": "consulta_y_publicacion_documentadas",
+      "record_status": "fecha_publicacion_no_identificada",
       "business_category": true
     },
     {

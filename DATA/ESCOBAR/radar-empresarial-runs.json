@@ -3491,6 +3491,110 @@
           "error": "HTTP Error 429: Too Many Requests"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-02T22:01:17.661579+00:00",
+      "checked_at_local": "02/12/2026 19:01 ART",
+      "feeds_ok": 6,
+      "items_checked": 30,
+      "new_stories": 1,
+      "new_localities": [
+        "loma-verde"
+      ],
+      "covered_localities": [
+        "Belén de Escobar",
+        "Garín",
+        "Maquinista Savio",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Ingeniero Maschwitz",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "published_business_records": 4,
+      "discovery_localities": [
+        "Ingeniero Maschwitz",
+        "Loma Verde"
+      ],
+      "discovery_coverage_gaps": [
+        "Belén de Escobar",
+        "Garín",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS",
+        "Google News RSS"
+      ],
+      "rejection_counts": {
+        "contenido_no_empresarial_en_titular_o_bajada": 6,
+        "mencion_territorial_no_confirmada": 7,
+        "enlace_editorial_no_resuelto": 7
+      },
+      "errors": [
+        {
+          "locality": "Belén de Escobar",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Belén de Escobar",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Garín",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Garín",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "Google News RSS",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "24 de Febrero",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "24 de Febrero",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ]
     }
   ]
 }
