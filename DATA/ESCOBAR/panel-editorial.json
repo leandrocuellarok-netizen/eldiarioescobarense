@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 45,
-  "source_documented_count": 45,
+  "published_count": 46,
+  "source_documented_count": 46,
   "source_missing_count": 0,
-  "consultation_recorded_count": 23,
-  "source_consulted_at_count": 23,
+  "consultation_recorded_count": 24,
+  "source_consulted_at_count": 24,
   "consultation_pending_count": 22,
   "event_date_recorded_count": 9,
-  "source_publication_date_count": 53,
-  "record_quality_complete_count": 23,
+  "source_publication_date_count": 57,
+  "record_quality_complete_count": 24,
   "record_quality_pending_count": 22,
-  "evidence_note_count": 45,
+  "evidence_note_count": 46,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -27,11 +27,11 @@
   "district_article_count": 7,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero",
-    "locality": "24 de Febrero",
-    "published_at": "2026-12-01T23:55:00-03:00",
-    "label": "01/12/2026 23:55 ART",
-    "path": "24-febrero-conecta-votacion-proyectos-2026.html"
+    "title": "La línea 503 sumó un ramal que conecta la terminal de Escobar con la estación de Matheu",
+    "locality": "Matheu",
+    "published_at": "2026-12-02T02:01:00-03:00",
+    "label": "02/12/2026 02:01 ART",
+    "path": "ramal-503-matheu-estacion-2026.html"
   },
   "verification_queue_count": 22,
   "verification_queue_limit": 8,
@@ -149,8 +149,8 @@
     },
     {
       "name": "Matheu",
-      "article_count": 2,
-      "source_documented_count": 2,
+      "article_count": 3,
+      "source_documented_count": 3,
       "business_articles_with_sources": 0,
       "business_coverage": false
     },
@@ -304,6 +304,10 @@
     },
     {
       "name": "Transporte y actividad productiva",
+      "count": 1
+    },
+    {
+      "name": "Transporte y movilidad",
       "count": 1
     },
     {
@@ -1679,6 +1683,52 @@
       "business_category": false
     },
     {
+      "path": "ramal-503-matheu-estacion-2026.html",
+      "title": "La línea 503 sumó un ramal que conecta la terminal de Escobar con la estación de Matheu",
+      "deck": "El ramal H de Línea Sesenta une la terminal de Belén de Escobar con la estación ferroviaria de Matheu. El Municipio lo anunció el 3 de noviembre y un medio local informó que comenzó a operar durante la semana siguiente; no se encontró un horario oficial actualizado.",
+      "locality": "Matheu",
+      "location_detail": null,
+      "category": "Transporte y movilidad",
+      "published_at": "2026-12-02T02:01:00-03:00",
+      "published_label": "02/12/2026 02:01 ART",
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://eldiadeescobar.com.ar/transporte-urbano-lanzan-nuevos-servicios-desde-escobar-a-matheu-y-loma-verde/",
+        "https://norteonline.com.ar/escobar-sujarchuk-nuevos-ramales-colectivos-503-506/",
+        "https://www.escobar.gob.ar/noticias/transporte-publico-escobar-suma-dos-nuevos-ramales-y-mas-colectivos-0-/",
+        "https://www.siemprefly.com/dos-lineas-de-colectivos-de-escobar-suman-nuevos-ramales-como-seran-los-recorridos/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/noticias/transporte-publico-escobar-suma-dos-nuevos-ramales-y-mas-colectivos-0-/",
+          "attribution": "Municipalidad de Escobar: “Transporte público: Escobar suma dos nuevos ramales y más colectivos 0 km”. Publicación: 3 de noviembre de 2026. Fuente oficial del recorrido del ramal H y del anuncio de inicio durante la semana siguiente.",
+          "publication_date": "2026-11-03"
+        },
+        {
+          "url": "https://eldiadeescobar.com.ar/transporte-urbano-lanzan-nuevos-servicios-desde-escobar-a-matheu-y-loma-verde/",
+          "attribution": "El Día de Escobar: “Transporte urbano: lanzan nuevos servicios desde Escobar a Matheu y Loma Verde”. Publicación: 3 de noviembre de 2026. Detalla barrios alcanzados y señala que todavía no se habían comunicado horarios, frecuencia ni tarifa.",
+          "publication_date": "2026-11-03"
+        },
+        {
+          "url": "https://www.siemprefly.com/dos-lineas-de-colectivos-de-escobar-suman-nuevos-ramales-como-seran-los-recorridos/",
+          "attribution": "Siempre Fly: “Dos líneas de colectivos de Escobar suman nuevos ramales: cómo serán los recorridos”. Publicación: 11 de noviembre de 2026. Informa que los nuevos ramales comenzaban a operar durante esa semana.",
+          "publication_date": "2026-11-11"
+        },
+        {
+          "url": "https://norteonline.com.ar/escobar-sujarchuk-nuevos-ramales-colectivos-503-506/",
+          "attribution": "NorteOnline: “Escobar: Sujarchuk presentó nuevos ramales y defendió la coordinación con PBA y las empresas”. Publicación: 3 de noviembre de 2026. Corrobora la identificación del ramal H de la línea 503 y su conexión con la estación de Matheu.",
+          "publication_date": "2026-11-03"
+        }
+      ],
+      "source_count": 4,
+      "source_consulted_at": "2026-12-02T02:01:00-03:00",
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
+      "business_category": false
+    },
+    {
       "path": "ramal-506-parque-industrial-loma-verde-empleo-2026.html",
       "title": "La línea 506 incorporó un ramal hacia el Parque Industrial de Loma Verde",
       "deck": "El nuevo recorrido comenzó a funcionar el 9 de noviembre, según la información municipal sobre el centro logístico y el detalle horario publicado por La Palabra de Matheu el 17 de noviembre.",
@@ -1964,5 +2014,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 45
+  "archive_group_match_count": 46
 }
