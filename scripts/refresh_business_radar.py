@@ -23,7 +23,10 @@ from html.parser import HTMLParser
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import build_editorial_dashboard as editorial_dashboard
+
 ROOT = Path(__file__).resolve().parents[1]
+NEWS_DIR = ROOT / "noticias"
 DATA_FILE = ROOT / "DATA" / "ESCOBAR" / "radar-empresarial.json"
 RUNS_FILE = ROOT / "DATA" / "ESCOBAR" / "radar-empresarial-runs.json"
 HOME_FILE = ROOT / "index.html"
@@ -195,6 +198,11 @@ def locality_match(locality, text: str) -> bool:
     return any(normalize(alias) in normalized for alias in locality["aliases"])
 
 
+def locality_in_metadata(locality, title: str, description: str) -> bool:
+    """Only assign a locality when it appears in the headline or deck, not merely in article body text."""
+    return locality_match(locality, " ".join((title or "", description or "")))
+
+
 def business_match(text: str) -> bool:
     normalized = normalize(text)
     return any(normalize(term) in normalized for term in BUSINESS_TERMS)
@@ -246,11 +254,9 @@ def make_story(locality, item, now):
         canonical = final_url
     title = (parser.meta.get("og:title") or parser.meta.get("twitter:title") or " ".join(parser.title_parts) or item.get("title") or "").strip()
     description = (parser.meta.get("og:description") or parser.meta.get("description") or parser.meta.get("twitter:description") or item.get("description") or "").strip()
-    body = " ".join(parser.body_parts)
-    evidence_text = " ".join((title, description, body[:100000], item.get("title", ""), item.get("description", "")))
     if not title or not description:
         return reject_story("metadatos_editoriales_insuficientes")
-    if not locality_match(locality, evidence_text):
+    if not locality_in_metadata(locality, title, description):
         return reject_story("mencion_territorial_no_confirmada")
     business_evidence = " ".join((title, description))
     if not business_match(business_evidence):
@@ -308,70 +314,174 @@ def latest_by_locality(stories):
     return result
 
 
+def load_published_articles():
+    articles = []
+    for path in sorted(NEWS_DIR.glob("*.html")):
+        if path.name == "index.html":
+            continue
+        try:
+            articles.append(editorial_dashboard.parse_article_html(path.read_text(encoding="utf-8"), path.name))
+        except (OSError, ValueError):
+            continue
+    return articles
+
+
+def build_published_business_coverage(articles, now):
+    """Count recent locality-specific business articles with event dates and documented source checks."""
+    cutoff = now - dt.timedelta(days=MAX_AGE_DAYS)
+    local_today = now.astimezone(LOCAL_TZ).date()
+    event_cutoff = local_today - dt.timedelta(days=MAX_AGE_DAYS)
+    locality_by_name = {locality["name"]: locality for locality in LOCALITIES}
+    latest = {}
+
+    for article in articles:
+        locality_name = article.get("locality")
+        locality = locality_by_name.get(locality_name)
+        if not locality or not article.get("business_category"):
+            continue
+        if not article.get("event_date") or not article.get("source_urls"):
+            continue
+        if not article.get("source_consulted_at") or not article.get("evidence_note_present"):
+            continue
+        try:
+            published = dt.datetime.fromisoformat(article["published_at"])
+            event_date = dt.date.fromisoformat(article["event_date"])
+            checked = dt.datetime.fromisoformat(article["source_consulted_at"])
+        except (TypeError, ValueError, KeyError):
+            continue
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=dt.timezone.utc)
+        if checked.tzinfo is None:
+            checked = checked.replace(tzinfo=LOCAL_TZ)
+        if published < cutoff or published > now + dt.timedelta(days=1):
+            continue
+        if event_date < event_cutoff or event_date > local_today + dt.timedelta(days=1):
+            continue
+
+        source_urls = article.get("source_urls", [])
+        if not source_urls:
+            continue
+        source_url = source_urls[0]
+        source_domain = urllib.parse.urlparse(source_url).hostname or ""
+        record = {
+            "locality": locality_name,
+            "locality_slug": locality["slug"],
+            "title": article.get("title", ""),
+            "summary": article.get("deck", ""),
+            "category": article.get("category", ""),
+            "article_path": article.get("path", ""),
+            "article_url": "noticias/" + article.get("path", ""),
+            "event_date": event_date.isoformat(),
+            "event_date_local": event_date.strftime("%d/%m/%Y"),
+            "published_at": published.isoformat(),
+            "published_local": article.get("published_label") or published.astimezone(LOCAL_TZ).strftime("%d/%m/%Y %H:%M ART"),
+            "source_urls": source_urls,
+            "source_url": source_url,
+            "source_domain": source_domain,
+            "source_count": len(source_urls),
+            "source_consulted_at": checked.isoformat(),
+            "source_consulted_local": checked.astimezone(LOCAL_TZ).strftime("%d/%m/%Y %H:%M ART"),
+        }
+        current = latest.get(locality_name)
+        candidate_key = (record["event_date"], record["published_at"])
+        current_key = (current["event_date"], current["published_at"]) if current else None
+        if current is None or candidate_key > current_key:
+            latest[locality_name] = record
+
+    records = [latest[loc["name"]] for loc in LOCALITIES if loc["name"] in latest]
+    covered = [loc["name"] for loc in LOCALITIES if loc["name"] in latest]
+    gaps = [loc["name"] for loc in LOCALITIES if loc["name"] not in latest]
+    return {"with_business_story": covered, "without_eligible_story": gaps, "records": records, "window_days": MAX_AGE_DAYS}
+
+
 def esc(value) -> str:
     return html.escape(str(value or ""), quote=True)
 
 
 def render_home_section(data) -> str:
-    latest = latest_by_locality(data.get("stories", []))
+    coverage = data.get("coverage", {})
+    records = {record.get("locality"): record for record in data.get("published_business_records", [])}
+    covered = coverage.get("with_business_story", [])
+    gaps = coverage.get("without_eligible_story", [])
+    window_days = coverage.get("window_days", MAX_AGE_DAYS)
+    summary = (
+        "Cobertura empresarial documentada: " + str(len(covered)) + "/7 localidades en los últimos "
+        + str(window_days) + " días. Brechas: " + (", ".join(gaps) if gaps else "ninguna") + "."
+    )
     cards = []
     for locality in LOCALITIES:
-        story = latest[locality["slug"]]
-        if story:
+        record = records.get(locality["name"])
+        if record:
             cards.append(
-                '<article class="article"><div class="label">' + esc(locality["name"]) + ' · Empresas y pymes</div>'
-                '<h3><a href="' + esc(story["source_url"]) + '" target="_blank" rel="noopener noreferrer">' + esc(story["title"]) + '</a></h3>'
-                '<p>' + esc(story["summary"]) + '</p><p class="leadmeta">Fuente: ' + esc(story["source_name"]) + ' · Publicada: ' + esc(story["published_local"]) + '</p></article>'
+                '<article class="article"><div class="label">' + esc(locality["name"]) + ' · ' + esc(record.get("category") or "Empresas y pymes") + '</div>'
+                '<h3><a href="' + esc(record.get("article_url")) + '">' + esc(record.get("title")) + '</a></h3>'
+                '<p>' + esc(record.get("summary")) + '</p>'
+                '<p class="leadmeta">Hecho: ' + esc(record.get("event_date_local")) + ' · Publicada: ' + esc(record.get("published_local")) + ' · Fuentes: ' + esc(record.get("source_count")) + ' · Consulta: ' + esc(record.get("source_consulted_local")) + '</p>'
+                '<p><a href="' + esc(record.get("source_url")) + '" target="_blank" rel="noopener noreferrer">Fuente original: ' + esc(record.get("source_domain")) + '</a></p></article>'
             )
         else:
             cards.append(
                 '<article class="article"><div class="label">' + esc(locality["name"]) + ' · Empresas y pymes</div>'
-                '<h3>Sin nueva publicación empresarial localizada</h3>'
-                '<p>La búsqueda automática no encontró una noticia reciente con página original accesible y mención territorial suficiente. El espacio se conserva para evitar inventar cobertura.</p></article>'
+                '<h3>Brecha de cobertura empresarial</h3>'
+                '<p>No hay una ficha empresarial local reciente con fecha del hecho, fuente original y hora de consulta registradas. No se asignan a esta localidad noticias de alcance distrital.</p></article>'
             )
     checked = data.get("generated_at_local", "En actualización")
     return (
         START_MARKER + '\n'
         '<section class="section" id="radar-empresarial"><div class="section-title"><h2>Radar empresarial por localidad</h2>'
         '<span>Monitoreo web · cada hora</span></div>'
-        '<p>Selección automatizada de publicaciones públicas sobre empresas, pymes, comercios e industria. Cada ficha enlaza a la fuente original; no reproduce el artículo completo.</p>'
-        '<div class="newsgrid">' + ''.join(cards) + '</div>'
+        '<p>' + esc(summary) + '</p>'
+        '<p>El contador considera fichas individuales publicadas con localidad explícita, categoría empresarial, fecha del hecho, fuentes enlazadas, hora de consulta y nota de alcance. Las detecciones RSS no suman cobertura editorial.</p>'
+        '<div class="newsgrid" aria-label="Cobertura empresarial por localidad">' + ''.join(cards) + '</div>'
         '<p class="archive-link"><a href="radar-empresarial/">Ver radar empresarial completo</a> · Última consulta: ' + esc(checked) + ' · <a href="DATA/ESCOBAR/radar-empresarial.json">Datos y trazabilidad</a></p>'
         '</section>\n' + END_MARKER
     )
 
 
 def render_radar_page(data) -> str:
-    latest = latest_by_locality(data.get("stories", []))
+    coverage = data.get("coverage", {})
+    records = {record.get("locality"): record for record in data.get("published_business_records", [])}
     sections = []
     for locality in LOCALITIES:
-        story = latest[locality["slug"]]
-        if story:
+        record = records.get(locality["name"])
+        if record:
             content = (
-                '<article class="archive-item"><div class="tag">Empresas y pymes<br>' + esc(story["published_local"]) + '</div><div>'
-                '<h3><a href="' + esc(story["source_url"]) + '" target="_blank" rel="noopener noreferrer">' + esc(story["title"]) + '</a></h3>'
-                '<p>' + esc(story["summary"]) + '</p><p>Fuente original: ' + esc(story["source_name"]) + ' (' + esc(story["source_domain"]) + '). '
-                'La ficha resume metadatos públicos; no constituye una verificación independiente del hecho.</p></div></article>'
+                '<article class="archive-item"><div class="tag">' + esc(record.get("category")) + '<br>Hecho: ' + esc(record.get("event_date_local")) + '<br>Publicada: ' + esc(record.get("published_local")) + '<br>Consulta: ' + esc(record.get("source_consulted_local")) + '</div><div>'
+                '<h3><a href="../' + esc(record.get("article_url")) + '">' + esc(record.get("title")) + '</a></h3>'
+                '<p>' + esc(record.get("summary")) + '</p>'
+                '<p>Fuentes consultadas: ' + esc(record.get("source_count")) + ' · <a href="' + esc(record.get("source_url")) + '" target="_blank" rel="noopener noreferrer">Abrir fuente original (' + esc(record.get("source_domain")) + ')</a></p>'
+                '</div></article>'
             )
         else:
-            content = '<p>No se encontró una publicación empresarial reciente con página original accesible y mención territorial suficiente en la última consulta.</p>'
+            content = '<p class="editorial-note">Brecha de cobertura: no hay una ficha empresarial local reciente con fecha del hecho, fuente original, hora de consulta y alcance documentados.</p>'
         sections.append('<section class="archive-group"><h2>' + esc(locality["name"]) + '</h2>' + content + '</section>')
+
+    covered = coverage.get("with_business_story", [])
+    gaps = coverage.get("without_eligible_story", [])
+    window_days = coverage.get("window_days", MAX_AGE_DAYS)
     checked = esc(data.get("generated_at_local", "En actualización"))
-    return '''<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Radar empresarial por localidad | La Gaceta de Escobar</title>
-<meta name="description" content="Seguimiento automatizado de noticias empresariales, pymes, comercios e industria de las siete zonas de cobertura de Escobar.">
-<link rel="stylesheet" href="../noticias/estilos.css"></head>
-<body><header class="wrap"><div class="masthead"><div class="edition">Monitoreo de publicaciones públicas · Actualización automática</div>
-<a class="brand" href="../index.html">La Gaceta de Escobar</a><p class="motto">Noticias · Negocios · Comunidad</p><div class="rule"></div></div>
-<nav class="site-nav"><a href="../index.html">Portada</a><a href="../noticias/">Archivo</a></nav>
-<div class="editionline"><span>Radar empresarial</span><span>Consulta: ''' + checked + '''</span><span>Partido de Escobar</span></div></header>
-<main class="wrap archive"><p class="kicker">Empresas, pymes y comercios</p><h1>La actividad productiva, localidad por localidad</h1>
-<p class="archive-intro">El sistema consulta fuentes públicas de la web mediante Google News RSS, abre las páginas originales y comprueba metadatos, fecha, dominio y mención de la localidad. No utiliza ChatGPT ni modelos generativos. Los enlaces conducen a las publicaciones originales; las descripciones son extractos breves atribuidos. La accesibilidad de una página no equivale a una verificación periodística independiente.</p>
-''' + "".join(sections) + '''
-<p class="editorial-note">Cobertura objetivo: al menos una noticia empresarial o pyme por zona cuando exista una publicación reciente y verificable. Si no hay evidencia suficiente, el sistema informa la brecha en lugar de inventar una noticia.</p>
-<div class="backline"><a href="../index.html">← Volver a la portada</a><a href="../DATA/ESCOBAR/radar-empresarial.json">Consultar datos del radar</a></div></main>
-<footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gaceta de Escobar</a><p>Radar automatizado desde fuentes públicas de la web.</p></div></footer></body></html>'''
+    intro = (
+        "Cobertura empresarial documentada: " + str(len(covered)) + "/7 localidades en los últimos "
+        + str(window_days) + " días. Brechas: " + (", ".join(gaps) if gaps else "ninguna") + ". "
+        "La página reúne fichas individuales publicadas por La Gaceta con localidad explícita, fecha del hecho, fuentes enlazadas y hora de consulta. "
+        "Las detecciones RSS son pistas de investigación y no se contabilizan como cobertura."
+    )
+    return (
+        '<!doctype html>\n<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
+        '<title>Radar empresarial por localidad | La Gaceta de Escobar</title>\n'
+        '<meta name="description" content="Cobertura empresarial publicada por La Gaceta, con fuentes y control de consulta para las siete localidades de Escobar.">\n'
+        '<link rel="stylesheet" href="../noticias/estilos.css"></head>\n'
+        '<body><header class="wrap"><div class="masthead"><div class="edition">Cobertura empresarial publicada · Fuentes y fechas registradas</div>\n'
+        '<a class="brand" href="../index.html">La Gaceta de Escobar</a><p class="motto">Noticias · Negocios · Comunidad</p><div class="rule"></div></div>\n'
+        '<nav class="site-nav"><a href="../index.html">Portada</a><a href="../noticias/">Archivo</a></nav>\n'
+        '<div class="editionline"><span>Radar empresarial</span><span>Consulta: ' + checked + '</span><span>Partido de Escobar</span></div></header>\n'
+        '<main class="wrap archive"><p class="kicker">Empresas, pymes y comercios</p><h1>La actividad productiva, localidad por localidad</h1>\n'
+        '<p class="archive-intro">' + esc(intro) + '</p>\n'
+        + ''.join(sections) +
+        '<p class="editorial-note">La cobertura se calcula desde páginas individuales publicadas en noticias/. Cada ficha contabilizada debe incluir fecha del hecho, categoría empresarial, localidad explícita, fuente enlazada, hora de consulta y nota de alcance. Una fuente consultada acredita trazabilidad, no verificación independiente. Las notas distritales no se asignan a una localidad.</p>\n'
+        '<div class="backline"><a href="../index.html">← Volver a la portada</a><a href="../DATA/ESCOBAR/radar-empresarial.json">Consultar datos y trazabilidad</a></div></main>\n'
+        '<footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gaceta de Escobar</a><p>Información empresarial local con atribución y límites de evidencia.</p></div></footer></body></html>'
+    )
 
 
 def load_json(path, default):
@@ -392,6 +502,11 @@ def run():
     stories = [
         story for story in data.get("stories", [])
         if business_match(" ".join((story.get("title", ""), story.get("summary", ""))))
+        and any(
+            locality["slug"] == story.get("locality_slug")
+            and locality_in_metadata(locality, story.get("title", ""), story.get("summary", ""))
+            for locality in LOCALITIES
+        )
     ]
     known = {s.get("id") for s in stories}
     new_by_locality = {}
@@ -436,17 +551,28 @@ def run():
 
     stories.sort(key=lambda s: s.get("published_at", ""), reverse=True)
     stories = dedupe_stories(stories)[:MAX_STORIES]
-    latest = latest_by_locality(stories)
-    covered = [loc["name"] for loc in LOCALITIES if latest[loc["slug"]]]
-    gaps = [loc["name"] for loc in LOCALITIES if not latest[loc["slug"]]]
+    published_coverage = build_published_business_coverage(load_published_articles(), now)
+    discovery_latest = latest_by_locality(stories)
+    discovered = [loc["name"] for loc in LOCALITIES if discovery_latest[loc["slug"]]]
+    discovery_gaps = [loc["name"] for loc in LOCALITIES if not discovery_latest[loc["slug"]]]
     data = {
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_at": now.isoformat(),
         "generated_at_local": now_local.strftime("%d/%m/%Y %H:%M ART"),
-        "source_method": "Bing News RSS + Google News RSS fallback; original publisher page metadata and locality/business keyword checks",
+        "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
         "uses_chatgpt": False,
         "localities": [loc["name"] for loc in LOCALITIES],
-        "coverage": {"with_business_story": covered, "without_eligible_story": gaps},
+        "coverage": {
+            "with_business_story": published_coverage["with_business_story"],
+            "without_eligible_story": published_coverage["without_eligible_story"],
+            "window_days": published_coverage["window_days"],
+            "basis": "fichas_individuales_publicadas_con_fecha_hecho_fuentes_consultadas_y_nota_de_alcance",
+        },
+        "discovery_coverage": {
+            "with_external_lead": discovered,
+            "without_external_lead": discovery_gaps,
+        },
+        "published_business_records": published_coverage["records"],
         "stories": stories,
     }
     write_json(DATA_FILE, data)
@@ -470,8 +596,11 @@ def run():
         "items_checked": checked_items,
         "new_stories": len(new_by_locality),
         "new_localities": list(new_by_locality.keys()),
-        "covered_localities": covered,
-        "coverage_gaps": gaps,
+        "covered_localities": published_coverage["with_business_story"],
+        "coverage_gaps": published_coverage["without_eligible_story"],
+        "published_business_records": len(published_coverage["records"]),
+        "discovery_localities": discovered,
+        "discovery_coverage_gaps": discovery_gaps,
         "feeds_used": sorted(set(feeds_used)),
         "rejection_counts": dict(REJECTION_COUNTS),
         "errors": errors[:80],
@@ -483,8 +612,10 @@ def run():
         "feeds_ok": successful_feeds,
         "items_checked": checked_items,
         "new_stories": len(new_by_locality),
-        "covered_localities": covered,
-        "coverage_gaps": gaps,
+        "covered_localities": published_coverage["with_business_story"],
+        "coverage_gaps": published_coverage["without_eligible_story"],
+        "published_business_records": len(published_coverage["records"]),
+        "discovery_localities": discovered,
         "errors": len(errors),
         "rejection_counts": dict(REJECTION_COUNTS),
     }, ensure_ascii=False))

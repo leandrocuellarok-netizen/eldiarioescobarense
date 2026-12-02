@@ -1,3 +1,4 @@
+import datetime as dt
 import sys
 import unittest
 from pathlib import Path
@@ -76,24 +77,107 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(items[0]["source_name"], "Medio Local")
         self.assertIn("Pyme", items[0]["title"])
 
+    def test_locality_metadata_rejects_district_wide_story(self):
+        garin = next(loc for loc in radar.LOCALITIES if loc["slug"] == "garin")
+        self.assertFalse(radar.locality_in_metadata(
+            garin,
+            "Finde Gastronómico en Escobar: más de 100 locales adheridos",
+            "Una propuesta comercial para todo el partido; el cuerpo menciona Garín.",
+        ))
+        self.assertTrue(radar.locality_in_metadata(
+            garin,
+            "Garín sumará una nueva planta industrial",
+            "Addnice proyecta instalar sus operaciones en Garín.",
+        ))
+
+    def test_published_business_coverage_requires_complete_recent_local_records(self):
+        now = dt.datetime(2026, 12, 2, 1, 7, tzinfo=dt.timezone.utc)
+
+        def article(locality, path, event_date, published_at="2026-11-30T12:00:00-03:00"):
+            return {
+                "path": path, "title": "Actividad empresarial en " + locality,
+                "deck": "Una novedad productiva con fuente consultada.",
+                "locality": locality, "category": "Economía y empresas",
+                "business_category": True, "published_at": published_at,
+                "published_label": "30/11/2026 12:00 ART", "event_date": event_date,
+                "source_urls": ["https://example.org/fuente"], "source_count": 1,
+                "source_consulted_at": "2026-12-01T22:07:00-03:00",
+                "evidence_note_present": True,
+            }
+
+        articles = [
+            article("Belén de Escobar", "belen.html", "2026-12-01"),
+            article("Garín", "garin.html", "2026-11-04"),
+            article("Ingeniero Maschwitz", "maschwitz.html", "2026-11-24"),
+            article("Maquinista Savio", "savio.html", "2026-11-13"),
+            article("Loma Verde", "ecosan.html", "2026-11-13", "2026-11-30T17:00:00-03:00"),
+            article("Loma Verde", "quo.html", "2026-11-24", "2026-11-30T13:30:00-03:00"),
+            article("Matheu", "matheu.html", None),
+            article("24 de Febrero", "barrio.html", "2026-08-30", "2026-09-01T12:00:00-03:00"),
+            article("Partido de Escobar", "distrito.html", "2026-11-24"),
+        ]
+        coverage = radar.build_published_business_coverage(articles, now)
+        self.assertEqual(coverage["with_business_story"], [
+            "Belén de Escobar", "Garín", "Ingeniero Maschwitz", "Maquinista Savio", "Loma Verde"
+        ])
+        self.assertEqual(coverage["without_eligible_story"], ["Matheu", "24 de Febrero"])
+        loma_verde = next(x for x in coverage["records"] if x["locality"] == "Loma Verde")
+        self.assertEqual(loma_verde["article_path"], "quo.html")
+        self.assertEqual(loma_verde["event_date_local"], "24/11/2026")
+
     def test_home_section_covers_seven_zones_and_escapes(self):
         data = {
-            "generated_at_local": "30/11/2026 18:00 ART",
-            "stories": [{
+            "generated_at_local": "01/12/2026 22:07 ART",
+            "coverage": {
+                "with_business_story": ["Garín"],
+                "without_eligible_story": [loc["name"] for loc in radar.LOCALITIES if loc["name"] != "Garín"],
+                "window_days": 45,
+            },
+            "published_business_records": [{
                 "locality": "Garín", "locality_slug": "garin",
                 "title": "Empresa <script>alert(1)</script>",
-                "summary": "Descripción segura",
-                "source_name": "Medio",
-                "source_url": "https://example.com/noticia",
-                "published_local": "30/11/2026 17:00",
-            }]
+                "summary": "Descripción segura", "category": "Economía y empresas",
+                "article_url": "noticias/garin.html", "source_url": "https://example.com/noticia",
+                "source_domain": "example.com", "event_date_local": "25/11/2026",
+                "published_local": "01/12/2026 11:00 ART",
+                "source_consulted_local": "01/12/2026 10:58 ART", "source_count": 2,
+            }],
+            "stories": [{"locality": "Garín", "title": "Pista RSS que no debe contar como cobertura"}],
         }
         rendered = radar.render_home_section(data)
         for loc in radar.LOCALITIES:
             self.assertIn(loc["name"], rendered)
         self.assertNotIn("<script>alert(1)</script>", rendered)
-        self.assertEqual(rendered.count("<article class="), 7)
+        self.assertEqual(rendered.count('<article class="article">'), 7)
+        self.assertIn("1/7", rendered)
+        self.assertIn("noticias/garin.html", rendered)
+        self.assertIn("Fuente original", rendered)
+        self.assertNotIn("Pista RSS que no debe contar como cobertura", rendered)
         self.assertIn("Monitoreo web · cada hora", rendered)
+
+    def test_radar_page_uses_published_records_not_discovery_leads(self):
+        data = {
+            "generated_at_local": "01/12/2026 22:07 ART",
+            "coverage": {
+                "with_business_story": ["Garín"],
+                "without_eligible_story": [loc["name"] for loc in radar.LOCALITIES if loc["name"] != "Garín"],
+                "window_days": 45,
+            },
+            "published_business_records": [{
+                "locality": "Garín", "title": "Empresa de Garín",
+                "summary": "Descripción documentada.", "category": "Economía y empresas",
+                "article_url": "noticias/garin.html", "source_url": "https://example.com/fuente",
+                "source_domain": "example.com", "event_date_local": "25/11/2026",
+                "published_local": "01/12/2026 11:00 ART",
+                "source_consulted_local": "01/12/2026 10:58 ART", "source_count": 2,
+            }],
+            "stories": [{"title": "Pista RSS sin ficha publicada"}],
+        }
+        rendered = radar.render_radar_page(data)
+        self.assertIn("../noticias/garin.html", rendered)
+        self.assertIn("Abrir fuente original", rendered)
+        self.assertIn("Matheu", rendered)
+        self.assertNotIn("Pista RSS sin ficha publicada", rendered)
 
 
 if __name__ == "__main__":
