@@ -3,13 +3,13 @@
   "published_count": 46,
   "source_documented_count": 46,
   "source_missing_count": 0,
-  "consultation_recorded_count": 24,
-  "source_consulted_at_count": 24,
-  "consultation_pending_count": 22,
+  "consultation_recorded_count": 23,
+  "source_consulted_at_count": 23,
+  "consultation_pending_count": 23,
   "event_date_recorded_count": 9,
   "source_publication_date_count": 57,
-  "record_quality_complete_count": 24,
-  "record_quality_pending_count": 22,
+  "record_quality_complete_count": 23,
+  "record_quality_pending_count": 23,
   "evidence_note_count": 46,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -29,13 +29,13 @@
   "latest_publication": {
     "title": "La línea 503 sumó un ramal que conecta la terminal de Escobar con la estación de Matheu",
     "locality": "Matheu",
-    "published_at": "2026-12-02T02:01:00-03:00",
-    "label": "02/12/2026 02:01 ART",
+    "published_at": "2026-12-02T02:05:00-03:00",
+    "label": "02/12/2026 02:05 ART",
     "path": "ramal-503-matheu-estacion-2026.html"
   },
-  "verification_queue_count": 22,
+  "verification_queue_count": 23,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 14,
+  "verification_queue_omitted_count": 15,
   "verification_queue": [
     {
       "path": "bess-maschwitz-suspension-60-dias.html",
@@ -1689,8 +1689,8 @@
       "locality": "Matheu",
       "location_detail": null,
       "category": "Transporte y movilidad",
-      "published_at": "2026-12-02T02:01:00-03:00",
-      "published_label": "02/12/2026 02:01 ART",
+      "published_at": "2026-12-02T02:05:00-03:00",
+      "published_label": "02/12/2026 02:05 ART",
       "event_date": null,
       "event_date_status": "no_identificada",
       "source_urls": [
@@ -1722,10 +1722,10 @@
         }
       ],
       "source_count": 4,
-      "source_consulted_at": "2026-12-02T02:01:00-03:00",
-      "consultation_recorded": true,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
-      "record_status": "consulta_y_alcance_registrados",
+      "record_status": "consulta_pendiente",
       "business_category": false
     },
     {
