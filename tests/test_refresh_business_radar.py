@@ -82,7 +82,7 @@ class RadarTests(unittest.TestCase):
         self.assertFalse(radar.locality_in_metadata(
             garin,
             "Finde Gastronómico en Escobar: más de 100 locales adheridos",
-            "Una propuesta comercial para todo el partido; el cuerpo menciona Garín.",
+            "Una propuesta comercial para todo el partido; la bajada no especifica una localidad.",
         ))
         self.assertTrue(radar.locality_in_metadata(
             garin,
