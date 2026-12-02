@@ -518,5 +518,111 @@
       "new_article_quality_status": "consulta_y_alcance_registrados; fecha del hecho 27/10/2026; publicación y consulta 02/12/2026 03:58 ART.",
       "metadata_and_research_commit": "4e1aef9408d2e2263412b51a482d9c822dfb5bab"
     }
+  },
+  "follow_up_review": {
+    "verified_at_utc": "2026-12-02T09:17:18Z",
+    "verified_at_local": "02/12/2026 06:17:18 ART",
+    "search_queries": [
+      "Partido de Escobar noticias diciembre 2026 Matheu 24 de Febrero pymes empresas",
+      "Matheu Escobar empresas pymes novedades diciembre 2026",
+      "24 de Febrero Escobar comercios empresas novedades diciembre 2026",
+      "site:escobar.gob.ar/noticias Matheu comercio empresa pyme novedades 2026",
+      "site:escobar.gob.ar/noticias \"24 de Febrero\" comercio empresa 2026",
+      "Matheu Escobar pyme empresa comercio inversión empleo noviembre diciembre 2026",
+      "\"24 de Febrero\" Escobar pyme empresa comercio inversión empleo noviembre diciembre 2026",
+      "Escobar Don Acero Matheu Molino Matheu Molino Mayal 2026"
+    ],
+    "sources_opened": [
+      {
+        "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "title": "Comercios locales · Municipalidad de Escobar",
+        "publication_date": "No indicada",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "El directorio informa 219 comercios y 13 rubros. Los filtros visibles incluyen seis localidades: Belén de Escobar, Garín, Ingeniero Maschwitz, Maquinista Savio, Matheu y Loma Verde; no aparece 24 de Febrero. Para Matheu muestra comercios identificables, pero no fechas de apertura, inversión, contratación o expansión. La ausencia de filtro para 24 de Febrero es una limitación del directorio, no prueba de inexistencia de negocios."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+        "title": "Mercado Popular de Escobar · Municipalidad de Escobar",
+        "publication_date": "No indicada",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "La fuente publica un punto semanal en Matheu (Canesi 290, lunes y jueves, 9 a 14) y otro en 24 de Febrero (Pablo Marín e Islas Malvinas, martes, 9 a 14). Describe un servicio itinerante, pero no identifica a comerciantes o pymes participantes ni comunica un hecho empresarial fechado."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/conecta/",
+        "title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
+        "publication_date": "No indicada",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "Para Matheu lista 33 proyectos y mantiene Centro Huertas como propuesta de herramientas y maquinaria para producción hortícola, con 5 puntos. Para 24 de Febrero lista 14 proyectos y mantiene Corredor Urbano con 45 puntos. La página sigue rotulando la etapa 4/5 como votación abierta; no muestra resultados, adjudicación ni ejecución."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+        "title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
+        "publication_date": "2026-09-16",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "El aviso oficial fijó el cierre de la votación para el 25 de septiembre de 2026. Al cotejarlo con la página CONECTA, la leyenda de votación abierta aparece desactualizada; no se encontró un nuevo plazo o resultado."
+      },
+      {
+        "url": "https://donacero.com.ar/quienessomos/",
+        "title": "Quiénes Somos · Don Acero",
+        "publication_date": "No indicada",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "La empresa se presenta como fabricante de depósitos y armarios de acero galvanizado. La página institucional no publica una novedad reciente y fechada de inversión, empleo, apertura o expansión."
+      },
+      {
+        "url": "https://molinomatheu.com.ar/",
+        "title": "Molino Matheu · Planta de almacenamiento de granos y cereales",
+        "publication_date": "No indicada",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "La página ubica la planta en Matheu y describe capacidades de almacenamiento y alimento balanceado. Informa que el molino harinero de trigo fue contratado y proyecta una capacidad de 250 toneladas diarias, pero no confirma que esté terminado o en operación ni aporta una fecha reciente de puesta en marcha."
+      },
+      {
+        "url": "https://www.molinomayal.com/",
+        "title": "Molino Mayal · Harinas orgánicas molidas a piedra",
+        "publication_date": "No se identifica publicación de una noticia; la página muestra metadatos 28/10/2026",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "El sitio describe harinas orgánicas producidas en su molino de Matheu, pero no anuncia una novedad empresarial fechada. Algunas secciones visibles contienen texto de plantilla, por lo que no se usan como evidencia de expansión o lanzamiento."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/desarrollo-economico/",
+        "title": "Comercio y empleo · Municipalidad de Escobar",
+        "publication_date": "No indicada",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "La página describe programas y servicios generales para pymes, comercios y emprendedores del partido, pero no aporta un hecho nuevo y localizado en Matheu o 24 de Febrero."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/escobar-tierra-de-inversiones/",
+        "title": "Escobar, tierra de inversiones · Municipalidad de Escobar",
+        "publication_date": "No indicada",
+        "consulted_at": "2026-12-02T09:17:18Z",
+        "finding": "La página reúne indicadores agregados del partido y parques industriales, sin atribuir las cifras o proyectos a Matheu o 24 de Febrero. No se usa para asignar cobertura empresarial local."
+      }
+    ],
+    "locality_check": {
+      "Matheu": "La búsqueda actualizó la consulta del directorio municipal y abrió los sitios de Molino Matheu, Molino Mayal y Don Acero. Se identifican empresas y actividad productiva, pero ninguna fuente abierta informa una novedad empresarial reciente y fechada. Centro Huertas sigue siendo una propuesta de CONECTA sin resultado o ejecución acreditados. La ruta semanal del Mercado Popular es un servicio, no una noticia de una pyme.",
+      "24 de Febrero": "El directorio municipal no ofrece un filtro para esta localidad, aunque eso no prueba que no existan empresas. El Mercado Popular publica un punto semanal sin identificar a sus vendedores. CONECTA mantiene 14 proyectos, incluido el corredor comercial con 45 puntos, pero no presenta resultados ni ejecución; la página sigue mostrando votación abierta pese al cierre oficial anunciado para el 25/09/2026."
+    },
+    "decision": "No se publicó una nueva nota empresarial para Matheu ni para 24 de Febrero. No se convirtió un directorio, una ruta recurrente, una propuesta participativa ni una capacidad productiva sin fecha de puesta en marcha en noticia. La cobertura empresarial permanece en 5/7.",
+    "related_updates": [
+      {
+        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/raices-provincianas-garin-2026.html",
+        "locality": "Garín",
+        "reason": "Se reforzó la ficha existente con dos fuentes locales abiertas y fechas de publicación, límites sobre la cantidad de puestos y ventas, y un control de la agenda municipal. No se creó una nota duplicada ni se contabilizó como cobertura empresarial."
+      },
+      {
+        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/24-febrero-conecta-votacion-proyectos-2026.html",
+        "locality": "24 de Febrero",
+        "reason": "Se reabrieron las dos fuentes oficiales y se actualizó la hora de verificación. La plataforma sigue mostrando votación abierta; el aviso municipal mantiene como último plazo publicado el 25/09/2026."
+      }
+    ],
+    "business_coverage_after_review": "5/7",
+    "business_gaps": [
+      "Matheu",
+      "24 de Febrero"
+    ],
+    "next_actions": [
+      "Verificar si Molino Matheu puso en marcha el molino harinero y buscar anuncios fechados de producción, inversión, contratación o exportación.",
+      "Identificar empresas o comerciantes de 24 de Febrero mediante fuentes públicas que acrediten domicilio y un hecho reciente, sin inferir la localidad por proximidad.",
+      "Revisar resultados y actas de CONECTA antes de presentar Centro Huertas o el corredor comercial como seleccionados o ejecutados."
+    ]
   }
 }
