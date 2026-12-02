@@ -157,88 +157,144 @@
   },
   "conclusion": {
     "new_articles_published": 1,
-    "new_article_url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/24-febrero-conecta-votacion-proyectos-2026.html",
-    "new_article_classification": "Actualización de servicio público sobre una inconsistencia entre dos páginas municipales; no es noticia empresarial.",
+    "new_article_url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/mercado-libre-loma-verde-centro-logistico-2026.html",
+    "new_article_classification": "Industria y empleo · Loma Verde; noticia empresarial territorial con fuente oficial y dos corroboraciones periodísticas de la ubicación.",
     "business_coverage_count_change": 0,
     "business_coverage_remains": "5/7",
     "business_gaps": [
       "Matheu",
       "24 de Febrero"
     ],
-    "reason": "Se publicó una nota de transporte de interés local para Matheu. La investigación comercial amplió las pistas verificables, pero no encontró novedades empresariales recientes elegibles en Matheu o 24 de Febrero.",
-    "other_articles_published": 1
+    "reason": "Se publicó una noticia empresarial nueva para Loma Verde, localidad que ya tenía cobertura. Matheu y 24 de Febrero siguen sin novedades empresariales recientes, verificables y no duplicadas. Se actualizó la ficha de CONECTA sin crear una nota duplicada.",
+    "other_articles_updated": 1
   },
   "latest_run": {
-    "consulted_at_utc": "2026-12-02T03:59:51Z",
-    "consulted_at_local": "02/12/2026 00:59:51 ART",
+    "consulted_at_utc": "2026-12-02T06:58:58Z",
+    "consulted_at_local": "02/12/2026 03:58:58 ART",
     "sources_opened": [
       {
-        "url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
-        "title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones",
-        "publication_date": "30/11/2026 13:20",
-        "use": "Actualización de QUO Loma Verde: cinco espacios gastronómicos comenzaron a funcionar en la primera etapa; MDZ identificó cuatro propuestas y describió etapas futuras."
+        "url": "https://www.escobar.gob.ar/noticias/mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola/",
+        "title": "Mercado Libre ya funciona en Escobar: inversión de 115 millones de dólares y una proyección de 1.300 nuevos empleos",
+        "publication_date": "2026-10-28",
+        "event_date": "2026-10-27",
+        "type": "fuente oficial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Confirmó la puesta en marcha, inversión conjunta, superficie, capacidad proyectada, 96 trabajadores iniciales y 48 residentes del partido."
+      },
+      {
+        "url": "https://eldiadeescobar.com.ar/mercado-libre-inauguro-la-primera-etapa-de-su-centro-de-distribucion-en-escobar/",
+        "title": "Mercado Libre inauguró la primera etapa de su centro de distribución en Escobar",
+        "publication_date": "2026-10-27",
+        "event_date": "2026-10-27",
+        "type": "medio local",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Identificó el predio en Loma Verde, Colectora Este y kilómetro 58; corroboró inversión y apertura."
+      },
+      {
+        "url": "https://noticiasgba.com.ar/mercado-libre-abrio-en-loma-verde-su-mayor-centro-de-almacenamiento-del-pais-y-preve-1-300-empleos/",
+        "title": "Mercado Libre abrió en Loma Verde su mayor centro de almacenamiento del país y prevé 1.300 empleos",
+        "publication_date": "2026-10-28",
+        "event_date": "2026-10-27",
+        "type": "medio regional",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Segunda corroboración periodística de la ubicación en Loma Verde, la inversión y la dotación inicial."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "title": "Comercios locales",
+        "publication_date": null,
+        "event_date": null,
+        "type": "directorio oficial; pista, no noticia",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "El directorio informa 219 comercios y 13 rubros; sus filtros incluyen seis localidades, entre ellas Matheu, pero no 24 de Febrero. Identifica Motobel y Taller GNC 9 de Marzo en Matheu."
       },
       {
         "url": "https://www.escobar.gob.ar/conecta/",
         "title": "CONECTA — Presupuesto Participativo 2026",
-        "publication_date": "No indicada",
-        "use": "Comprobación de las fichas Centro Huertas en Matheu y 24 de Febrero Corredor Urbano; ambas permanecen como propuestas, no como obras ejecutadas."
-      },
-      {
-        "url": "https://www.escobar.gob.ar/municipio/sostenible/huerta-agroecologica/",
-        "title": "Huerta agroecológica",
-        "publication_date": "No indicada",
-        "use": "La Municipalidad identifica una huerta comunitaria en Matheu gestionada por vecinos y el Municipio."
-      },
-      {
-        "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
-        "title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25",
-        "publication_date": "16/09/2026",
-        "use": "Contraste de la fecha de cierre anunciada: 25/09/2026."
+        "publication_date": null,
+        "event_date": "estado visible al 2026-12-02",
+        "type": "fuente oficial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Para Matheu mantiene el proyecto Centro Huertas, provisión de herramientas y maquinaria hortícola, sin resultado o entrega acreditados. Para 24 de Febrero enumera 14 proyectos, incluido un corredor comercial de 45 puntos, y mantiene visible la etapa de votación."
       },
       {
         "url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
         "title": "Mercado Popular de Escobar",
-        "publication_date": "No indicada",
-        "use": "Verificación del punto de venta de 24 de Febrero los martes, 9 a 14, en Pablo Marín e Islas Malvinas; la página no identifica comerciantes o pymes participantes."
+        "publication_date": null,
+        "event_date": "recorrido semanal visible al 2026-12-02",
+        "type": "servicio oficial recurrente; pista, no noticia",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Confirma un punto en 24 de Febrero los martes de 9 a 14 en Pablo Marín e Islas Malvinas, pero no identifica a las pymes o comerciantes participantes."
       },
       {
-        "url": "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/",
-        "title": "Sujarchuk y Katopodis visitaron importantes obras de infraestructura en Escobar",
-        "publication_date": "16/11/2026",
-        "use": "Verificación de actividad industrial de Ecosan en Loma Verde y proyectos en Garín, Ingeniero Maschwitz y Maquinista Savio."
+        "url": "https://escobaradiario.com.ar/interes-general/ramil-compartio-un-encuentro-con-vecinos-de-matheu/",
+        "title": "Ramil compartió un encuentro con vecinos de Matheu",
+        "publication_date": "2026-11-14",
+        "event_date": "2026-11-14",
+        "type": "medio local; interés comunitario, no empresarial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Registra una reunión con vecinos de Pasaje Solís; no aporta novedad empresarial."
       },
       {
-        "url": "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
-        "title": "Garín sumará una nueva planta industrial y fortalecerá su perfil productivo",
-        "publication_date": "04/11/2026",
-        "use": "Control de la novedad empresarial ya publicada sobre Addnice."
+        "url": "https://escobaradiario.com.ar/policiales/350-dosis-de-drogas-secuestradas-y-dos-detenidos/",
+        "title": "350 dosis de drogas secuestradas y dos detenidos",
+        "publication_date": "2026-11-27",
+        "event_date": null,
+        "type": "medio local; seguridad",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Confirma la publicación sobre dos allanamientos en el barrio 24 de Febrero; el hecho ya cuenta con ficha individual y no se duplicó."
       },
       {
-        "url": "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
-        "title": "Escobar reunió a 277 empresas y entidades en una nueva Ronda de Negocios Multisectorial",
-        "publication_date": "24/11/2026",
-        "use": "Control de la noticia empresarial ya publicada de Ingeniero Maschwitz."
+        "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+        "title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25",
+        "publication_date": "2026-09-16",
+        "event_date": "2026-09-25",
+        "type": "fuente oficial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Permite contrastar la fecha límite anunciada con la leyenda de votación abierta que sigue visible en CONECTA."
       },
       {
-        "url": "https://www.escobar.gob.ar/noticias/escobar-abrio-la-convocatoria-para-que-empresas-y-comercios-midan-redu/",
-        "title": "Escobar abrió la convocatoria para que empresas y comercios midan, reduzcan y compensen su huella de carbono",
-        "publication_date": "10/11/2026",
-        "use": "Revisión de programa distrital vigente hasta el 30/12; no se atribuye a una localidad específica."
+        "url": "https://www.escobar.gob.ar/agenda/",
+        "title": "Agenda municipal",
+        "publication_date": null,
+        "event_date": null,
+        "type": "agenda oficial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "No mostraba una ficha de Raíces Provincianas en la consulta; no se usó para publicar el anuncio del festival."
+      },
+      {
+        "url": "https://escobaradiario.com.ar/cultura-y-espectaculos/este-viernes-comienza-el-festival-raices-provincianas/",
+        "title": "Este viernes comienza el festival Raices provincianas",
+        "publication_date": "2026-12-01",
+        "event_date": "2026-12-04 a 2026-12-06",
+        "type": "medio local; pista no publicada",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Anuncia un festival en Garín con feria de emprendedores; no se publicó porque la agenda oficial no lo listaba y no se logró abrir una segunda fuente original para corroborarlo."
       }
     ],
     "locality_check": {
-      "Belén de Escobar": "Se mantiene la nota empresarial sobre la apertura de Vital y 150 incorporaciones locales; no se encontró una novedad posterior no duplicada.",
-      "Garín": "Se mantiene la ficha de Addnice; el traslado está proyectado para 2027 y no se publicaron inversión ni dotación confirmadas.",
-      "Ingeniero Maschwitz": "Se mantiene la ronda de negocios del 24/11; no se encontró un segundo hecho empresarial local reciente y distinto.",
-      "Maquinista Savio": "Se mantiene la ampliación proyectada de la Feria de la Familia; los 346 puestos son parte del proyecto, no puestos ya habilitados.",
-      "Loma Verde": "Se actualizó la ficha de QUO con la información publicada por MDZ el 30/11 sobre cinco espacios gastronómicos en funcionamiento inicial.",
-      "Matheu": "La propuesta Centro Huertas sigue listada en CONECTA, con herramientas y maquinaria para producción hortícola; no hay resultados, compra o entrega acreditados. Molino Matheu, Molino Mayal y Don Acero siguen identificados, pero no se encontró un anuncio empresarial reciente fechado.",
-      "24 de Febrero": "El Mercado Popular mantiene un punto semanal, pero no identifica a las pymes o puestos participantes. La propuesta de corredor comercial en CONECTA no acredita selección ni ejecución; no se halló una nueva noticia empresarial fechada."
+      "Belén de Escobar": "La apertura de Vital del 01/12 y sus 150 incorporaciones ya tiene ficha empresarial. No se encontró otra novedad empresarial reciente y distinta en esta consulta.",
+      "Garín": "Se mantiene la ficha de Addnice. Un medio local anunció Raíces Provincianas del 04 al 06/12 con feria de emprendedores, pero la agenda oficial consultada no mostraba el evento y la segunda publicación original no pudo abrirse; no se publicó una nota sin esa corroboración.",
+      "Ingeniero Maschwitz": "La ronda de negocios del 24/11 con 277 empresas y entidades ya está publicada. El radar detectó una pista externa, pero no se convirtió en una nueva nota por no superar el control de novedad y duplicación.",
+      "Maquinista Savio": "La Feria de la Familia sigue documentada como ampliación proyectada de 346 puestos; no se presentan esos puestos como ya habilitados ni como contrataciones realizadas.",
+      "Matheu": "El directorio municipal identifica comercios concretos, entre ellos Motobel y Taller GNC 9 de Marzo, pero no informa novedades fechadas de inversión, empleo o expansión. CONECTA mantiene Centro Huertas como propuesta de herramientas y maquinaria hortícola, sin resultado ni entrega acreditados. La reunión vecinal de Pasaje Solís del 14/11 no es una novedad empresarial.",
+      "Loma Verde": "Se publicó una ficha nueva sobre la primera etapa operativa del centro logístico de Mercado Libre, con fecha del hecho 27/10 y corroboración de la ubicación por dos medios locales. QUO y Ecosan continúan como notas distintas ya publicadas.",
+      "24 de Febrero": "El directorio municipal no ofrece un filtro territorial para esta localidad. El Mercado Popular tiene un punto semanal, pero no identifica a sus vendedores. CONECTA mantiene 14 proyectos y la mejora de la zona comercial en 45 puntos; no hay resultados ni ejecución acreditados. El operativo de seguridad del 27/11 ya tiene ficha y no se duplicó."
     },
-    "new_articles_published": 0,
+    "new_articles_published": 1,
     "updated_articles": [
-      "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/loma-verde-nuevos-centros-comerciales.html"
+      "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/24-febrero-conecta-votacion-proyectos-2026.html"
     ],
     "business_coverage": "5/7",
     "business_gaps": [
@@ -246,114 +302,218 @@
       "24 de Febrero"
     ],
     "next_actions": [
-      "Buscar confirmación fechada de puesta en marcha del molino harinero de Molino Matheu y nuevas inversiones o contrataciones de empresas identificadas en Matheu.",
-      "Identificar comerciantes o productores con domicilio verificable en 24 de Febrero; el Mercado Popular no identifica a sus participantes.",
-      "Revisar si se publican resultados o actas de adjudicación de CONECTA antes de tratar Centro Huertas o el corredor comercial como proyectos seleccionados."
+      "Buscar confirmación fechada de puesta en marcha del molino harinero y nuevas inversiones o contrataciones de empresas identificadas en Matheu.",
+      "Identificar comerciantes o productores con domicilio verificable en 24 de Febrero; solicitar una fuente pública identificable o un registro municipal territorial.",
+      "Revisar actas y resultados oficiales de CONECTA antes de presentar Centro Huertas o el corredor comercial como proyectos seleccionados o ejecutados.",
+      "Revalidar el anuncio de Raíces Provincianas con una ficha municipal o una segunda fuente original accesible antes de publicarlo."
     ]
   },
   "this_run": {
     "run_date": "2026-12-02",
-    "verified_at": "2026-12-02T05:08:00Z",
-    "verified_at_local": "02/12/2026 02:08 ART",
+    "verified_at": "2026-12-02T06:58:58Z",
+    "verified_at_local": "02/12/2026 03:58:58 ART",
     "new_articles_published": [
       {
-        "path": "noticias/ramal-503-matheu-estacion-2026.html",
-        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/ramal-503-matheu-estacion-2026.html",
-        "title": "La línea 503 sumó un ramal que conecta la terminal de Escobar con la estación de Matheu",
-        "locality": "Matheu",
-        "category": "Transporte y movilidad",
-        "event_date": "Semana del 9 al 15 de noviembre de 2026; día exacto no informado",
+        "path": "noticias/mercado-libre-loma-verde-centro-logistico-2026.html",
+        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/mercado-libre-loma-verde-centro-logistico-2026.html",
+        "title": "Mercado Libre puso en marcha en Loma Verde la primera etapa de su centro logístico",
+        "locality": "Loma Verde",
+        "category": "Industria y empleo",
+        "event_date": "2026-10-27",
         "publication_date": "2026-12-02",
-        "publication_time": "02:05 ART",
-        "is_business_coverage": false
+        "publication_time": "03:58 ART",
+        "is_business_coverage": true
+      }
+    ],
+    "updated_articles": [
+      {
+        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/24-febrero-conecta-votacion-proyectos-2026.html",
+        "title": "La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero",
+        "locality": "24 de Febrero",
+        "category": "Participación ciudadana y gestión pública",
+        "update_date": "2026-12-02",
+        "update_time": "03:58 ART",
+        "is_business_coverage": false,
+        "update_reason": "Se reabrió la página municipal, se confirmó que continúa visible la etapa 4/5, se registró el presupuesto general de $450 millones por localidad y se aclaró que los 45 puntos del corredor comercial no son pesos."
       }
     ],
     "sources_consulted": [
       {
-        "url": "https://www.escobar.gob.ar/noticias/transporte-publico-escobar-suma-dos-nuevos-ramales-y-mas-colectivos-0-/",
-        "title": "Transporte público: Escobar suma dos nuevos ramales y más colectivos 0 km",
-        "publication_date": "2026-11-03",
+        "url": "https://www.escobar.gob.ar/noticias/mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola/",
+        "title": "Mercado Libre ya funciona en Escobar: inversión de 115 millones de dólares y una proyección de 1.300 nuevos empleos",
+        "publication_date": "2026-10-28",
+        "event_date": "2026-10-27",
         "type": "fuente oficial",
-        "consulted_at": "2026-12-02T05:08:00Z",
-        "consulted_at_local": "02/12/2026 02:08 ART"
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Confirmó la puesta en marcha, inversión conjunta, superficie, capacidad proyectada, 96 trabajadores iniciales y 48 residentes del partido."
       },
       {
-        "url": "https://eldiadeescobar.com.ar/transporte-urbano-lanzan-nuevos-servicios-desde-escobar-a-matheu-y-loma-verde/",
-        "title": "Transporte urbano: lanzan nuevos servicios desde Escobar a Matheu y Loma Verde",
-        "publication_date": "2026-11-03",
+        "url": "https://eldiadeescobar.com.ar/mercado-libre-inauguro-la-primera-etapa-de-su-centro-de-distribucion-en-escobar/",
+        "title": "Mercado Libre inauguró la primera etapa de su centro de distribución en Escobar",
+        "publication_date": "2026-10-27",
+        "event_date": "2026-10-27",
         "type": "medio local",
-        "consulted_at": "2026-12-02T05:08:00Z",
-        "consulted_at_local": "02/12/2026 02:08 ART"
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Identificó el predio en Loma Verde, Colectora Este y kilómetro 58; corroboró inversión y apertura."
       },
       {
-        "url": "https://www.siemprefly.com/dos-lineas-de-colectivos-de-escobar-suman-nuevos-ramales-como-seran-los-recorridos/",
-        "title": "Dos líneas de colectivos de Escobar suman nuevos ramales: cómo serán los recorridos",
-        "publication_date": "2026-11-11",
-        "type": "medio local",
-        "consulted_at": "2026-12-02T05:08:00Z",
-        "consulted_at_local": "02/12/2026 02:08 ART"
-      },
-      {
-        "url": "https://norteonline.com.ar/escobar-sujarchuk-nuevos-ramales-colectivos-503-506/",
-        "title": "Escobar: Sujarchuk presentó nuevos ramales y defendió la coordinación con PBA y las empresas",
-        "publication_date": "2026-11-03",
-        "type": "medio local",
-        "consulted_at": "2026-12-02T05:08:00Z",
-        "consulted_at_local": "02/12/2026 02:08 ART"
+        "url": "https://noticiasgba.com.ar/mercado-libre-abrio-en-loma-verde-su-mayor-centro-de-almacenamiento-del-pais-y-preve-1-300-empleos/",
+        "title": "Mercado Libre abrió en Loma Verde su mayor centro de almacenamiento del país y prevé 1.300 empleos",
+        "publication_date": "2026-10-28",
+        "event_date": "2026-10-27",
+        "type": "medio regional",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Segunda corroboración periodística de la ubicación en Loma Verde, la inversión y la dotación inicial."
       },
       {
         "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
         "title": "Comercios locales",
         "publication_date": null,
+        "event_date": null,
         "type": "directorio oficial; pista, no noticia",
-        "consulted_at": "2026-12-02T05:08:00Z",
-        "consulted_at_local": "02/12/2026 02:08 ART"
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "El directorio informa 219 comercios y 13 rubros; sus filtros incluyen seis localidades, entre ellas Matheu, pero no 24 de Febrero. Identifica Motobel y Taller GNC 9 de Marzo en Matheu."
       },
       {
-        "url": "https://www.escobar.gob.ar/mercado-popular/",
-        "title": "Mercado Popular",
+        "url": "https://www.escobar.gob.ar/conecta/",
+        "title": "CONECTA — Presupuesto Participativo 2026",
         "publication_date": null,
-        "type": "servicio recurrente; pista, no noticia",
-        "consulted_at": "2026-12-02T05:08:00Z",
-        "consulted_at_local": "02/12/2026 02:08 ART"
+        "event_date": "estado visible al 2026-12-02",
+        "type": "fuente oficial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Para Matheu mantiene el proyecto Centro Huertas, provisión de herramientas y maquinaria hortícola, sin resultado o entrega acreditados. Para 24 de Febrero enumera 14 proyectos, incluido un corredor comercial de 45 puntos, y mantiene visible la etapa de votación."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+        "title": "Mercado Popular de Escobar",
+        "publication_date": null,
+        "event_date": "recorrido semanal visible al 2026-12-02",
+        "type": "servicio oficial recurrente; pista, no noticia",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Confirma un punto en 24 de Febrero los martes de 9 a 14 en Pablo Marín e Islas Malvinas, pero no identifica a las pymes o comerciantes participantes."
+      },
+      {
+        "url": "https://escobaradiario.com.ar/interes-general/ramil-compartio-un-encuentro-con-vecinos-de-matheu/",
+        "title": "Ramil compartió un encuentro con vecinos de Matheu",
+        "publication_date": "2026-11-14",
+        "event_date": "2026-11-14",
+        "type": "medio local; interés comunitario, no empresarial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Registra una reunión con vecinos de Pasaje Solís; no aporta novedad empresarial."
+      },
+      {
+        "url": "https://escobaradiario.com.ar/policiales/350-dosis-de-drogas-secuestradas-y-dos-detenidos/",
+        "title": "350 dosis de drogas secuestradas y dos detenidos",
+        "publication_date": "2026-11-27",
+        "event_date": null,
+        "type": "medio local; seguridad",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Confirma la publicación sobre dos allanamientos en el barrio 24 de Febrero; el hecho ya cuenta con ficha individual y no se duplicó."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+        "title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25",
+        "publication_date": "2026-09-16",
+        "event_date": "2026-09-25",
+        "type": "fuente oficial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Permite contrastar la fecha límite anunciada con la leyenda de votación abierta que sigue visible en CONECTA."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/agenda/",
+        "title": "Agenda municipal",
+        "publication_date": null,
+        "event_date": null,
+        "type": "agenda oficial",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "No mostraba una ficha de Raíces Provincianas en la consulta; no se usó para publicar el anuncio del festival."
+      },
+      {
+        "url": "https://escobaradiario.com.ar/cultura-y-espectaculos/este-viernes-comienza-el-festival-raices-provincianas/",
+        "title": "Este viernes comienza el festival Raices provincianas",
+        "publication_date": "2026-12-01",
+        "event_date": "2026-12-04 a 2026-12-06",
+        "type": "medio local; pista no publicada",
+        "consulted_at": "2026-12-02T06:58:58Z",
+        "consulted_at_local": "02/12/2026 03:58:58 ART",
+        "use": "Anuncia un festival en Garín con feria de emprendedores; no se publicó porque la agenda oficial no lo listaba y no se logró abrir una segunda fuente original para corroborarlo."
       }
     ],
-    "business_gap_decision": "Matheu y 24 de Febrero continúan sin una novedad empresarial reciente, fechada y no duplicada que cumpla el estándar de publicación. La cobertura empresarial permanece en 5/7.",
+    "locality_check": {
+      "Belén de Escobar": "La apertura de Vital del 01/12 y sus 150 incorporaciones ya tiene ficha empresarial. No se encontró otra novedad empresarial reciente y distinta en esta consulta.",
+      "Garín": "Se mantiene la ficha de Addnice. Un medio local anunció Raíces Provincianas del 04 al 06/12 con feria de emprendedores, pero la agenda oficial consultada no mostraba el evento y la segunda publicación original no pudo abrirse; no se publicó una nota sin esa corroboración.",
+      "Ingeniero Maschwitz": "La ronda de negocios del 24/11 con 277 empresas y entidades ya está publicada. El radar detectó una pista externa, pero no se convirtió en una nueva nota por no superar el control de novedad y duplicación.",
+      "Maquinista Savio": "La Feria de la Familia sigue documentada como ampliación proyectada de 346 puestos; no se presentan esos puestos como ya habilitados ni como contrataciones realizadas.",
+      "Matheu": "El directorio municipal identifica comercios concretos, entre ellos Motobel y Taller GNC 9 de Marzo, pero no informa novedades fechadas de inversión, empleo o expansión. CONECTA mantiene Centro Huertas como propuesta de herramientas y maquinaria hortícola, sin resultado ni entrega acreditados. La reunión vecinal de Pasaje Solís del 14/11 no es una novedad empresarial.",
+      "Loma Verde": "Se publicó una ficha nueva sobre la primera etapa operativa del centro logístico de Mercado Libre, con fecha del hecho 27/10 y corroboración de la ubicación por dos medios locales. QUO y Ecosan continúan como notas distintas ya publicadas.",
+      "24 de Febrero": "El directorio municipal no ofrece un filtro territorial para esta localidad. El Mercado Popular tiene un punto semanal, pero no identifica a sus vendedores. CONECTA mantiene 14 proyectos y la mejora de la zona comercial en 45 puntos; no hay resultados ni ejecución acreditados. El operativo de seguridad del 27/11 ya tiene ficha y no se duplicó."
+    },
+    "unpublished_leads": [
+      {
+        "locality": "Garín",
+        "title": "Este viernes comienza el festival Raíces Provincianas",
+        "event_date": "2026-12-04 a 2026-12-06",
+        "source_url": "https://escobaradiario.com.ar/cultura-y-espectaculos/este-viernes-comienza-el-festival-raices-provincianas/",
+        "reason": "La agenda municipal consultada no mostraba la actividad y la segunda publicación original de InfoBAN no pudo abrirse; no se publicó sin corroboración primaria suficiente."
+      }
+    ],
+    "business_gap_decision": "Matheu y 24 de Febrero continúan sin una novedad empresarial reciente, fechada, territorialmente precisa y no duplicada que cumpla el estándar de publicación. La cobertura empresarial sigue en 5/7.",
+    "business_coverage": "5/7",
+    "business_gaps": [
+      "Matheu",
+      "24 de Febrero"
+    ],
+    "next_actions": [
+      "Buscar confirmación fechada de puesta en marcha del molino harinero y nuevas inversiones o contrataciones de empresas identificadas en Matheu.",
+      "Identificar comerciantes o productores con domicilio verificable en 24 de Febrero; solicitar una fuente pública identificable o un registro municipal territorial.",
+      "Revisar actas y resultados oficiales de CONECTA antes de presentar Centro Huertas o el corredor comercial como proyectos seleccionados o ejecutados.",
+      "Revalidar el anuncio de Raíces Provincianas con una ficha municipal o una segunda fuente original accesible antes de publicarlo."
+    ],
     "five_pillars": {
-      "executive_dashboard": "El panel se regeneró desde 46 páginas individuales; la cobertura empresarial se mantuvo correctamente en 5/7.",
-      "map_first_experience": "Se mejoró la navegación geográfica mediante una ficha individual bajo Matheu y su ubicación en el archivo territorial; no se añadió un mapa sin cartografía verificada.",
-      "distinctive_typography": "Evaluada y preservada; sin cambios en la cabecera gótica, el papel marfil ni la serif editorial.",
-      "premium_intelligence_records": "Se publicó la ficha del ramal H de la línea 503 con fuente municipal, dos corroboraciones periodísticas, ventana temporal de inicio y límites sobre horarios.",
-      "navigation_time_to_value": "La nota se incorporó al grupo Matheu del archivo y a la portada, que conserva ocho tarjetas de actualidad."
+      "executive_dashboard": "El panel se regeneró desde 47 fichas individuales: 47 con fuentes enlazadas, ninguna sin fuente y cobertura empresarial real de 5/7. El contador no se incrementó por el artículo nuevo de Loma Verde porque esa localidad ya estaba cubierta.",
+      "map_first_experience": "Se conservaron los accesos a las siete localidades y la guía territorial del Mercado Popular. No se agregó cartografía ni se atribuyeron empresas a puntos no verificados.",
+      "distinctive_typography": "Se preservaron la cabecera gótica, el papel marfil, la serif editorial y los tamaños móviles existentes.",
+      "premium_intelligence_records": "Se publicó el registro de Mercado Libre con localidad, fecha del hecho, fecha de publicación, fuente oficial, dos corroboraciones territoriales y distinción entre dotación actual y proyecciones. Se actualizó la ficha CONECTA con nueva consulta oficial.",
+      "navigation_time_to_value": "La nota de Loma Verde se añadió a portada, archivo y radar por localidad; la ficha CONECTA conservó su URL permanente y recibió la verificación más reciente."
     },
     "quality_gates": {
-      "source_pages_opened": "Reabiertas y revalidadas el 02/12/2026 a las 02:08 ART.",
-      "duplicate_check": "Sin duplicado de la línea 503; la ficha existente de la línea 506 se mantiene separada por localidad y recorrido.",
-      "business_coverage_count_changed": false,
-      "automated_tests": "Aprobados en GitHub Actions, ejecución 46814515706. El paso 'Validar el sistema' finalizó en success; el generador editorial construyó 46 fichas y el panel con 5/7. La corrección de hora editorial vuelve a disparar el flujo de validación.",
-      "deployment": "GitHub Pages build/deploy completado con success en la ejecución 46814595870.",
-      "live_visual_check": "No completado: el verificador web y la resolución DNS del entorno no permitieron abrir la URL pública después del despliegue. El éxito del workflow no se presenta como inspección visual independiente.",
-      "radar_refresh": "Completado: 11 feeds consultados, 54 elementos revisados, 1 pista nueva para Loma Verde. No generó una nueva nota empresarial porque la pista no superó el control de novedad/duplicación; Matheu y 24 de Febrero continúan como brechas.",
-      "commit": "e1e30499e7421d441b44277d74406c99565916a5",
-      "automation_commit": "8804a71aafb56f9335e06c2e529e265191ed64b5",
-      "pages_run": "https://github.com/leandrocuellarok-netizen/eldiarioescobarense/actions/runs/46814595870",
-      "radar_run": "https://github.com/leandrocuellarok-netizen/eldiarioescobarense/actions/runs/46814515706",
+      "source_pages_opened": "Se abrieron la fuente municipal de Mercado Libre, El Día de Escobar, Noticias GBA, el directorio municipal, CONECTA, Mercado Popular y los medios locales de Matheu y 24 de Febrero el 02/12/2026 a las 03:58 ART.",
+      "duplicate_check": "No existía una ficha de la apertura de Mercado Libre; el ramal 506 es un hecho de transporte distinto. La ficha CONECTA existente se actualizó sin crear duplicado. El operativo de seguridad de 24 de Febrero ya estaba publicado.",
+      "automated_tests": "29 pruebas unitarias y de regresión aprobadas; el paso Validar el sistema terminó en success en la ejecución 46830267215.",
+      "radar_refresh": "12 feeds consultados y 58 elementos revisados. El radar encontró una pista nueva para Loma Verde; la cobertura publicada sigue en cinco localidades. Hubo dos respuestas HTTP 429 transitorias al abrir resultados de Belén y Garín.",
+      "dashboard_counts": "47 páginas individuales, 47 con fuentes enlazadas, 0 sin fuente; antes de corregir el metadato de consulta del nuevo artículo, el panel mostraba 23 fichas completas y 24 pendientes. La corrección de la frase de consulta se incluye en este commit para que el siguiente build recalcule el estado.",
+      "deployment": "GitHub Pages completó con success la ejecución 46830354798, asociada al commit automático 10d7150687e5e98da5ce7398daedd409eeecdaab.",
+      "live_visual_check": "No completado: la apertura web y curl fallaron por resolución DNS de leandrocuellarok-netizen.github.io. El éxito de GitHub Pages no se presenta como inspección visual independiente.",
+      "editorial_commit": "e2ada02753ba1f6c5a0d1295524c9e3a043b5d86",
+      "automation_commit": "10d7150687e5e98da5ce7398daedd409eeecdaab",
+      "pages_run": "https://github.com/leandrocuellarok-netizen/eldiarioescobarense/actions/runs/46830354798",
+      "radar_run": "https://github.com/leandrocuellarok-netizen/eldiarioescobarense/actions/runs/46830267215",
       "files_changed": [
-        "noticias/ramal-503-matheu-estacion-2026.html",
+        "noticias/mercado-libre-loma-verde-centro-logistico-2026.html",
         "noticias/index.html",
         "index.html",
-        "DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json",
+        "noticias/24-febrero-conecta-votacion-proyectos-2026.html",
         "DATA/ESCOBAR/radar-empresarial.json",
         "DATA/ESCOBAR/radar-empresarial-runs.json",
         "DATA/ESCOBAR/panel-editorial.json",
-        "radar-empresarial/index.html"
+        "radar-empresarial/index.html",
+        "DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json"
       ],
       "remaining_gaps": [
         "No se encontró una novedad empresarial reciente y verificable para Matheu.",
         "No se encontró una novedad empresarial reciente y verificable para 24 de Febrero.",
-        "No se localizó un horario oficial actualizado para el ramal H de la línea 503.",
-        "22 fichas permanecen en la cola de control de calidad del panel.",
-        "La URL pública no pudo inspeccionarse visualmente desde esta sesión por un fallo de resolución DNS."
+        "El RSS registró dos errores HTTP 429 transitorios en resultados de Belén y Garín.",
+        "La URL pública no pudo inspeccionarse visualmente por fallo de DNS."
       ]
     }
   }
