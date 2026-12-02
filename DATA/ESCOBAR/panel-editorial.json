@@ -3,13 +3,13 @@
   "published_count": 49,
   "source_documented_count": 49,
   "source_missing_count": 0,
-  "consultation_recorded_count": 24,
-  "source_consulted_at_count": 24,
-  "consultation_pending_count": 25,
+  "consultation_recorded_count": 23,
+  "source_consulted_at_count": 23,
+  "consultation_pending_count": 26,
   "event_date_recorded_count": 13,
-  "source_publication_date_count": 72,
-  "record_quality_complete_count": 24,
-  "record_quality_pending_count": 25,
+  "source_publication_date_count": 76,
+  "record_quality_complete_count": 23,
+  "record_quality_pending_count": 26,
   "evidence_note_count": 49,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -35,7 +35,7 @@
   },
   "verification_queue_count": 26,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 19,
+  "verification_queue_omitted_count": 18,
   "verification_queue": [
     {
       "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
@@ -46,6 +46,16 @@
       "record_status": "fecha_publicacion_no_identificada",
       "source_count": 2,
       "next_action": "Confirmar la fecha y hora de publicación de la ficha."
+    },
+    {
+      "path": "bess-maschwitz-suspension-60-dias.html",
+      "title": "El proyecto BESS quedó en pausa: informan una suspensión de obras por 60 días",
+      "locality": "Ingeniero Maschwitz",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_label": "30/11/2026 13:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 7,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
     },
     {
       "path": "colegio-cereijo-118-egresados.html",
@@ -430,7 +440,10 @@
       "event_date": null,
       "event_date_status": "no_identificada",
       "source_urls": [
+        "https://escobaradiario.com.ar/gestion-publica/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
+        "https://realidadesdeescobar.com.ar/sujarchuk-decreto-la-suspension-por-60-dias-de-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
         "https://www.escobar.gob.ar/noticias/ingeniero-maschwitz-suma-una-nueva-planta-de-almacenamiento-electrico-/",
+        "https://www.genneia.com.ar/baterias-maschwitz",
         "https://www.infoban.com.ar/26/11/2026/sujarchuk-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
         "https://www.redaccionnorte.com.ar/genneia-presento-su-proyecto-de-baterias-en-ingeniero-maschwitz-en-medio-de-la-preocupacion-vecinal/",
         "https://www.zonanortediario.com.ar/26/11/2026/escobar-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-de-genneia-en-maschwitz/"
@@ -453,11 +466,26 @@
         },
         {
           "url": "https://www.zonanortediario.com.ar/26/11/2026/escobar-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-de-genneia-en-maschwitz/",
-          "attribution": "Zona Norte Diario: pausa del proyecto de Genneia en Maschwitz",
-          "publication_date": null
+          "attribution": "Zona Norte Diario: pausa del proyecto de Genneia en Maschwitz, 26 de noviembre de 2026",
+          "publication_date": "2026-11-26"
+        },
+        {
+          "url": "https://realidadesdeescobar.com.ar/sujarchuk-decreto-la-suspension-por-60-dias-de-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
+          "attribution": "Realidades de Escobar: suspensión por 60 días, 26 de noviembre de 2026",
+          "publication_date": "2026-11-26"
+        },
+        {
+          "url": "https://escobaradiario.com.ar/gestion-publica/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
+          "attribution": "Escobar a Diario: recorrida por obras y planta Ecosan, 14 de noviembre de 2026",
+          "publication_date": "2026-11-14"
+        },
+        {
+          "url": "https://www.genneia.com.ar/baterias-maschwitz",
+          "attribution": "Genneia: ficha oficial del proyecto BESS Maschwitz, consultada el 2 de diciembre de 2026",
+          "publication_date": "2026-12-02"
         }
       ],
-      "source_count": 4,
+      "source_count": 7,
       "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
