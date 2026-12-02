@@ -3144,6 +3144,56 @@
         "contenido_no_empresarial_en_titular_o_bajada": 7
       },
       "errors": []
+    },
+    {
+      "checked_at": "2026-12-02T19:16:25.597835+00:00",
+      "checked_at_local": "02/12/2026 16:16 ART",
+      "feeds_ok": 12,
+      "items_checked": 55,
+      "new_stories": 1,
+      "new_localities": [
+        "loma-verde"
+      ],
+      "covered_localities": [
+        "Belén de Escobar",
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Maquinista Savio",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "published_business_records": 5,
+      "discovery_localities": [
+        "Ingeniero Maschwitz",
+        "Loma Verde"
+      ],
+      "discovery_coverage_gaps": [
+        "Belén de Escobar",
+        "Garín",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS",
+        "Google News RSS"
+      ],
+      "rejection_counts": {
+        "mencion_territorial_no_confirmada": 9,
+        "enlace_editorial_no_resuelto": 33,
+        "fuera_de_ventana_temporal": 1,
+        "contenido_no_empresarial_en_titular_o_bajada": 7
+      },
+      "errors": [
+        {
+          "locality": "Matheu",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ]
     }
   ]
 }
