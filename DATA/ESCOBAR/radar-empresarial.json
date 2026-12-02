@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T23:06:18.302553+00:00",
-  "generated_at_local": "01/12/2026 20:06 ART",
+  "generated_at": "2026-12-02T00:03:11.858821+00:00",
+  "generated_at_local": "01/12/2026 21:03 ART",
   "source_method": "Bing News RSS + Google News RSS fallback; original publisher page metadata and locality/business keyword checks",
   "uses_chatgpt": false,
   "localities": [
