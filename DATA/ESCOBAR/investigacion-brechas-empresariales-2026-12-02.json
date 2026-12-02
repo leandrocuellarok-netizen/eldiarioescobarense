@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "created_at": "2026-12-02T05:01:00Z",
-  "created_at_local": "02/12/2026 02:01 ART",
+  "created_at": "2026-12-02T05:08:00Z",
+  "created_at_local": "02/12/2026 02:08 ART",
   "purpose": "Documentar la investigación de cobertura empresarial pendiente en Matheu y 24 de Febrero. Este registro no constituye una noticia ni suma localidades al indicador de cobertura.",
   "editorial_rule": "No convertir directorios, promociones vencidas o servicios permanentes en noticias de aperturas, inversiones, empleo o actividad empresarial reciente. No duplicar notas ya publicadas.",
   "localities": {
@@ -15,7 +15,7 @@
           "source_title": "Comercios locales · Municipalidad de Escobar",
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "No informada",
-          "consulted_at": "2026-12-02T02:46:00Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         },
         {
           "type": "evento_comercial_ya_cubierto",
@@ -24,7 +24,7 @@
           "source_title": "Finde Gastronómico · Municipalidad de Escobar",
           "source_publication_date": "La página de registro no indica fecha de publicación; el evento se anunció el 13/11/2026",
           "event_date": "2026-11-19/2026-11-23",
-          "consulted_at": "2026-12-02T02:46:00Z",
+          "consulted_at": "2026-12-02T05:08:00Z",
           "related_source_url": "https://www.escobar.gob.ar/noticias/el-finde-gastronomico-de-escobar-suma-shows-musicales-gratuitos/",
           "related_source_title": "El Finde Gastronómico de Escobar suma shows musicales gratuitos · Municipalidad de Escobar",
           "related_source_publication_date": "13/11/2026",
@@ -37,7 +37,7 @@
           "source_title": "Quiénes Somos · Don Acero",
           "source_publication_date": "No indicada",
           "event_date": "No informada",
-          "consulted_at": "2026-12-02T02:46:00Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         },
         {
           "type": "empresa_identificada_sin_novedad",
@@ -46,7 +46,7 @@
           "source_title": "Molino Matheu · Planta de almacenamiento de granos y cereales",
           "source_publication_date": "No indicada",
           "event_date": "No se identifica un hecho empresarial reciente",
-          "consulted_at": "2026-12-02T02:55:54Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         },
         {
           "type": "empresa_identificada_sin_novedad",
@@ -55,7 +55,7 @@
           "source_title": "Molino Mayal · Harinas orgánicas molidas a piedra",
           "source_publication_date": "No se identifica fecha de publicación de una noticia; metadatos de página: 28/10/2026",
           "event_date": "No se identifica un hecho empresarial reciente",
-          "consulted_at": "2026-12-02T02:55:54Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         },
         {
           "type": "empresa_identificada_sin_novedad",
@@ -64,7 +64,7 @@
           "source_title": "Quiénes Somos · Don Acero",
           "source_publication_date": "No indicada",
           "event_date": "No se identifica un hecho empresarial reciente",
-          "consulted_at": "2026-12-02T02:55:54Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         },
         {
           "type": "propuesta_productiva_sin_ejecucion_acreditada",
@@ -73,7 +73,7 @@
           "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
           "source_publication_date": "No indicada en la página",
           "event_date": "Propuesta publicada en el listado consultado el 01/12/2026; ejecución no informada",
-          "consulted_at": "2026-12-02T02:55:54Z",
+          "consulted_at": "2026-12-02T05:08:00Z",
           "related_source_url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
           "related_source_title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
           "related_source_publication_date": "16/09/2026"
@@ -85,7 +85,7 @@
           "source_title": "Comercios locales · Municipalidad de Escobar",
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "No informada",
-          "consulted_at": "2026-12-02T05:01:00Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         },
         {
           "type": "mercado_popular_vigente",
@@ -94,7 +94,7 @@
           "source_title": "Mercado Popular · Municipalidad de Escobar",
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "Servicio semanal vigente al 02/12/2026; fecha de inicio no informada",
-          "consulted_at": "2026-12-02T05:01:00Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         }
       ],
       "next_verification": "Verificar si Molino Matheu puso en marcha el molino harinero anunciado como proyectado; buscar anuncios fechados de producción, inversión, contrataciones o exportaciones de Molino Matheu, Molino Mayal, Don Acero y otros negocios identificados. Revisar si el proyecto Centro Huertas fue seleccionado y ejecutado cuando el Municipio publique resultados; no tratarlo como hecho mientras siga siendo una propuesta."
@@ -109,7 +109,7 @@
           "source_title": "Mercado Popular de Escobar · Municipalidad de Escobar",
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "Servicio semanal vigente al momento de consulta; fecha de inicio no informada",
-          "consulted_at": "2026-12-02T02:46:00Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         },
         {
           "type": "directorio_sin_desglose_territorial",
@@ -118,7 +118,7 @@
           "source_title": "Comercios locales · Municipalidad de Escobar",
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "No informada",
-          "consulted_at": "2026-12-02T02:46:00Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         },
         {
           "type": "propuesta_de_mejora_de_zona_comercial_sin_ejecucion_acreditada",
@@ -127,7 +127,7 @@
           "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
           "source_publication_date": "No indicada en la página",
           "event_date": "Estado de página consultado el 01/12/2026; fecha de ejecución no informada",
-          "consulted_at": "2026-12-02T02:55:54Z",
+          "consulted_at": "2026-12-02T05:08:00Z",
           "related_source_url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
           "related_source_title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
           "related_source_publication_date": "16/09/2026",
@@ -140,7 +140,7 @@
           "source_title": "Mercado Popular · Municipalidad de Escobar",
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "Servicio semanal vigente al 02/12/2026; fecha de inicio no informada",
-          "consulted_at": "2026-12-02T05:01:00Z"
+          "consulted_at": "2026-12-02T05:08:00Z"
         }
       ],
       "excluded_leads": [
@@ -253,8 +253,8 @@
   },
   "this_run": {
     "run_date": "2026-12-02",
-    "verified_at": "2026-12-02T05:01:00Z",
-    "verified_at_local": "02/12/2026 02:01 ART",
+    "verified_at": "2026-12-02T05:08:00Z",
+    "verified_at_local": "02/12/2026 02:08 ART",
     "new_articles_published": [
       {
         "path": "noticias/ramal-503-matheu-estacion-2026.html",
@@ -264,7 +264,7 @@
         "category": "Transporte y movilidad",
         "event_date": "Semana del 9 al 15 de noviembre de 2026; día exacto no informado",
         "publication_date": "2026-12-02",
-        "publication_time": "02:01 ART",
+        "publication_time": "02:05 ART",
         "is_business_coverage": false
       }
     ],
@@ -273,37 +273,49 @@
         "url": "https://www.escobar.gob.ar/noticias/transporte-publico-escobar-suma-dos-nuevos-ramales-y-mas-colectivos-0-/",
         "title": "Transporte público: Escobar suma dos nuevos ramales y más colectivos 0 km",
         "publication_date": "2026-11-03",
-        "type": "fuente oficial"
+        "type": "fuente oficial",
+        "consulted_at": "2026-12-02T05:08:00Z",
+        "consulted_at_local": "02/12/2026 02:08 ART"
       },
       {
         "url": "https://eldiadeescobar.com.ar/transporte-urbano-lanzan-nuevos-servicios-desde-escobar-a-matheu-y-loma-verde/",
         "title": "Transporte urbano: lanzan nuevos servicios desde Escobar a Matheu y Loma Verde",
         "publication_date": "2026-11-03",
-        "type": "medio local"
+        "type": "medio local",
+        "consulted_at": "2026-12-02T05:08:00Z",
+        "consulted_at_local": "02/12/2026 02:08 ART"
       },
       {
         "url": "https://www.siemprefly.com/dos-lineas-de-colectivos-de-escobar-suman-nuevos-ramales-como-seran-los-recorridos/",
         "title": "Dos líneas de colectivos de Escobar suman nuevos ramales: cómo serán los recorridos",
         "publication_date": "2026-11-11",
-        "type": "medio local"
+        "type": "medio local",
+        "consulted_at": "2026-12-02T05:08:00Z",
+        "consulted_at_local": "02/12/2026 02:08 ART"
       },
       {
         "url": "https://norteonline.com.ar/escobar-sujarchuk-nuevos-ramales-colectivos-503-506/",
         "title": "Escobar: Sujarchuk presentó nuevos ramales y defendió la coordinación con PBA y las empresas",
         "publication_date": "2026-11-03",
-        "type": "medio local"
+        "type": "medio local",
+        "consulted_at": "2026-12-02T05:08:00Z",
+        "consulted_at_local": "02/12/2026 02:08 ART"
       },
       {
         "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
         "title": "Comercios locales",
         "publication_date": null,
-        "type": "directorio oficial; pista, no noticia"
+        "type": "directorio oficial; pista, no noticia",
+        "consulted_at": "2026-12-02T05:08:00Z",
+        "consulted_at_local": "02/12/2026 02:08 ART"
       },
       {
         "url": "https://www.escobar.gob.ar/mercado-popular/",
         "title": "Mercado Popular",
         "publication_date": null,
-        "type": "servicio recurrente; pista, no noticia"
+        "type": "servicio recurrente; pista, no noticia",
+        "consulted_at": "2026-12-02T05:08:00Z",
+        "consulted_at_local": "02/12/2026 02:08 ART"
       }
     ],
     "business_gap_decision": "Matheu y 24 de Febrero continúan sin una novedad empresarial reciente, fechada y no duplicada que cumpla el estándar de publicación. La cobertura empresarial permanece en 5/7.",
@@ -315,10 +327,10 @@
       "navigation_time_to_value": "La nota se incorporó al grupo Matheu del archivo y a la portada, que conserva ocho tarjetas de actualidad."
     },
     "quality_gates": {
-      "source_pages_opened": true,
+      "source_pages_opened": "Reabiertas y revalidadas el 02/12/2026 a las 02:08 ART.",
       "duplicate_check": "Sin duplicado de la línea 503; la ficha existente de la línea 506 se mantiene separada por localidad y recorrido.",
       "business_coverage_count_changed": false,
-      "automated_tests": "Aprobados en GitHub Actions, ejecución 46814515706. El paso 'Validar el sistema' finalizó en success; el generador editorial construyó 46 fichas y el panel con 5/7.",
+      "automated_tests": "Aprobados en GitHub Actions, ejecución 46814515706. El paso 'Validar el sistema' finalizó en success; el generador editorial construyó 46 fichas y el panel con 5/7. La corrección de hora editorial vuelve a disparar el flujo de validación.",
       "deployment": "GitHub Pages build/deploy completado con success en la ejecución 46814595870.",
       "live_visual_check": "No completado: el verificador web y la resolución DNS del entorno no permitieron abrir la URL pública después del despliegue. El éxito del workflow no se presenta como inspección visual independiente.",
       "radar_refresh": "Completado: 11 feeds consultados, 54 elementos revisados, 1 pista nueva para Loma Verde. No generó una nueva nota empresarial porque la pista no superó el control de novedad/duplicación; Matheu y 24 de Febrero continúan como brechas.",
