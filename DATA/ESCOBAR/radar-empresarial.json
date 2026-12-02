@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T15:13:29.216193+00:00",
-  "generated_at_local": "02/12/2026 12:13 ART",
+  "generated_at": "2026-12-02T16:05:00.811267+00:00",
+  "generated_at_local": "02/12/2026 13:05 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -18,10 +18,10 @@
       "Belén de Escobar",
       "Garín",
       "Ingeniero Maschwitz",
-      "Maquinista Savio",
       "Loma Verde"
     ],
     "without_eligible_story": [
+      "Maquinista Savio",
       "Matheu",
       "24 de Febrero"
     ],
@@ -113,29 +113,6 @@
       "source_count": 4,
       "source_consulted_at": "2026-12-02T05:05:00-03:00",
       "source_consulted_local": "02/12/2026 05:05 ART"
-    },
-    {
-      "locality": "Maquinista Savio",
-      "locality_slug": "maquinista-savio",
-      "title": "La Feria de la Familia proyecta 346 puestos nuevos para Maquinista Savio",
-      "summary": "La ampliación contempla puestos comerciales, sanitarios accesibles, nuevos accesos, iluminación y espacios recreativos. La cifra de casi 700 familias corresponde al conjunto de trabajadores de la feria, no a nuevos empleos confirmados.",
-      "category": "Economía popular y comercio",
-      "article_path": "feria-familia-savio-346-puestos-2026.html",
-      "article_url": "noticias/feria-familia-savio-346-puestos-2026.html",
-      "event_date": "2026-11-13",
-      "event_date_local": "13/11/2026",
-      "published_at": "2026-11-30T17:00:00-03:00",
-      "published_local": "30/11/2026 17:00 ART",
-      "source_urls": [
-        "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
-        "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
-        "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/"
-      ],
-      "source_url": "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
-      "source_domain": "www.escobar.gob.ar",
-      "source_count": 3,
-      "source_consulted_at": "2026-11-30T17:00:00-03:00",
-      "source_consulted_local": "30/11/2026 17:00 ART"
     },
     {
       "locality": "Loma Verde",

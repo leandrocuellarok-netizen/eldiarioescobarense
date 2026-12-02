@@ -3,13 +3,13 @@
   "published_count": 48,
   "source_documented_count": 48,
   "source_missing_count": 0,
-  "consultation_recorded_count": 23,
-  "source_consulted_at_count": 23,
-  "consultation_pending_count": 25,
+  "consultation_recorded_count": 22,
+  "source_consulted_at_count": 22,
+  "consultation_pending_count": 26,
   "event_date_recorded_count": 12,
-  "source_publication_date_count": 71,
-  "record_quality_complete_count": 23,
-  "record_quality_pending_count": 25,
+  "source_publication_date_count": 70,
+  "record_quality_complete_count": 22,
+  "record_quality_pending_count": 26,
   "evidence_note_count": 48,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -33,9 +33,9 @@
     "label": "02/12/2026 12:02 ART",
     "path": "honecker-cierre-planta-garin-2026.html"
   },
-  "verification_queue_count": 25,
+  "verification_queue_count": 26,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 17,
+  "verification_queue_omitted_count": 18,
   "verification_queue": [
     {
       "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
@@ -967,16 +967,15 @@
       "category": "Economía popular y comercio",
       "published_at": "2026-11-30T17:00:00-03:00",
       "published_label": "30/11/2026 17:00 ART",
-      "event_date": "2026-11-13",
+      "event_date": "2026-11-16",
       "event_date_status": "identificada",
       "source_urls": [
         "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
-        "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
-        "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/"
+        "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/"
       ],
       "source_records": [
         {
-          "url": "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
+          "url": "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/",
           "attribution": "Municipalidad de Escobar: “Sujarchuk y Katopodis visitaron importantes obras de infraestructura en Escobar”. Publicación: 16 de noviembre de 2026. Hecho informado: inicio de la segunda etapa y alcance del proyecto.",
           "publication_date": "2026-11-16"
         },
@@ -984,18 +983,13 @@
           "url": "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
           "attribution": "Diario La Primera: “Maquinista Savio: proyectan 346 puestos para la Feria de la Familia”. Publicación: 17 de noviembre de 2026. Aporta precisiones sobre asignación y calendario todavía pendientes.",
           "publication_date": "2026-11-17"
-        },
-        {
-          "url": "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
-          "attribution": "Informe Norte: recorrida por obras y segunda etapa de la Feria de la Familia. Publicación: 22 de noviembre de 2026. Corrobora la cifra de familias y las características de la obra.",
-          "publication_date": "2026-11-22"
         }
       ],
-      "source_count": 3,
-      "source_consulted_at": "2026-11-30T17:00:00-03:00",
-      "consultation_recorded": true,
+      "source_count": 2,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
-      "record_status": "consulta_y_alcance_registrados",
+      "record_status": "consulta_pendiente",
       "business_category": true
     },
     {
