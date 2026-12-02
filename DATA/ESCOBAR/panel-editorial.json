@@ -3,13 +3,13 @@
   "published_count": 48,
   "source_documented_count": 48,
   "source_missing_count": 0,
-  "consultation_recorded_count": 22,
-  "source_consulted_at_count": 22,
-  "consultation_pending_count": 26,
+  "consultation_recorded_count": 23,
+  "source_consulted_at_count": 23,
+  "consultation_pending_count": 25,
   "event_date_recorded_count": 12,
   "source_publication_date_count": 70,
-  "record_quality_complete_count": 22,
-  "record_quality_pending_count": 26,
+  "record_quality_complete_count": 23,
+  "record_quality_pending_count": 25,
   "evidence_note_count": 48,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -33,9 +33,9 @@
     "label": "02/12/2026 12:02 ART",
     "path": "honecker-cierre-planta-garin-2026.html"
   },
-  "verification_queue_count": 26,
+  "verification_queue_count": 25,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 18,
+  "verification_queue_omitted_count": 17,
   "verification_queue": [
     {
       "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
@@ -986,10 +986,10 @@
         }
       ],
       "source_count": 2,
-      "source_consulted_at": null,
-      "consultation_recorded": false,
+      "source_consulted_at": "2026-12-02T13:03:00-03:00",
+      "consultation_recorded": true,
       "evidence_note_present": true,
-      "record_status": "consulta_pendiente",
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": true
     },
     {
