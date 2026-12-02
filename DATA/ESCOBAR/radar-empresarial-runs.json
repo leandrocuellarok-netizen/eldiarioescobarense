@@ -1959,6 +1959,93 @@
           "error": "not well-formed (invalid token): line 1, column 41"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-02T11:09:57.416933+00:00",
+      "checked_at_local": "02/12/2026 08:09 ART",
+      "feeds_ok": 7,
+      "items_checked": 51,
+      "new_stories": 0,
+      "new_localities": [],
+      "covered_localities": [
+        "Belén de Escobar",
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Maquinista Savio",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "published_business_records": 5,
+      "discovery_localities": [
+        "Ingeniero Maschwitz",
+        "Loma Verde"
+      ],
+      "discovery_coverage_gaps": [
+        "Belén de Escobar",
+        "Garín",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS",
+        "Google News RSS"
+      ],
+      "rejection_counts": {
+        "enlace_editorial_no_resuelto": 40,
+        "contenido_no_empresarial_en_titular_o_bajada": 6,
+        "mencion_territorial_no_confirmada": 1
+      },
+      "errors": [
+        {
+          "locality": "Belén de Escobar",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Garín",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "locality": "Loma Verde",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "24 de Febrero",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "24 de Febrero",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ]
     }
   ]
 }

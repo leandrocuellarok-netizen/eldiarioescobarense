@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T11:06:30.005728+00:00",
-  "generated_at_local": "02/12/2026 08:06 ART",
+  "generated_at": "2026-12-02T11:09:57.416933+00:00",
+  "generated_at_local": "02/12/2026 08:09 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -62,8 +62,8 @@
         "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
         "https://www.zonanortediario.com.ar/01/12/2026/vital-inauguro-en-escobar-el-supermercado-mayorista-mas-grande-de-su-cadena-con-obras-viales-y-un-nuevo-acceso/"
       ],
-      "source_url": "https://alternativaenpapel.com.ar/2026/12/01/vital-inauguro-su-nuevo-mayorista-en-escobar-con-una-inversion-de-us-25-millones-y-150-puestos-de-trabajo/",
-      "source_domain": "alternativaenpapel.com.ar",
+      "source_url": "https://ar.linkedin.com/company/vitalsupermayorista",
+      "source_domain": "ar.linkedin.com",
       "source_count": 6,
       "source_consulted_at": "2026-12-02T07:11:00-03:00",
       "source_consulted_local": "02/12/2026 07:11 ART"
@@ -108,8 +108,8 @@
         "https://produba.com/index.php/2026/11/25/escobar-mas-de-280-pymes-de-la-region-participaron-de-una-nueva-ronda-de-negocios/",
         "https://www.sonde.ar/articulo/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multise-28380"
       ],
-      "source_url": "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
-      "source_domain": "alternativaenpapel.com.ar",
+      "source_url": "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
+      "source_domain": "escobaradiario.com.ar",
       "source_count": 4,
       "source_consulted_at": "2026-12-02T05:05:00-03:00",
       "source_consulted_local": "02/12/2026 05:05 ART"
@@ -131,8 +131,8 @@
         "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
         "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/"
       ],
-      "source_url": "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
-      "source_domain": "diariolaprimera.com.ar",
+      "source_url": "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
+      "source_domain": "www.escobar.gob.ar",
       "source_count": 3,
       "source_consulted_at": "2026-11-30T17:00:00-03:00",
       "source_consulted_local": "30/11/2026 17:00 ART"
@@ -156,8 +156,8 @@
         "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
         "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/"
       ],
-      "source_url": "https://portalharas.com/",
-      "source_domain": "portalharas.com",
+      "source_url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
+      "source_domain": "www.iprofesional.com",
       "source_count": 5,
       "source_consulted_at": "2026-12-02T08:02:00-03:00",
       "source_consulted_local": "02/12/2026 08:02 ART"
