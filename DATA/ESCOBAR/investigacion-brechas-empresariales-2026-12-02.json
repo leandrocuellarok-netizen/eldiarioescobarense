@@ -489,32 +489,34 @@
     "quality_gates": {
       "source_pages_opened": "Se abrieron la fuente municipal de Mercado Libre, El Día de Escobar, Noticias GBA, el directorio municipal, CONECTA, Mercado Popular y los medios locales de Matheu y 24 de Febrero el 02/12/2026 a las 03:58 ART.",
       "duplicate_check": "No existía una ficha de la apertura de Mercado Libre; el ramal 506 es un hecho de transporte distinto. La ficha CONECTA existente se actualizó sin crear duplicado. El operativo de seguridad de 24 de Febrero ya estaba publicado.",
-      "automated_tests": "29 pruebas unitarias y de regresión aprobadas; el paso Validar el sistema terminó en success en la ejecución 46830267215.",
-      "radar_refresh": "12 feeds consultados y 58 elementos revisados. El radar encontró una pista nueva para Loma Verde; la cobertura publicada sigue en cinco localidades. Hubo dos respuestas HTTP 429 transitorias al abrir resultados de Belén y Garín.",
-      "dashboard_counts": "47 páginas individuales, 47 con fuentes enlazadas, 0 sin fuente; antes de corregir el metadato de consulta del nuevo artículo, el panel mostraba 23 fichas completas y 24 pendientes. La corrección de la frase de consulta se incluye en este commit para que el siguiente build recalcule el estado.",
-      "deployment": "GitHub Pages completó con success la ejecución 46830354798, asociada al commit automático 10d7150687e5e98da5ce7398daedd409eeecdaab.",
+      "automated_tests": "29 pruebas unitarias y de regresión aprobadas en la ejecución 46831059750; el paso Validar el sistema terminó en success.",
+      "radar_refresh": "12 feeds consultados y 60 elementos revisados. Una pista nueva para Loma Verde; cobertura empresarial publicada 5/7. Dos respuestas HTTP 429 transitorias al abrir resultados de Belén y Garín.",
+      "dashboard_counts": "47 páginas individuales; 47 con fuentes enlazadas; 0 sin fuente; 24 registros con consulta y alcance documentados; 23 pendientes; 10 fechas de hecho identificadas; 60 fechas de publicación de fuentes; cobertura empresarial 5/7.",
+      "deployment": "GitHub Pages completó con success la ejecución 46831129829, asociada al commit automático 78d596c1ba25a95c2a58fbe19cde75d6335ff827.",
       "live_visual_check": "No completado: la apertura web y curl fallaron por resolución DNS de leandrocuellarok-netizen.github.io. El éxito de GitHub Pages no se presenta como inspección visual independiente.",
       "editorial_commit": "e2ada02753ba1f6c5a0d1295524c9e3a043b5d86",
-      "automation_commit": "10d7150687e5e98da5ce7398daedd409eeecdaab",
-      "pages_run": "https://github.com/leandrocuellarok-netizen/eldiarioescobarense/actions/runs/46830354798",
-      "radar_run": "https://github.com/leandrocuellarok-netizen/eldiarioescobarense/actions/runs/46830267215",
+      "automation_commit": "78d596c1ba25a95c2a58fbe19cde75d6335ff827",
+      "pages_run": "https://github.com/leandrocuellarok-netizen/eldiarioescobarense/actions/runs/46831129829",
+      "radar_run": "https://github.com/leandrocuellarok-netizen/eldiarioescobarense/actions/runs/46831059750",
       "files_changed": [
         "noticias/mercado-libre-loma-verde-centro-logistico-2026.html",
         "noticias/index.html",
         "index.html",
         "noticias/24-febrero-conecta-votacion-proyectos-2026.html",
+        "DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json",
         "DATA/ESCOBAR/radar-empresarial.json",
         "DATA/ESCOBAR/radar-empresarial-runs.json",
         "DATA/ESCOBAR/panel-editorial.json",
-        "radar-empresarial/index.html",
-        "DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json"
+        "radar-empresarial/index.html"
       ],
       "remaining_gaps": [
         "No se encontró una novedad empresarial reciente y verificable para Matheu.",
         "No se encontró una novedad empresarial reciente y verificable para 24 de Febrero.",
-        "El RSS registró dos errores HTTP 429 transitorios en resultados de Belén y Garín.",
-        "La URL pública no pudo inspeccionarse visualmente por fallo de DNS."
-      ]
+        "El radar recibió dos respuestas HTTP 429 transitorias en resultados de Belén y Garín.",
+        "La URL pública no pudo inspeccionarse visualmente por fallo de DNS, aunque GitHub Pages informó despliegue exitoso."
+      ],
+      "new_article_quality_status": "consulta_y_alcance_registrados; fecha del hecho 27/10/2026; publicación y consulta 02/12/2026 03:58 ART.",
+      "metadata_and_research_commit": "4e1aef9408d2e2263412b51a482d9c822dfb5bab"
     }
   }
 }
