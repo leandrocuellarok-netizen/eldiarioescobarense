@@ -181,86 +181,118 @@
   },
   "conclusion": {
     "new_articles_published": 1,
-    "new_article_url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/mercado-libre-loma-verde-centro-logistico-2026.html",
-    "new_article_classification": "Industria y empleo · Loma Verde; noticia empresarial territorial con fuente oficial y dos corroboraciones periodísticas de la ubicación.",
+    "new_article_url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/martin-fierro-salud-escobar-acceso-equitativo-2026.html",
+    "new_article_classification": "Nota distrital de salud e instituciones; no es noticia empresarial ni se asigna a una localidad específica.",
     "business_coverage_count_change": 0,
     "business_coverage_remains": "5/7",
     "business_gaps": [
       "Matheu",
       "24 de Febrero"
     ],
-    "reason": "Se publicó una noticia empresarial nueva para Loma Verde, localidad que ya tenía cobertura. Matheu y 24 de Febrero siguen sin novedades empresariales recientes, verificables y no duplicadas. Se actualizó la ficha de CONECTA sin crear una nota duplicada.",
-    "other_articles_updated": 1
+    "reason": "La búsqueda actual no aportó un hecho empresarial reciente y verificable para Matheu o 24 de Febrero. No se convirtieron directorios, servicios permanentes o propuestas no ejecutadas en noticias.",
+    "other_articles_updated": 3
   },
   "latest_run": {
-    "consulted_at_utc": "2026-12-02T15:02:20Z",
-    "consulted_at_local": "02/12/2026 12:02:20 ART",
+    "consulted_at_utc": "2026-12-02T19:00:32Z",
+    "consulted_at_local": "02/12/2026 16:00:32 ART",
     "sources_opened": [
       {
-        "url": "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
-        "title": "Una empresa escobarense cerró cinco sucursales y una fábrica por la crisis · El Día de Escobar",
-        "publication_date": "2026-11-18",
-        "event_date": "Noviembre de 2026; día exacto del cierre no informado",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "El medio local informó el cierre de la planta de Hönecker en Garín, donde trabajaban más de 30 personas. El fundador declaró una caída del 30% en la producción. La situación laboral individual no fue informada. La Gaceta publicó una ficha nueva y original el 02/12/2026."
+        "url": "https://www.newsdigitales.com/farandula/351456-martin-fierro-de-la-salud-2026-uno-por-uno-todos-los-ganadores/",
+        "title": "Martín Fierro de la Salud 2026: uno por uno, todos los ganadores · NewsDigitales",
+        "publication_date": "2026-12-02",
+        "event_date": "2026-12-01",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Informa que el Municipio de Escobar ganó Acceso equitativo a la salud."
       },
       {
-        "url": "https://www.iprofesional.com/actualidad/469574-reconocida-marca-de-alfajores-cerro-cinco-locales-y-una-fabrica",
-        "title": "Reconocida marca de alfajores cerró cinco locales y una fábrica · iProfesional",
-        "publication_date": "2026-11-29",
-        "event_date": "Noviembre de 2026; fecha exacta no informada",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "Corrobora el cierre de la planta de Garín, la dotación previa de más de 30 personas y la continuidad de la planta de Ingeniero Maschwitz. No informa el destino laboral individual de los trabajadores."
+        "url": "https://www.totalmedios.com/nota/66056/martin-fierro-de-la-salud-2026-daniel-lopez-rosetti-gano-el-oro-y-se-conocieron-los-ganadores",
+        "title": "Martín Fierro de la Salud 2026: Daniel López Rosetti ganó el Oro y se conocieron los ganadores · TotalMedios",
+        "publication_date": "2026-12-02",
+        "event_date": "2026-12-01",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Corrobora al Municipio como ganador de la categoría."
       },
       {
-        "url": "https://www.canal26.com/economia/2026/11/23/una-reconocida-fabrica-argentina-de-alfajores-cerro-cinco-sucursales-bajo-su-produccion-y-freno-una-nueva-planta-industrial/",
-        "title": "Fundada en 2001: una reconocida fábrica argentina de alfajores cerró cinco sucursales... · Canal 26",
-        "publication_date": "2026-11-23",
-        "event_date": "Noviembre de 2026; fecha exacta no informada",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "Segunda corroboración nacional del cierre de la planta de Garín, la reducción productiva declarada y el proyecto de nueva fábrica no concretado en Belén."
+        "url": "https://www.infobae.com/fotos/2026/12/02/54-fotos-de-los-martin-fierro-de-la-salud-2026-ganadores-invitados-y-postales-de-la-ceremonia/",
+        "title": "54 fotos de los Martín Fierro de la Salud 2026 · Infobae",
+        "publication_date": "No visible en el cuerpo consultado",
+        "event_date": "2026-12-01",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "La galería muestra representantes municipales en la ceremonia; corrobora presencia, no el resultado."
       },
       {
-        "url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
-        "title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones · MDZ",
-        "publication_date": "2026-11-30",
-        "event_date": "2026-11-24",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "MDZ informa la apertura de QUO Loma Verde, la inversión declarada de US$ 6 millones y cinco locales gastronómicos en la primera etapa. La ficha ya está publicada; no se crea duplicado."
-      },
-      {
-        "url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran.amp",
-        "title": "Tres nuevos shoppings llegan a zona norte: las marcas confirmadas y cuándo abre cada uno · iProfesional",
-        "publication_date": "2026-11-29",
-        "event_date": "2026-11-24 para la apertura de QUO",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "Corrobora la ubicación en Loma Verde, la apertura de QUO y los proyectos de Paseo Loma Verde y otro desarrollo. Los montos, etapas y fechas se atribuyen a cada desarrollador; no se presentan los proyectos futuros como ya operativos."
+        "url": "https://www.escobar.gob.ar/",
+        "title": "Municipalidad de Escobar · Portal institucional",
+        "publication_date": "No indicada",
+        "event_date": "Datos de gestión consultados 02/12/2026",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "El portal declara 37 centros de salud, 449 camas y 27.990 m² construidos; son cifras municipales, no auditoría independiente."
       },
       {
         "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
         "title": "Comercios locales · Municipalidad de Escobar",
         "publication_date": "No indicada",
-        "event_date": "Consulta 02/12/2026",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "El directorio municipal identifica comercios con dirección en Matheu, pero no acredita aperturas, inversiones, contrataciones o expansiones recientes. Molino Matheu, Molino Mayal y Don Acero mantienen información institucional sin novedad fechada."
+        "event_date": "Estado visible 02/12/2026",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Informa 219 comercios y 13 rubros; ofrece filtros para seis localidades, no 24 de Febrero."
+      },
+      {
+        "url": "https://molinomatheu.com.ar/",
+        "title": "Molino Matheu · Planta de almacenamiento de granos y cereales",
+        "publication_date": "No indicada",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Describe capacidades industriales y un molino harinero contratado/proyectado, sin confirmar puesta en marcha."
+      },
+      {
+        "url": "https://www.molinomayal.com/",
+        "title": "Molino Mayal · Harinas orgánicas molidas a piedra",
+        "publication_date": "Metadatos 28/10/2026; no hay noticia",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Describe producción en Matheu, pero no anuncia expansión, inversión o contratación reciente."
+      },
+      {
+        "url": "https://donacero.com.ar/quienessomos/",
+        "title": "Quiénes Somos · Don Acero",
+        "publication_date": "No indicada",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Declara fabricación de depósitos y armarios de acero galvanizado y domicilio en Moreno 28, Matheu."
       },
       {
         "url": "https://www.escobar.gob.ar/conecta/",
         "title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
         "publication_date": "No indicada",
         "event_date": "Estado visible 02/12/2026",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "Centro Huertas figura como propuesta de herramientas y maquinaria para producción hortícola; no se encontraron resultados, adjudicación, compra o entrega. No se contabiliza como noticia empresarial ejecutada."
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Centro Huertas sigue como propuesta en Matheu; el Corredor Urbano comercial de 24 de Febrero figura con 45 puntos, sin resultados ni ejecución. La plataforma aún muestra votación abierta."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+        "title": "Mercado Popular de Escobar · Municipalidad de Escobar",
+        "publication_date": "No indicada",
+        "event_date": "Servicio semanal consultado 02/12/2026",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Publica recorridos en Matheu y 24 de Febrero, sin identificar pymes o un hecho empresarial nuevo."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+        "title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
+        "publication_date": "2026-09-16",
+        "event_date": "Plazo hasta 2026-09-25",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "El aviso oficial fijó el cierre el 25/09; la página CONECTA mantiene una leyenda abierta sin nuevo plazo o resultados."
       }
     ],
     "locality_check": {
-      "Belén de Escobar": "La apertura de Vital del 01/12 ya está publicada. No se detectó otra novedad empresarial reciente distinta.",
-      "Garín": "Se publicó una nueva ficha sobre el cierre de la planta de Hönecker. Addnice sigue como proyecto de traslado industrial para 2027; no se mezclan ambos hechos.",
-      "Ingeniero Maschwitz": "La ronda de negocios del 24/11 ya está publicada; no se detectó otro hecho empresarial reciente y distinto.",
-      "Maquinista Savio": "La Feria de la Familia sigue documentada como ampliación proyectada; no se halló una nueva noticia empresarial fechada.",
-      "Matheu": "Se identifican empresas y comercios, pero no hay novedad reciente de inversión, empleo, apertura o expansión. Brecha de información publicable.",
-      "Loma Verde": "QUO abrió el 24/11 y la ficha ya está publicada. No se crea duplicado.",
-      "24 de Febrero": "No se encontró un hecho empresarial reciente. El directorio municipal no ofrece filtro para esta localidad y CONECTA no acredita resultados ni ejecución."
+      "Belén de Escobar": "Vital ya tiene ficha individual; se mantiene el desglose de inversión atribuido y la discrepancia entre cifras agregadas de distintos medios.",
+      "Garín": "Addnice sigue como proyecto de traslado para 2027 y Hönecker ya tiene nota sobre el cierre de planta; no se detectó otro hecho empresarial distinto.",
+      "Ingeniero Maschwitz": "La ronda de 277 empresas ya tiene ficha. No se publicó una segunda nota del mismo encuentro.",
+      "Maquinista Savio": "La Feria de la Familia sigue documentada como ampliación proyectada; no se halló un nuevo hecho empresarial fechado.",
+      "Matheu": "Molino Matheu, Molino Mayal y Don Acero acreditan actividad y domicilio, pero no una novedad empresarial reciente fechada.",
+      "Loma Verde": "QUO abrió el 24/11 y ya tiene ficha individual.",
+      "24 de Febrero": "El Mercado Popular es un servicio regular; CONECTA mantiene 14 proyectos y un corredor comercial propuesto, sin resultados ni ejecución."
     },
     "new_articles_published": 1,
     "business_coverage": "5/7",
@@ -269,13 +301,13 @@
       "24 de Febrero"
     ],
     "map_status": {
-      "total_records": 0,
-      "complete_records": 0,
-      "records_with_verified_coordinates": 0,
+      "total_records": 3,
+      "complete_records": 3,
+      "records_with_verified_coordinates": 3,
       "records_pending_coordinates": 0,
       "by_locality": {
         "Belén de Escobar": 0,
-        "Garín": 0,
+        "Garín": 3,
         "Ingeniero Maschwitz": 0,
         "Maquinista Savio": 0,
         "Matheu": 0,
@@ -283,259 +315,227 @@
         "24 de Febrero": 0
       },
       "by_category": {
-        "comercio": 0,
+        "comercio": 3,
         "empresa": 0,
         "educacion": 0,
         "cultura": 0,
         "municipal": 0,
         "institucion": 0
       },
-      "note": "No se incorporaron fichas sin coordenadas verificadas. El directorio municipal ofrece comercios y direcciones para seis localidades, pero no aporta coordenadas reutilizables ni cobertura para 24 de Febrero. No se extrajeron datos de Google Maps."
+      "note": "Tres fichas completas, todas en Garín: Lemon Pie, Farmacia Kraus y COTO. No se añadieron pines nuevos sin coordenadas adicionales contrastadas. Última actualización del JSON: 02/12/2026 13:39 ART."
     },
     "sources_consulted": [
       {
-        "locality": "Garín",
-        "source_title": "Una empresa escobarense cerró cinco sucursales y una fábrica por la crisis · El Día de Escobar",
-        "source_url": "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
-        "publication_date": "2026-11-18",
-        "event_date": "Noviembre de 2026; día exacto del cierre no informado",
-        "detail": "El medio local informó el cierre de la planta de Hönecker en Garín, donde trabajaban más de 30 personas. El fundador declaró una caída del 30% en la producción. La situación laboral individual no fue informada. La Gaceta publicó una ficha nueva y original el 02/12/2026."
-      },
-      {
-        "locality": "Garín",
-        "source_title": "Reconocida marca de alfajores cerró cinco locales y una fábrica · iProfesional",
-        "source_url": "https://www.iprofesional.com/actualidad/469574-reconocida-marca-de-alfajores-cerro-cinco-locales-y-una-fabrica",
-        "publication_date": "2026-11-29",
-        "event_date": "Noviembre de 2026; fecha exacta no informada",
-        "detail": "Corrobora el cierre de la planta de Garín, la dotación previa de más de 30 personas y la continuidad de la planta de Ingeniero Maschwitz. No informa el destino laboral individual de los trabajadores."
-      },
-      {
-        "locality": "Garín",
-        "source_title": "Fundada en 2001: una reconocida fábrica argentina de alfajores cerró cinco sucursales... · Canal 26",
-        "source_url": "https://www.canal26.com/economia/2026/11/23/una-reconocida-fabrica-argentina-de-alfajores-cerro-cinco-sucursales-bajo-su-produccion-y-freno-una-nueva-planta-industrial/",
-        "publication_date": "2026-11-23",
-        "event_date": "Noviembre de 2026; fecha exacta no informada",
-        "detail": "Segunda corroboración nacional del cierre de la planta de Garín, la reducción productiva declarada y el proyecto de nueva fábrica no concretado en Belén."
-      },
-      {
-        "locality": "Loma Verde",
-        "source_title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones · MDZ",
-        "source_url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
-        "publication_date": "2026-11-30",
-        "event_date": "2026-11-24",
-        "detail": "MDZ informa la apertura de QUO Loma Verde, la inversión declarada de US$ 6 millones y cinco locales gastronómicos en la primera etapa. La ficha ya está publicada; no se crea duplicado."
-      },
-      {
-        "locality": "Loma Verde",
-        "source_title": "Tres nuevos shoppings llegan a zona norte: las marcas confirmadas y cuándo abre cada uno · iProfesional",
-        "source_url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran.amp",
-        "publication_date": "2026-11-29",
-        "event_date": "2026-11-24 para la apertura de QUO",
-        "detail": "Corrobora la ubicación en Loma Verde, la apertura de QUO y los proyectos de Paseo Loma Verde y otro desarrollo. Los montos, etapas y fechas se atribuyen a cada desarrollador; no se presentan los proyectos futuros como ya operativos."
-      },
-      {
-        "locality": "Belén de Escobar",
-        "source_title": "Vital inauguró su mayorista en Escobar con una inversión de US$ 25 millones y 150 nuevos puestos de trabajo · El Diario",
-        "source_url": "https://eldiariodeescobar.com.ar/article/vital-inauguro-su-mayorista-en-escobar-con-una-inversin-de-us-25-millones-y-150-nuevos-puestos-de-trabajo",
+        "url": "https://www.newsdigitales.com/farandula/351456-martin-fierro-de-la-salud-2026-uno-por-uno-todos-los-ganadores/",
+        "title": "Martín Fierro de la Salud 2026: uno por uno, todos los ganadores · NewsDigitales",
         "publication_date": "2026-12-02",
         "event_date": "2026-12-01",
-        "detail": "La noticia ya cuenta con ficha individual en La Gaceta y varias fuentes. No se publicó otra nota sobre el mismo hecho."
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Informa que el Municipio de Escobar ganó Acceso equitativo a la salud."
       },
       {
-        "locality": "Partido de Escobar",
-        "source_title": "Gobiernos locales de CIIAR Argentina probarán GenIA para compartir infraestructura de IA soberana · CIIAR",
-        "source_url": "https://ciiar.org/gobiernos-locales-de-ciiar-argentina-probaran-genia-para-compartir-infraestructura-de-ia-soberana/",
-        "publication_date": "2026-12-01",
-        "event_date": "2026-11-30",
-        "detail": "CIIAR informa el piloto compartido por seis municipios, presentado en el Polo FlyTech. La Gaceta ya publicó una ficha; los objetivos de prueba no se presentan como resultados."
+        "url": "https://www.totalmedios.com/nota/66056/martin-fierro-de-la-salud-2026-daniel-lopez-rosetti-gano-el-oro-y-se-conocieron-los-ganadores",
+        "title": "Martín Fierro de la Salud 2026: Daniel López Rosetti ganó el Oro y se conocieron los ganadores · TotalMedios",
+        "publication_date": "2026-12-02",
+        "event_date": "2026-12-01",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Corrobora al Municipio como ganador de la categoría."
       },
       {
-        "locality": "Ingeniero Maschwitz",
-        "source_title": "Una ronda de negocios en Maschwitz reunió a 277 empresas y entidades · Escobar a Diario",
-        "source_url": "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
-        "publication_date": "2026-11-24",
-        "event_date": "2026-11-24",
-        "detail": "La ronda multisectorial de 277 empresas y entidades ya tiene ficha individual en La Gaceta. No se halló un segundo hecho empresarial reciente y distinto en esta consulta."
+        "url": "https://www.infobae.com/fotos/2026/12/02/54-fotos-de-los-martin-fierro-de-la-salud-2026-ganadores-invitados-y-postales-de-la-ceremonia/",
+        "title": "54 fotos de los Martín Fierro de la Salud 2026 · Infobae",
+        "publication_date": "No visible en el cuerpo consultado",
+        "event_date": "2026-12-01",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "La galería muestra representantes municipales en la ceremonia; corrobora presencia, no el resultado."
       },
       {
-        "locality": "Maquinista Savio",
-        "source_title": "Sujarchuk y Katopodis visitaron importantes obras de infraestructura en Escobar · Municipalidad",
-        "source_url": "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
-        "publication_date": "2026-11-13",
-        "event_date": "2026-11-13",
-        "detail": "La ficha existente sobre la ampliación proyectada de la Feria de la Familia distingue los 346 puestos previstos de puestos habilitados y de empleos efectivamente creados. No se halló un nuevo hecho empresarial fechado."
-      },
-      {
-        "locality": "Matheu",
-        "source_title": "Comercios locales · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "url": "https://www.escobar.gob.ar/",
+        "title": "Municipalidad de Escobar · Portal institucional",
         "publication_date": "No indicada",
-        "event_date": "Consulta 02/12/2026",
-        "detail": "El directorio municipal identifica comercios con dirección en Matheu, pero no acredita aperturas, inversiones, contrataciones o expansiones recientes. Molino Matheu, Molino Mayal y Don Acero mantienen información institucional sin novedad fechada."
+        "event_date": "Datos de gestión consultados 02/12/2026",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "El portal declara 37 centros de salud, 449 camas y 27.990 m² construidos; son cifras municipales, no auditoría independiente."
       },
       {
-        "locality": "Matheu",
-        "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/conecta/",
+        "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "title": "Comercios locales · Municipalidad de Escobar",
         "publication_date": "No indicada",
         "event_date": "Estado visible 02/12/2026",
-        "detail": "Centro Huertas figura como propuesta de herramientas y maquinaria para producción hortícola; no se encontraron resultados, adjudicación, compra o entrega. No se contabiliza como noticia empresarial ejecutada."
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Informa 219 comercios y 13 rubros; ofrece filtros para seis localidades, no 24 de Febrero."
       },
       {
-        "locality": "24 de Febrero",
-        "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/conecta/",
+        "url": "https://molinomatheu.com.ar/",
+        "title": "Molino Matheu · Planta de almacenamiento de granos y cereales",
+        "publication_date": "No indicada",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Describe capacidades industriales y un molino harinero contratado/proyectado, sin confirmar puesta en marcha."
+      },
+      {
+        "url": "https://www.molinomayal.com/",
+        "title": "Molino Mayal · Harinas orgánicas molidas a piedra",
+        "publication_date": "Metadatos 28/10/2026; no hay noticia",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Describe producción en Matheu, pero no anuncia expansión, inversión o contratación reciente."
+      },
+      {
+        "url": "https://donacero.com.ar/quienessomos/",
+        "title": "Quiénes Somos · Don Acero",
+        "publication_date": "No indicada",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Declara fabricación de depósitos y armarios de acero galvanizado y domicilio en Moreno 28, Matheu."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/conecta/",
+        "title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
         "publication_date": "No indicada",
         "event_date": "Estado visible 02/12/2026",
-        "detail": "La página lista 14 proyectos y mantiene 45 puntos para el Corredor Urbano comercial, pero no presenta resultados ni ejecución. La leyenda de votación abierta sigue en conflicto con el aviso oficial que fijó el cierre para el 25/09/2026."
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Centro Huertas sigue como propuesta en Matheu; el Corredor Urbano comercial de 24 de Febrero figura con 45 puntos, sin resultados ni ejecución. La plataforma aún muestra votación abierta."
       },
       {
-        "locality": "24 de Febrero",
-        "source_title": "Comercios locales · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+        "title": "Mercado Popular de Escobar · Municipalidad de Escobar",
         "publication_date": "No indicada",
-        "event_date": "Consulta 02/12/2026",
-        "detail": "El directorio municipal consultado informa 219 comercios y filtros para seis localidades, pero no ofrece un filtro para 24 de Febrero. Esto no prueba ausencia de comercios ni permite asignar domicilios por proximidad."
+        "event_date": "Servicio semanal consultado 02/12/2026",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Publica recorridos en Matheu y 24 de Febrero, sin identificar pymes o un hecho empresarial nuevo."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+        "title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
+        "publication_date": "2026-09-16",
+        "event_date": "Plazo hasta 2026-09-25",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "El aviso oficial fijó el cierre el 25/09; la página CONECTA mantiene una leyenda abierta sin nuevo plazo o resultados."
       }
     ],
-    "source_opened_count": 7
+    "source_opened_count": 11
   },
   "this_run": {
     "run_date": "2026-12-02",
-    "verified_at": "2026-12-02T15:02:20Z",
-    "verified_at_local": "02/12/2026 12:02:20 ART",
+    "verified_at": "2026-12-02T19:00:32Z",
+    "verified_at_local": "02/12/2026 16:00:32 ART",
     "new_articles_published": [
       {
-        "path": "noticias/honecker-cierre-planta-garin-2026.html",
-        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/honecker-cierre-planta-garin-2026.html",
-        "title": "Hönecker cerró su planta en Garín y frenó un proyecto industrial en Belén",
-        "locality": "Garín",
-        "category": "Economía e industria",
-        "event_date": "2026-11 (día exacto no informado)",
+        "path": "noticias/martin-fierro-salud-escobar-acceso-equitativo-2026.html",
+        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/martin-fierro-salud-escobar-acceso-equitativo-2026.html",
+        "title": "Escobar obtuvo el Martín Fierro de la Salud en la categoría Acceso Equitativo",
+        "locality": "Partido de Escobar",
+        "category": "Salud e instituciones",
+        "event_date": "2026-12-01",
         "publication_date": "2026-12-02",
-        "publication_time": "12:02 ART",
-        "is_business_coverage": true,
-        "source_count": 3
+        "publication_time": "16:00 ART",
+        "is_business_coverage": false,
+        "source_count": 4
       }
     ],
     "updated_articles": [
       {
-        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/index.html",
-        "reason": "Se añadió la ficha de Garín y se actualizó el archivo a 48 notas."
-      },
-      {
         "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/",
-        "reason": "Portada reordenada: cuatro destacadas, cuatro últimas publicaciones, siete localidades y Vilanova AI Map; radar y publicidad pasan debajo del mapa."
+        "reason": "Se sustituyó una destacada menos reciente por la nueva nota distrital; se conservaron cuatro destacadas y cuatro últimas publicaciones sin duplicados."
       },
       {
-        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/territorio/cobertura-empresarial.html",
-        "reason": "Se añadió el caso Hönecker a la ficha territorial de Garín; la cobertura sigue en cinco de siete localidades."
+        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/",
+        "reason": "Se añadió la nota al grupo distrital y se actualizó el archivo a 49 publicaciones."
+      },
+      {
+        "url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/DATA/ESCOBAR/panel-editorial.json",
+        "reason": "Se sincronizaron 49 fichas publicadas, 8 notas distritales y 2 registros de Salud e instituciones."
       }
     ],
     "sources_consulted": [
       {
-        "locality": "Garín",
-        "source_title": "Una empresa escobarense cerró cinco sucursales y una fábrica por la crisis · El Día de Escobar",
-        "source_url": "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
-        "publication_date": "2026-11-18",
-        "event_date": "Noviembre de 2026; día exacto del cierre no informado",
-        "detail": "El medio local informó el cierre de la planta de Hönecker en Garín, donde trabajaban más de 30 personas. El fundador declaró una caída del 30% en la producción. La situación laboral individual no fue informada. La Gaceta publicó una ficha nueva y original el 02/12/2026."
-      },
-      {
-        "locality": "Garín",
-        "source_title": "Reconocida marca de alfajores cerró cinco locales y una fábrica · iProfesional",
-        "source_url": "https://www.iprofesional.com/actualidad/469574-reconocida-marca-de-alfajores-cerro-cinco-locales-y-una-fabrica",
-        "publication_date": "2026-11-29",
-        "event_date": "Noviembre de 2026; fecha exacta no informada",
-        "detail": "Corrobora el cierre de la planta de Garín, la dotación previa de más de 30 personas y la continuidad de la planta de Ingeniero Maschwitz. No informa el destino laboral individual de los trabajadores."
-      },
-      {
-        "locality": "Garín",
-        "source_title": "Fundada en 2001: una reconocida fábrica argentina de alfajores cerró cinco sucursales... · Canal 26",
-        "source_url": "https://www.canal26.com/economia/2026/11/23/una-reconocida-fabrica-argentina-de-alfajores-cerro-cinco-sucursales-bajo-su-produccion-y-freno-una-nueva-planta-industrial/",
-        "publication_date": "2026-11-23",
-        "event_date": "Noviembre de 2026; fecha exacta no informada",
-        "detail": "Segunda corroboración nacional del cierre de la planta de Garín, la reducción productiva declarada y el proyecto de nueva fábrica no concretado en Belén."
-      },
-      {
-        "locality": "Loma Verde",
-        "source_title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones · MDZ",
-        "source_url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
-        "publication_date": "2026-11-30",
-        "event_date": "2026-11-24",
-        "detail": "MDZ informa la apertura de QUO Loma Verde, la inversión declarada de US$ 6 millones y cinco locales gastronómicos en la primera etapa. La ficha ya está publicada; no se crea duplicado."
-      },
-      {
-        "locality": "Loma Verde",
-        "source_title": "Tres nuevos shoppings llegan a zona norte: las marcas confirmadas y cuándo abre cada uno · iProfesional",
-        "source_url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran.amp",
-        "publication_date": "2026-11-29",
-        "event_date": "2026-11-24 para la apertura de QUO",
-        "detail": "Corrobora la ubicación en Loma Verde, la apertura de QUO y los proyectos de Paseo Loma Verde y otro desarrollo. Los montos, etapas y fechas se atribuyen a cada desarrollador; no se presentan los proyectos futuros como ya operativos."
-      },
-      {
-        "locality": "Belén de Escobar",
-        "source_title": "Vital inauguró su mayorista en Escobar con una inversión de US$ 25 millones y 150 nuevos puestos de trabajo · El Diario",
-        "source_url": "https://eldiariodeescobar.com.ar/article/vital-inauguro-su-mayorista-en-escobar-con-una-inversin-de-us-25-millones-y-150-nuevos-puestos-de-trabajo",
+        "url": "https://www.newsdigitales.com/farandula/351456-martin-fierro-de-la-salud-2026-uno-por-uno-todos-los-ganadores/",
+        "title": "Martín Fierro de la Salud 2026: uno por uno, todos los ganadores · NewsDigitales",
         "publication_date": "2026-12-02",
         "event_date": "2026-12-01",
-        "detail": "La noticia ya cuenta con ficha individual en La Gaceta y varias fuentes. No se publicó otra nota sobre el mismo hecho."
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Informa que el Municipio de Escobar ganó Acceso equitativo a la salud."
       },
       {
-        "locality": "Partido de Escobar",
-        "source_title": "Gobiernos locales de CIIAR Argentina probarán GenIA para compartir infraestructura de IA soberana · CIIAR",
-        "source_url": "https://ciiar.org/gobiernos-locales-de-ciiar-argentina-probaran-genia-para-compartir-infraestructura-de-ia-soberana/",
-        "publication_date": "2026-12-01",
-        "event_date": "2026-11-30",
-        "detail": "CIIAR informa el piloto compartido por seis municipios, presentado en el Polo FlyTech. La Gaceta ya publicó una ficha; los objetivos de prueba no se presentan como resultados."
+        "url": "https://www.totalmedios.com/nota/66056/martin-fierro-de-la-salud-2026-daniel-lopez-rosetti-gano-el-oro-y-se-conocieron-los-ganadores",
+        "title": "Martín Fierro de la Salud 2026: Daniel López Rosetti ganó el Oro y se conocieron los ganadores · TotalMedios",
+        "publication_date": "2026-12-02",
+        "event_date": "2026-12-01",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Corrobora al Municipio como ganador de la categoría."
       },
       {
-        "locality": "Ingeniero Maschwitz",
-        "source_title": "Una ronda de negocios en Maschwitz reunió a 277 empresas y entidades · Escobar a Diario",
-        "source_url": "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
-        "publication_date": "2026-11-24",
-        "event_date": "2026-11-24",
-        "detail": "La ronda multisectorial de 277 empresas y entidades ya tiene ficha individual en La Gaceta. No se halló un segundo hecho empresarial reciente y distinto en esta consulta."
+        "url": "https://www.infobae.com/fotos/2026/12/02/54-fotos-de-los-martin-fierro-de-la-salud-2026-ganadores-invitados-y-postales-de-la-ceremonia/",
+        "title": "54 fotos de los Martín Fierro de la Salud 2026 · Infobae",
+        "publication_date": "No visible en el cuerpo consultado",
+        "event_date": "2026-12-01",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "La galería muestra representantes municipales en la ceremonia; corrobora presencia, no el resultado."
       },
       {
-        "locality": "Maquinista Savio",
-        "source_title": "Sujarchuk y Katopodis visitaron importantes obras de infraestructura en Escobar · Municipalidad",
-        "source_url": "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
-        "publication_date": "2026-11-13",
-        "event_date": "2026-11-13",
-        "detail": "La ficha existente sobre la ampliación proyectada de la Feria de la Familia distingue los 346 puestos previstos de puestos habilitados y de empleos efectivamente creados. No se halló un nuevo hecho empresarial fechado."
-      },
-      {
-        "locality": "Matheu",
-        "source_title": "Comercios locales · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "url": "https://www.escobar.gob.ar/",
+        "title": "Municipalidad de Escobar · Portal institucional",
         "publication_date": "No indicada",
-        "event_date": "Consulta 02/12/2026",
-        "detail": "El directorio municipal identifica comercios con dirección en Matheu, pero no acredita aperturas, inversiones, contrataciones o expansiones recientes. Molino Matheu, Molino Mayal y Don Acero mantienen información institucional sin novedad fechada."
+        "event_date": "Datos de gestión consultados 02/12/2026",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "El portal declara 37 centros de salud, 449 camas y 27.990 m² construidos; son cifras municipales, no auditoría independiente."
       },
       {
-        "locality": "Matheu",
-        "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/conecta/",
+        "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "title": "Comercios locales · Municipalidad de Escobar",
         "publication_date": "No indicada",
         "event_date": "Estado visible 02/12/2026",
-        "detail": "Centro Huertas figura como propuesta de herramientas y maquinaria para producción hortícola; no se encontraron resultados, adjudicación, compra o entrega. No se contabiliza como noticia empresarial ejecutada."
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Informa 219 comercios y 13 rubros; ofrece filtros para seis localidades, no 24 de Febrero."
       },
       {
-        "locality": "24 de Febrero",
-        "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/conecta/",
+        "url": "https://molinomatheu.com.ar/",
+        "title": "Molino Matheu · Planta de almacenamiento de granos y cereales",
+        "publication_date": "No indicada",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Describe capacidades industriales y un molino harinero contratado/proyectado, sin confirmar puesta en marcha."
+      },
+      {
+        "url": "https://www.molinomayal.com/",
+        "title": "Molino Mayal · Harinas orgánicas molidas a piedra",
+        "publication_date": "Metadatos 28/10/2026; no hay noticia",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Describe producción en Matheu, pero no anuncia expansión, inversión o contratación reciente."
+      },
+      {
+        "url": "https://donacero.com.ar/quienessomos/",
+        "title": "Quiénes Somos · Don Acero",
+        "publication_date": "No indicada",
+        "event_date": "Sin novedad reciente fechada",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Declara fabricación de depósitos y armarios de acero galvanizado y domicilio en Moreno 28, Matheu."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/conecta/",
+        "title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
         "publication_date": "No indicada",
         "event_date": "Estado visible 02/12/2026",
-        "detail": "La página lista 14 proyectos y mantiene 45 puntos para el Corredor Urbano comercial, pero no presenta resultados ni ejecución. La leyenda de votación abierta sigue en conflicto con el aviso oficial que fijó el cierre para el 25/09/2026."
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Centro Huertas sigue como propuesta en Matheu; el Corredor Urbano comercial de 24 de Febrero figura con 45 puntos, sin resultados ni ejecución. La plataforma aún muestra votación abierta."
       },
       {
-        "locality": "24 de Febrero",
-        "source_title": "Comercios locales · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+        "title": "Mercado Popular de Escobar · Municipalidad de Escobar",
         "publication_date": "No indicada",
-        "event_date": "Consulta 02/12/2026",
-        "detail": "El directorio municipal consultado informa 219 comercios y filtros para seis localidades, pero no ofrece un filtro para 24 de Febrero. Esto no prueba ausencia de comercios ni permite asignar domicilios por proximidad."
+        "event_date": "Servicio semanal consultado 02/12/2026",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "Publica recorridos en Matheu y 24 de Febrero, sin identificar pymes o un hecho empresarial nuevo."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+        "title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25 · Municipalidad de Escobar",
+        "publication_date": "2026-09-16",
+        "event_date": "Plazo hasta 2026-09-25",
+        "consulted_at": "2026-12-02T19:00:32Z",
+        "finding": "El aviso oficial fijó el cierre el 25/09; la página CONECTA mantiene una leyenda abierta sin nuevo plazo o resultados."
       }
     ],
     "business_coverage": "5/7",
@@ -544,13 +544,13 @@
       "24 de Febrero"
     ],
     "map_status": {
-      "total_records": 0,
-      "complete_records": 0,
-      "records_with_verified_coordinates": 0,
+      "total_records": 3,
+      "complete_records": 3,
+      "records_with_verified_coordinates": 3,
       "records_pending_coordinates": 0,
       "by_locality": {
         "Belén de Escobar": 0,
-        "Garín": 0,
+        "Garín": 3,
         "Ingeniero Maschwitz": 0,
         "Maquinista Savio": 0,
         "Matheu": 0,
@@ -558,40 +558,40 @@
         "24 de Febrero": 0
       },
       "by_category": {
-        "comercio": 0,
+        "comercio": 3,
         "empresa": 0,
         "educacion": 0,
         "cultura": 0,
         "municipal": 0,
         "institucion": 0
       },
-      "note": "No se incorporaron fichas sin coordenadas verificadas. El directorio municipal ofrece comercios y direcciones para seis localidades, pero no aporta coordenadas reutilizables ni cobertura para 24 de Febrero. No se extrajeron datos de Google Maps."
+      "note": "Tres fichas completas, todas en Garín: Lemon Pie, Farmacia Kraus y COTO. No se añadieron pines nuevos sin coordenadas adicionales contrastadas. Última actualización del JSON: 02/12/2026 13:39 ART."
     },
     "five_pillars": {
-      "executive_dashboard": "La cobertura empresarial sigue en 5/7. Se incorporó un segundo registro de Garín sin inflar el conteo de localidades.",
-      "map_first_experience": "El mapa permanece sin fichas completas. No se añadieron pines sin coordenadas verificadas; la próxima mejora requiere geocodificación desde una fuente reutilizable y autorizada.",
-      "distinctive_typography": "Se conservó la cabecera gótica, el papel marfil, la serif editorial y la jerarquía existente.",
-      "premium_intelligence_records": "La ficha Hönecker incluye localidad, fecha del hecho con incertidumbre explícita, publicación, tres fuentes y límites sobre el empleo.",
-      "navigation_time_to_value": "La portada ahora sigue el orden destacados, últimas publicaciones, siete localidades y mapa. Se movieron el radar y la publicidad debajo del mapa y se corrigió el ancla de localidades."
+      "executive_dashboard": "Panel sincronizado con 49 artículos publicados, 8 distritales y 5/7 localidades con cobertura empresarial documentada.",
+      "map_first_experience": "El mapa conserva tres fichas completas, todas en Garín; no se añadieron pines sin coordenadas verificadas.",
+      "distinctive_typography": "Se preservaron cabecera gótica, papel marfil, serif editorial y filetes.",
+      "premium_intelligence_records": "La nueva nota distingue fecha del hecho, publicación, jurisdicción, categoría, fuentes y limitaciones de evidencia.",
+      "navigation_time_to_value": "Portada con cuatro destacadas, cuatro últimas, siete accesos territoriales y cero duplicados entre los bloques."
     },
     "quality_gates": {
-      "sources_opened": "Se abrieron 7 URLs distintas: El Día de Escobar, iProfesional, Canal 26, MDZ, iProfesional Real Estate, CONECTA y el directorio municipal. Las páginas de CIIAR y la nota de Vital se consultaron en resultados de búsqueda, pero su apertura directa no se completó; no se usan como sustento exclusivo de la nueva nota.",
-      "duplicate_check": "La búsqueda del archivo no encontró una nota previa de Hönecker. Se creó una URL única y se actualizó el archivo sin duplicar el mismo hecho.",
-      "static_tests": "Comprobaciones estáticas manuales aprobadas: cuatro tarjetas en destacadas, cuatro en últimas publicaciones, orden de secciones, enlaces internos sin anclas rotas, nueva nota en el archivo y cobertura de Garín actualizada.",
-      "deployment": "No verificado. La URL pública de GitHub Pages no pudo abrirse desde el navegador; no se afirma despliegue.",
+      "sources_opened": "Se abrieron 11 páginas de fuentes institucionales y periodísticas: NewsDigitales, TotalMedios, Infobae, Municipalidad, directorio de comercios, Molino Matheu, Molino Mayal, Don Acero, CONECTA, Mercado Popular y aviso de cierre de votación.",
+      "duplicate_check": "No había nota previa sobre el Martín Fierro de la Salud; se creó una sola URL permanente. Se asignó al Partido de Escobar, no a una localidad individual.",
+      "static_tests": "Aprobados: cuatro destacadas, cuatro últimas, cero duplicados entre bloques, siete accesos territoriales, 49 notas en archivo y 49 registros en panel.",
+      "deployment": "No verificado. Los archivos están confirmados en la rama principal, pero el verificador no pudo abrir la portada ni la nueva URL de GitHub Pages; no se afirma despliegue. La consulta de workflow para el commit final no devolvió una ejecución asociada.",
       "files_changed": [
-        "noticias/honecker-cierre-planta-garin-2026.html",
-        "noticias/index.html",
+        "noticias/martin-fierro-salud-escobar-acceso-equitativo-2026.html",
         "index.html",
-        "territorio/cobertura-empresarial.html",
-        "DATA/ESCOBAR/radar-empresarial.json",
+        "noticias/index.html",
+        "DATA/ESCOBAR/panel-editorial.json",
         "DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json"
       ]
     },
     "next_actions": [
-      "Buscar novedades empresariales recientes de Matheu sin convertir directorios o capacidades productivas sin fecha en noticia.",
-      "Identificar comercios y pymes con domicilio verificable en 24 de Febrero y un hecho reciente publicable.",
-      "Iniciar el directorio de Vilanova AI Map con coordenadas verificadas desde fuentes con licencia o uso permitido."
+      "Seguir buscando novedades empresariales fechadas de Matheu.",
+      "Identificar empresas y comercios con domicilio verificable en 24 de Febrero y un hecho reciente publicable.",
+      "Revisar resultados y actas de CONECTA antes de tratar proyectos como ejecutados.",
+      "Añadir fichas al mapa solo con coordenadas contrastadas y fuentes reutilizables."
     ]
   },
   "follow_up_review": {
@@ -701,81 +701,48 @@
     ]
   },
   "last_research_update": {
-    "consulted_at": "2026-12-02T15:02:20Z",
-    "consulted_at_local": "02/12/2026 12:02:20 ART",
-    "method": "Búsqueda web actual, apertura de las fuentes originales y corroboración entre prensa local y nacional. Se publicó una nota nueva sobre el cierre de la planta de Hönecker en Garín. No se encontraron hechos empresariales nuevos y verificables para Matheu ni 24 de Febrero.",
+    "consulted_at": "2026-12-02T19:00:32Z",
+    "consulted_at_local": "02/12/2026 16:00:32 ART",
+    "method": "Búsqueda web pública para el Partido de Escobar y las siete localidades; apertura de fuentes institucionales y periodísticas; contraste de fechas y revisión específica de empresas de Matheu y propuestas públicas de 24 de Febrero. No se publicó una nota empresarial sin hecho reciente verificable.",
     "queries": [
-      "Hönecker cierre planta Garín noviembre 2026 fuentes",
-      "Escobar noticias empresas pymes 2 diciembre 2026",
-      "site:escobar.gob.ar/municipio/comercios-locales/ Matheu 24 de Febrero",
-      "site:escobar.gob.ar/conecta Matheu 24 de Febrero 2026",
-      "Loma Verde QUO Ecosan noviembre 2026",
-      "CIIAR GenIA Escobar 1 diciembre 2026"
+      "Partido de Escobar noticias 2 diciembre 2026 empresas pymes",
+      "Garín, Belén, Ingeniero Maschwitz, Maquinista Savio y Loma Verde: novedades empresariales diciembre 2026",
+      "Matheu Escobar empresa pyme apertura comercio noviembre diciembre 2026",
+      "24 de Febrero Escobar empresa pyme comercio Pablo Marín Islas Malvinas diciembre 2026",
+      "Molino Matheu Molino Mayal Don Acero novedades producción empleo diciembre 2026"
     ],
     "current_findings": [
       {
-        "locality": "Garín",
-        "source_title": "Una empresa escobarense cerró cinco sucursales y una fábrica por la crisis · El Día de Escobar",
-        "source_url": "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
-        "publication_date": "2026-11-18",
-        "event_date": "Noviembre de 2026; día exacto del cierre no informado",
-        "detail": "El medio local informó el cierre de la planta de Hönecker en Garín, donde trabajaban más de 30 personas. El fundador declaró una caída del 30% en la producción. La situación laboral individual no fue informada. La Gaceta publicó una ficha nueva y original el 02/12/2026."
-      },
-      {
-        "locality": "Garín",
-        "source_title": "Reconocida marca de alfajores cerró cinco locales y una fábrica · iProfesional",
-        "source_url": "https://www.iprofesional.com/actualidad/469574-reconocida-marca-de-alfajores-cerro-cinco-locales-y-una-fabrica",
-        "publication_date": "2026-11-29",
-        "event_date": "Noviembre de 2026; fecha exacta no informada",
-        "detail": "Corrobora el cierre de la planta de Garín, la dotación previa de más de 30 personas y la continuidad de la planta de Ingeniero Maschwitz. No informa el destino laboral individual de los trabajadores."
-      },
-      {
-        "locality": "Garín",
-        "source_title": "Fundada en 2001: una reconocida fábrica argentina de alfajores cerró cinco sucursales... · Canal 26",
-        "source_url": "https://www.canal26.com/economia/2026/11/23/una-reconocida-fabrica-argentina-de-alfajores-cerro-cinco-sucursales-bajo-su-produccion-y-freno-una-nueva-planta-industrial/",
-        "publication_date": "2026-11-23",
-        "event_date": "Noviembre de 2026; fecha exacta no informada",
-        "detail": "Segunda corroboración nacional del cierre de la planta de Garín, la reducción productiva declarada y el proyecto de nueva fábrica no concretado en Belén."
-      },
-      {
-        "locality": "Loma Verde",
-        "source_title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones · MDZ",
-        "source_url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
-        "publication_date": "2026-11-30",
-        "event_date": "2026-11-24",
-        "detail": "MDZ informa la apertura de QUO Loma Verde, la inversión declarada de US$ 6 millones y cinco locales gastronómicos en la primera etapa. La ficha ya está publicada; no se crea duplicado."
-      },
-      {
-        "locality": "Loma Verde",
-        "source_title": "Tres nuevos shoppings llegan a zona norte: las marcas confirmadas y cuándo abre cada uno · iProfesional",
-        "source_url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran.amp",
-        "publication_date": "2026-11-29",
-        "event_date": "2026-11-24 para la apertura de QUO",
-        "detail": "Corrobora la ubicación en Loma Verde, la apertura de QUO y los proyectos de Paseo Loma Verde y otro desarrollo. Los montos, etapas y fechas se atribuyen a cada desarrollador; no se presentan los proyectos futuros como ya operativos."
+        "locality": "Partido de Escobar",
+        "source_title": "Martín Fierro de la Salud 2026: uno por uno, todos los ganadores · NewsDigitales",
+        "source_url": "https://www.newsdigitales.com/farandula/351456-martin-fierro-de-la-salud-2026-uno-por-uno-todos-los-ganadores/",
+        "publication_date": "2026-12-02",
+        "event_date": "2026-12-01",
+        "detail": "El Municipio figura como ganador de Acceso equitativo a la salud. Nota nueva publicada en La Gaceta; es distrital y no se cuenta como noticia empresarial."
       },
       {
         "locality": "Belén de Escobar",
-        "source_title": "Vital inauguró su mayorista en Escobar con una inversión de US$ 25 millones y 150 nuevos puestos de trabajo · El Diario",
-        "source_url": "https://eldiariodeescobar.com.ar/article/vital-inauguro-su-mayorista-en-escobar-con-una-inversin-de-us-25-millones-y-150-nuevos-puestos-de-trabajo",
-        "publication_date": "2026-12-02",
+        "source_title": "Supermayorista Vital inauguró una mega sucursal en Escobar · El Día de Escobar",
+        "source_url": "https://eldiadeescobar.com.ar/supermayorista-vital-inauguro-una-mega-sucursal-de-40-mil-metros-cuadrados-en-escobar/",
+        "publication_date": "2026-12-01",
         "event_date": "2026-12-01",
-        "detail": "La noticia ya cuenta con ficha individual en La Gaceta y varias fuentes. No se publicó otra nota sobre el mismo hecho."
+        "detail": "La apertura ya tiene ficha individual. La nota existente distingue los montos publicados para tienda, centro logístico y obras viales y deja asentadas las diferencias entre cifras agregadas de distintas fuentes."
       },
       {
-        "locality": "Partido de Escobar",
-        "source_title": "Gobiernos locales de CIIAR Argentina probarán GenIA para compartir infraestructura de IA soberana · CIIAR",
-        "source_url": "https://ciiar.org/gobiernos-locales-de-ciiar-argentina-probaran-genia-para-compartir-infraestructura-de-ia-soberana/",
-        "publication_date": "2026-12-01",
-        "event_date": "2026-11-30",
-        "detail": "CIIAR informa el piloto compartido por seis municipios, presentado en el Polo FlyTech. La Gaceta ya publicó una ficha; los objetivos de prueba no se presentan como resultados."
+        "locality": "Garín",
+        "source_title": "Garín sumará una nueva planta industrial y fortalecerá su perfil productivo · Municipalidad de Escobar",
+        "source_url": "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
+        "publication_date": "2026-11-04",
+        "event_date": "2026-11-04",
+        "detail": "Addnice proyecta trasladar su planta desde Tigre en 2027; no se halló actualización de inversión, dotación o fecha de puesta en marcha."
       },
       {
         "locality": "Ingeniero Maschwitz",
-        "source_title": "Una ronda de negocios en Maschwitz reunió a 277 empresas y entidades · Escobar a Diario",
-        "source_url": "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
-        "publication_date": "2026-11-24",
+        "source_title": "Escobar fue sede de una ronda de negocios con 277 empresas inscriptas de toda la provincia · El Diario",
+        "source_url": "https://eldiariodeescobar.com.ar/article/escobar-fue-sede-de-una-ronda-de-negocios-con-277-empresas-inscriptas-de-toda-la-provincia",
+        "publication_date": "2026-11-26",
         "event_date": "2026-11-24",
-        "detail": "La ronda multisectorial de 277 empresas y entidades ya tiene ficha individual en La Gaceta. No se halló un segundo hecho empresarial reciente y distinto en esta consulta."
+        "detail": "La ronda de 277 empresas y entidades ya tiene ficha individual; no se creó duplicado."
       },
       {
         "locality": "Maquinista Savio",
@@ -783,39 +750,31 @@
         "source_url": "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
         "publication_date": "2026-11-13",
         "event_date": "2026-11-13",
-        "detail": "La ficha existente sobre la ampliación proyectada de la Feria de la Familia distingue los 346 puestos previstos de puestos habilitados y de empleos efectivamente creados. No se halló un nuevo hecho empresarial fechado."
+        "detail": "La Feria de la Familia tiene una ficha que distingue 346 puestos proyectados de puestos habilitados y empleos creados; no se encontró un nuevo hecho empresarial fechado."
+      },
+      {
+        "locality": "Loma Verde",
+        "source_title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones · MDZ",
+        "source_url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
+        "publication_date": "2026-11-30",
+        "event_date": "2026-11-24",
+        "detail": "QUO ya tiene ficha individual; los demás desarrollos se mantienen como proyectos con etapas diferentes."
       },
       {
         "locality": "Matheu",
-        "source_title": "Comercios locales · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "source_title": "Molino Matheu · Planta de almacenamiento de granos y cereales",
+        "source_url": "https://molinomatheu.com.ar/",
         "publication_date": "No indicada",
-        "event_date": "Consulta 02/12/2026",
-        "detail": "El directorio municipal identifica comercios con dirección en Matheu, pero no acredita aperturas, inversiones, contrataciones o expansiones recientes. Molino Matheu, Molino Mayal y Don Acero mantienen información institucional sin novedad fechada."
-      },
-      {
-        "locality": "Matheu",
-        "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/conecta/",
-        "publication_date": "No indicada",
-        "event_date": "Estado visible 02/12/2026",
-        "detail": "Centro Huertas figura como propuesta de herramientas y maquinaria para producción hortícola; no se encontraron resultados, adjudicación, compra o entrega. No se contabiliza como noticia empresarial ejecutada."
+        "event_date": "Sin novedad empresarial reciente fechada",
+        "detail": "Se identifican Molino Matheu, Molino Mayal y Don Acero con actividad y domicilio, pero ninguna fuente consultada informa una novedad reciente de inversión, contratación, apertura o expansión. Centro Huertas sigue como propuesta."
       },
       {
         "locality": "24 de Febrero",
         "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
         "source_url": "https://www.escobar.gob.ar/conecta/",
         "publication_date": "No indicada",
-        "event_date": "Estado visible 02/12/2026",
-        "detail": "La página lista 14 proyectos y mantiene 45 puntos para el Corredor Urbano comercial, pero no presenta resultados ni ejecución. La leyenda de votación abierta sigue en conflicto con el aviso oficial que fijó el cierre para el 25/09/2026."
-      },
-      {
-        "locality": "24 de Febrero",
-        "source_title": "Comercios locales · Municipalidad de Escobar",
-        "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
-        "publication_date": "No indicada",
-        "event_date": "Consulta 02/12/2026",
-        "detail": "El directorio municipal consultado informa 219 comercios y filtros para seis localidades, pero no ofrece un filtro para 24 de Febrero. Esto no prueba ausencia de comercios ni permite asignar domicilios por proximidad."
+        "event_date": "Sin novedad empresarial reciente fechada",
+        "detail": "El Mercado Popular es un servicio semanal sin identificación de pymes; el Corredor Urbano comercial figura como proyecto de 45 puntos, sin resultados ni ejecución. La página de CONECTA aún muestra votación abierta, en contradicción con el plazo oficial del 25/09/2026."
       }
     ],
     "coverage_status": {
@@ -825,16 +784,16 @@
         "Matheu",
         "24 de Febrero"
       ],
-      "districtwide_programs_not_counted": 1
+      "districtwide_programs_not_counted": 2
     },
     "map_status": {
-      "total_records": 0,
-      "complete_records": 0,
-      "records_with_verified_coordinates": 0,
+      "total_records": 3,
+      "complete_records": 3,
+      "records_with_verified_coordinates": 3,
       "records_pending_coordinates": 0,
       "by_locality": {
         "Belén de Escobar": 0,
-        "Garín": 0,
+        "Garín": 3,
         "Ingeniero Maschwitz": 0,
         "Maquinista Savio": 0,
         "Matheu": 0,
@@ -842,16 +801,16 @@
         "24 de Febrero": 0
       },
       "by_category": {
-        "comercio": 0,
+        "comercio": 3,
         "empresa": 0,
         "educacion": 0,
         "cultura": 0,
         "municipal": 0,
         "institucion": 0
       },
-      "note": "No se incorporaron fichas sin coordenadas verificadas. El directorio municipal ofrece comercios y direcciones para seis localidades, pero no aporta coordenadas reutilizables ni cobertura para 24 de Febrero. No se extrajeron datos de Google Maps."
+      "note": "Tres fichas completas, todas en Garín: Lemon Pie, Farmacia Kraus y COTO. No se añadieron pines nuevos sin coordenadas adicionales contrastadas. Última actualización del JSON: 02/12/2026 13:39 ART."
     },
-    "note": "No se infiere ausencia de actividad empresarial. Los directorios, propuestas públicas, servicios permanentes y proyectos sin ejecución no se contabilizan como noticias de pymes. La cobertura empresarial continúa en 5/7."
+    "note": "La cobertura empresarial continúa en 5/7. Los directorios, la actividad regular del Mercado Popular y las propuestas no adjudicadas no se contabilizan como noticias de pymes. El nuevo artículo del Martín Fierro es distrital y no modifica el indicador."
   },
   "previous_run": {
     "run_date": "2026-12-02",
@@ -872,13 +831,13 @@
     ]
   },
   "map_status": {
-    "total_records": 0,
-    "complete_records": 0,
-    "records_with_verified_coordinates": 0,
+    "total_records": 3,
+    "complete_records": 3,
+    "records_with_verified_coordinates": 3,
     "records_pending_coordinates": 0,
     "by_locality": {
       "Belén de Escobar": 0,
-      "Garín": 0,
+      "Garín": 3,
       "Ingeniero Maschwitz": 0,
       "Maquinista Savio": 0,
       "Matheu": 0,
@@ -886,13 +845,13 @@
       "24 de Febrero": 0
     },
     "by_category": {
-      "comercio": 0,
+      "comercio": 3,
       "empresa": 0,
       "educacion": 0,
       "cultura": 0,
       "municipal": 0,
       "institucion": 0
     },
-    "note": "No se incorporaron fichas sin coordenadas verificadas. El directorio municipal ofrece comercios y direcciones para seis localidades, pero no aporta coordenadas reutilizables ni cobertura para 24 de Febrero. No se extrajeron datos de Google Maps."
+    "note": "Tres fichas completas, todas en Garín: Lemon Pie, Farmacia Kraus y COTO. No se añadieron pines nuevos sin coordenadas adicionales contrastadas. Última actualización del JSON: 02/12/2026 13:39 ART."
   }
 }
