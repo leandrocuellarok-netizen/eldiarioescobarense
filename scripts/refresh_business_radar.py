@@ -361,7 +361,18 @@ def build_published_business_coverage(articles, now):
         source_urls = article.get("source_urls", [])
         if not source_urls:
             continue
-        source_url = source_urls[0]
+        # Keep the editorially ordered source list from the article page. The
+        # normalized source_urls array is sorted for stable data output and
+        # must not decide which source is labelled "original" on the homepage.
+        source_records = article.get("source_records", [])
+        source_url = next(
+            (
+                source.get("url")
+                for source in source_records
+                if isinstance(source, dict) and source.get("url") in source_urls
+            ),
+            source_urls[0],
+        )
         source_domain = urllib.parse.urlparse(source_url).hostname or ""
         record = {
             "locality": locality_name,

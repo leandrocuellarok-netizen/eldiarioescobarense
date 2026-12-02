@@ -101,6 +101,7 @@ class RadarTests(unittest.TestCase):
                 "business_category": True, "published_at": published_at,
                 "published_label": "30/11/2026 12:00 ART", "event_date": event_date,
                 "source_urls": ["https://example.org/fuente"], "source_count": 1,
+                "source_records": [{"url": "https://example.org/fuente", "attribution": "Fuente principal"}],
                 "source_consulted_at": "2026-12-01T22:07:00-03:00",
                 "evidence_note_present": True,
             }
@@ -111,7 +112,18 @@ class RadarTests(unittest.TestCase):
             article("Ingeniero Maschwitz", "maschwitz.html", "2026-11-24"),
             article("Maquinista Savio", "savio.html", "2026-11-13"),
             article("Loma Verde", "ecosan.html", "2026-11-13", "2026-11-30T17:00:00-03:00"),
-            article("Loma Verde", "quo.html", "2026-11-24", "2026-11-30T13:30:00-03:00"),
+            {
+                **article("Loma Verde", "quo.html", "2026-11-24", "2026-11-30T13:30:00-03:00"),
+                "source_urls": [
+                    "https://portalharas.com/",
+                    "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
+                ],
+                "source_count": 2,
+                "source_records": [
+                    {"url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran", "attribution": "iProfesional: nota periodística principal"},
+                    {"url": "https://portalharas.com/", "attribution": "Portal Haras: sitio comercial del proyecto"},
+                ],
+            },
             article("Matheu", "matheu.html", None),
             article("24 de Febrero", "barrio.html", "2026-08-30", "2026-09-01T12:00:00-03:00"),
             article("Partido de Escobar", "distrito.html", "2026-11-24"),
@@ -124,6 +136,11 @@ class RadarTests(unittest.TestCase):
         loma_verde = next(x for x in coverage["records"] if x["locality"] == "Loma Verde")
         self.assertEqual(loma_verde["article_path"], "quo.html")
         self.assertEqual(loma_verde["event_date_local"], "24/11/2026")
+        self.assertEqual(
+            loma_verde["source_url"],
+            "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
+        )
+        self.assertEqual(loma_verde["source_domain"], "www.iprofesional.com")
 
     def test_home_section_covers_seven_zones_and_escapes(self):
         data = {
