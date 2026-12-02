@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 46,
-  "source_documented_count": 46,
+  "published_count": 47,
+  "source_documented_count": 47,
   "source_missing_count": 0,
   "consultation_recorded_count": 23,
   "source_consulted_at_count": 23,
-  "consultation_pending_count": 23,
-  "event_date_recorded_count": 9,
-  "source_publication_date_count": 57,
+  "consultation_pending_count": 24,
+  "event_date_recorded_count": 10,
+  "source_publication_date_count": 60,
   "record_quality_complete_count": 23,
-  "record_quality_pending_count": 23,
-  "evidence_note_count": 46,
+  "record_quality_pending_count": 24,
+  "evidence_note_count": 47,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -27,15 +27,15 @@
   "district_article_count": 7,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "La línea 503 sumó un ramal que conecta la terminal de Escobar con la estación de Matheu",
-    "locality": "Matheu",
-    "published_at": "2026-12-02T02:05:00-03:00",
-    "label": "02/12/2026 02:05 ART",
-    "path": "ramal-503-matheu-estacion-2026.html"
+    "title": "La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero",
+    "locality": "24 de Febrero",
+    "published_at": "2026-12-02T03:58:00-03:00",
+    "label": "02/12/2026 03:58 ART",
+    "path": "24-febrero-conecta-votacion-proyectos-2026.html"
   },
-  "verification_queue_count": 23,
+  "verification_queue_count": 24,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 15,
+  "verification_queue_omitted_count": 16,
   "verification_queue": [
     {
       "path": "bess-maschwitz-suspension-60-dias.html",
@@ -156,9 +156,9 @@
     },
     {
       "name": "Loma Verde",
-      "article_count": 4,
-      "source_documented_count": 4,
-      "business_articles_with_sources": 3,
+      "article_count": 5,
+      "source_documented_count": 5,
+      "business_articles_with_sources": 4,
       "business_coverage": true
     },
     {
@@ -192,6 +192,10 @@
     },
     {
       "name": "Educación y tecnología",
+      "count": 2
+    },
+    {
+      "name": "Industria y empleo",
       "count": 2
     },
     {
@@ -252,10 +256,6 @@
     },
     {
       "name": "Inclusión y deportes",
-      "count": 1
-    },
-    {
-      "name": "Industria y empleo",
       "count": 1
     },
     {
@@ -323,9 +323,9 @@
       "locality": "24 de Febrero",
       "location_detail": null,
       "category": "Participación ciudadana y gestión pública",
-      "published_at": "2026-12-01T23:55:00-03:00",
-      "published_label": "01/12/2026 23:55 ART",
-      "event_date": "2026-12-01",
+      "published_at": "2026-12-02T03:58:00-03:00",
+      "published_label": "02/12/2026 03:58 ART",
+      "event_date": "2026-12-02",
       "event_date_status": "identificada",
       "source_urls": [
         "https://www.escobar.gob.ar/conecta/",
@@ -334,8 +334,8 @@
       "source_records": [
         {
           "url": "https://www.escobar.gob.ar/conecta/",
-          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Página oficial consultada el 1 de diciembre de 2026 a las 23:55 ART. Enumera 14 proyectos para 24 de Febrero, describe el corredor comercial y muestra la etapa de votación como abierta. No presenta fecha visible de última actualización.",
-          "publication_date": "2026-12-01"
+          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Página oficial consultada el 2 de diciembre de 2026 a las 03:58 ART. Enumera 14 proyectos para 24 de Febrero, mantiene la etapa 4 de 5 como votación abierta e informa un presupuesto general de $450 millones por localidad. La ficha del corredor comercial conserva 45 puntos. No presenta fecha visible de última actualización.",
+          "publication_date": "2026-12-02"
         },
         {
           "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
@@ -344,7 +344,7 @@
         }
       ],
       "source_count": 2,
-      "source_consulted_at": "2026-12-01T23:55:00-03:00",
+      "source_consulted_at": "2026-12-02T03:58:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
@@ -1501,6 +1501,46 @@
       "business_category": true
     },
     {
+      "path": "mercado-libre-loma-verde-centro-logistico-2026.html",
+      "title": "Mercado Libre puso en marcha en Loma Verde la primera etapa de su centro logístico",
+      "deck": "El complejo desarrollado junto a Plaza Logística abrió con 40.000 metros cuadrados y 96 trabajadores. La inversión conjunta anunciada fue de US$115 millones; la proyección de más de 1.300 empleos directos corresponde a 2028, cuando alcance su plena capacidad operativa.",
+      "locality": "Loma Verde",
+      "location_detail": null,
+      "category": "Industria y empleo",
+      "published_at": "2026-12-02T03:58:00-03:00",
+      "published_label": "02/12/2026 03:58 ART",
+      "event_date": "2026-10-27",
+      "event_date_status": "identificada",
+      "source_urls": [
+        "https://eldiadeescobar.com.ar/mercado-libre-inauguro-la-primera-etapa-de-su-centro-de-distribucion-en-escobar/",
+        "https://noticiasgba.com.ar/mercado-libre-abrio-en-loma-verde-su-mayor-centro-de-almacenamiento-del-pais-y-preve-1-300-empleos/",
+        "https://www.escobar.gob.ar/noticias/mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/noticias/mercado-libre-ya-funciona-en-escobar-inversion-de-115-millones-de-dola/",
+          "attribution": "Municipalidad de Escobar: “Mercado Libre ya funciona en Escobar: inversión de 115 millones de dólares y una proyección de 1.300 nuevos empleos”. Publicación: 28 de octubre de 2026. Fuente oficial de la inversión conjunta, la primera etapa, el empleo inicial, las capacitaciones y las proyecciones.",
+          "publication_date": "2026-10-28"
+        },
+        {
+          "url": "https://eldiadeescobar.com.ar/mercado-libre-inauguro-la-primera-etapa-de-su-centro-de-distribucion-en-escobar/",
+          "attribution": "El Día de Escobar: “Mercado Libre inauguró la primera etapa de su centro de distribución en Escobar”. Publicación: 27 de octubre de 2026. Identifica el predio en Loma Verde, Colectora Este, kilómetro 58, y detalla las etapas del complejo.",
+          "publication_date": "2026-10-27"
+        },
+        {
+          "url": "https://noticiasgba.com.ar/mercado-libre-abrio-en-loma-verde-su-mayor-centro-de-almacenamiento-del-pais-y-preve-1-300-empleos/",
+          "attribution": "Noticias GBA: “Mercado Libre abrió en Loma Verde su mayor centro de almacenamiento del país y prevé 1.300 empleos”. Publicación: 28 de octubre de 2026. Corrobora la ubicación en Loma Verde, la apertura del 27/10, la inversión y la dotación inicial.",
+          "publication_date": "2026-10-28"
+        }
+      ],
+      "source_count": 3,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
+      "business_category": true
+    },
+    {
       "path": "msu-bess-matheu-150-mw-edenor-2026.html",
       "title": "Rectificación: el proyecto MSU BESS Matheu se emplaza en Villa Rosa, Pilar",
       "deck": "El estudio ambiental presentado ante el Ministerio de Ambiente bonaerense identifica Villa Rosa, partido de Pilar, como localidad del emplazamiento. El predio está a 1,5 km de Matheu, pero no corresponde al Partido de Escobar.",
@@ -2014,5 +2054,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 46
+  "archive_group_match_count": 47
 }
