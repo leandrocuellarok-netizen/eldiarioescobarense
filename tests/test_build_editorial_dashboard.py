@@ -151,5 +151,22 @@ class EditorialDashboardTests(unittest.TestCase):
         self.assertFalse(dashboard.is_business_category("Seguridad y justicia"))
 
 
+    def test_regional_msu_project_named_after_matheu_is_not_counted_as_local_coverage(self):
+        article_path = Path(__file__).resolve().parents[1] / "noticias" / "msu-bess-matheu-150-mw-edenor-2026.html"
+        article = dashboard.parse_article_html(article_path.read_text(encoding="utf-8"), article_path.name)
+
+        self.assertEqual(article["locality"], "Región")
+        self.assertEqual(article["location_detail"], "Villa Rosa, Pilar")
+        self.assertEqual(article["category"], "Rectificación territorial")
+        self.assertFalse(article["business_category"])
+
+        result = dashboard.build_dashboard([article])
+        self.assertEqual(result["business_coverage_count"], 0)
+        self.assertIn("Matheu", result["business_gaps"])
+        self.assertIn("24 de Febrero", result["business_gaps"])
+        self.assertNotIn("Región", [item["name"] for item in result["by_locality"]])
+
+
+
 if __name__ == "__main__":
     unittest.main()
