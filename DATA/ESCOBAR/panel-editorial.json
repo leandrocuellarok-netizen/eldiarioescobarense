@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 44,
-  "source_documented_count": 44,
+  "published_count": 45,
+  "source_documented_count": 45,
   "source_missing_count": 0,
-  "consultation_recorded_count": 22,
-  "source_consulted_at_count": 22,
+  "consultation_recorded_count": 23,
+  "source_consulted_at_count": 23,
   "consultation_pending_count": 22,
-  "event_date_recorded_count": 8,
-  "source_publication_date_count": 51,
-  "record_quality_complete_count": 22,
+  "event_date_recorded_count": 9,
+  "source_publication_date_count": 53,
+  "record_quality_complete_count": 23,
   "record_quality_pending_count": 22,
-  "evidence_note_count": 44,
+  "evidence_note_count": 45,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -27,11 +27,11 @@
   "district_article_count": 7,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "Rectificación: el proyecto MSU BESS Matheu se emplaza en Villa Rosa, Pilar",
-    "locality": "Región",
-    "published_at": "2026-12-01T23:09:00-03:00",
-    "label": "01/12/2026 23:09 ART",
-    "path": "msu-bess-matheu-150-mw-edenor-2026.html"
+    "title": "La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero",
+    "locality": "24 de Febrero",
+    "published_at": "2026-12-01T23:55:00-03:00",
+    "label": "01/12/2026 23:55 ART",
+    "path": "24-febrero-conecta-votacion-proyectos-2026.html"
   },
   "verification_queue_count": 22,
   "verification_queue_limit": 8,
@@ -163,8 +163,8 @@
     },
     {
       "name": "24 de Febrero",
-      "article_count": 1,
-      "source_documented_count": 1,
+      "article_count": 2,
+      "source_documented_count": 2,
       "business_articles_with_sources": 0,
       "business_coverage": false
     }
@@ -275,6 +275,10 @@
       "count": 1
     },
     {
+      "name": "Participación ciudadana y gestión pública",
+      "count": 1
+    },
+    {
       "name": "Rectificación territorial",
       "count": 1
     },
@@ -308,6 +312,40 @@
     }
   ],
   "articles": [
+    {
+      "path": "24-febrero-conecta-votacion-proyectos-2026.html",
+      "title": "La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero",
+      "deck": "La plataforma municipal incluye una mejora de la zona comercial entre las iniciativas locales, pero un aviso oficial había extendido la votación hasta el 25 de septiembre. No aparece un nuevo plazo ni resultados que permitan confirmar el estado actual del proceso.",
+      "locality": "24 de Febrero",
+      "location_detail": null,
+      "category": "Participación ciudadana y gestión pública",
+      "published_at": "2026-12-01T23:55:00-03:00",
+      "published_label": "01/12/2026 23:55 ART",
+      "event_date": "2026-12-01",
+      "event_date_status": "identificada",
+      "source_urls": [
+        "https://www.escobar.gob.ar/conecta/",
+        "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.escobar.gob.ar/conecta/",
+          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Página oficial consultada el 1 de diciembre de 2026 a las 23:55 ART. Enumera 14 proyectos para 24 de Febrero, describe el corredor comercial y muestra la etapa de votación como abierta. No presenta fecha visible de última actualización.",
+          "publication_date": "2026-12-01"
+        },
+        {
+          "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+          "attribution": "Municipalidad de Escobar: “El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25”. Publicación: 16 de septiembre de 2026. Fuente del plazo anunciado hasta el 25/09/2026.",
+          "publication_date": "2026-09-16"
+        }
+      ],
+      "source_count": 2,
+      "source_consulted_at": "2026-12-01T23:55:00-03:00",
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
+      "business_category": false
+    },
     {
       "path": "24-febrero-operativo-investigacion.html",
       "title": "Dos detenidos tras allanamientos en 24 de Febrero: los datos difundidos por medios locales",
@@ -1926,5 +1964,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 44
+  "archive_group_match_count": 45
 }
