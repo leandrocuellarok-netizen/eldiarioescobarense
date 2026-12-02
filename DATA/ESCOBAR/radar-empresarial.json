@@ -1,8 +1,8 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-12-02T00:03:11.858821+00:00",
-  "generated_at_local": "01/12/2026 21:03 ART",
-  "source_method": "Bing News RSS + Google News RSS fallback; original publisher page metadata and locality/business keyword checks",
+  "schema_version": 2,
+  "generated_at": "2026-12-02T01:28:43.644057+00:00",
+  "generated_at_local": "01/12/2026 22:28 ART",
+  "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
     "Belén de Escobar",
@@ -15,30 +15,160 @@
   ],
   "coverage": {
     "with_business_story": [
+      "Belén de Escobar",
       "Garín",
       "Ingeniero Maschwitz",
+      "Maquinista Savio",
       "Loma Verde"
     ],
     "without_eligible_story": [
+      "Matheu",
+      "24 de Febrero"
+    ],
+    "window_days": 45,
+    "basis": "fichas_individuales_publicadas_con_fecha_hecho_fuentes_consultadas_y_nota_de_alcance"
+  },
+  "discovery_coverage": {
+    "with_external_lead": [
+      "Ingeniero Maschwitz",
+      "Loma Verde"
+    ],
+    "without_external_lead": [
       "Belén de Escobar",
+      "Garín",
       "Maquinista Savio",
       "Matheu",
       "24 de Febrero"
     ]
   },
-  "stories": [
+  "published_business_records": [
     {
-      "id": "3c64e79009d9a5d85c54",
+      "locality": "Belén de Escobar",
+      "locality_slug": "belen-de-escobar",
+      "title": "Vital inauguró en Belén su mayor sucursal y confirmó 150 incorporaciones locales",
+      "summary": "La sucursal número 21 de la cadena funciona en la Colectora Este, a la altura del kilómetro 47,5. La empresa informó que incorporó 150 colaboradores de Escobar; el complejo reúne un salón de ventas de 12.000 metros cuadrados y un centro de distribución de 30.000.",
+      "category": "Comercio y empresas",
+      "article_path": "vital-mayorista-belen-150-empleos-2026.html",
+      "article_url": "noticias/vital-mayorista-belen-150-empleos-2026.html",
+      "event_date": "2026-12-01",
+      "event_date_local": "01/12/2026",
+      "published_at": "2026-12-01T18:55:00-03:00",
+      "published_local": "01/12/2026 18:55 ART",
+      "source_urls": [
+        "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
+        "https://www.zonanortediario.com.ar/01/12/2026/vital-inauguro-en-escobar-el-supermercado-mayorista-mas-grande-de-su-cadena-con-obras-viales-y-un-nuevo-acceso/"
+      ],
+      "source_url": "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
+      "source_domain": "www.quepasaweb.com.ar",
+      "source_count": 2,
+      "source_consulted_at": "2026-12-01T18:55:00-03:00",
+      "source_consulted_local": "01/12/2026 18:55 ART"
+    },
+    {
+      "locality": "Garín",
+      "locality_slug": "garin",
+      "title": "Addnice proyecta trasladar su planta industrial de Tigre a Garín en 2027",
+      "summary": "La Municipalidad anunció el proyecto el 4 de noviembre. La firma prevé instalarse en el predio que anteriormente ocupaba Rosen, pero todavía no informó inversión, dotación laboral ni fecha exacta de puesta en marcha.",
+      "category": "Economía y empresas",
+      "article_path": "addnice-planta-industrial-garin-2027.html",
+      "article_url": "noticias/addnice-planta-industrial-garin-2027.html",
+      "event_date": "2026-11-04",
+      "event_date_local": "04/11/2026",
+      "published_at": "2026-11-30T17:00:00-03:00",
+      "published_local": "30/11/2026 17:00 ART",
+      "source_urls": [
+        "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
+        "https://www.zonanortediario.com.ar/04/11/2026/grupo-addnice-trasladara-su-planta-de-tigre-a-garin-en-2027-y-ampliara-su-actividad-industrial-en-escobar/"
+      ],
+      "source_url": "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
+      "source_domain": "www.escobar.gob.ar",
+      "source_count": 2,
+      "source_consulted_at": "2026-11-30T17:00:00-03:00",
+      "source_consulted_local": "30/11/2026 17:00 ART"
+    },
+    {
+      "locality": "Ingeniero Maschwitz",
+      "locality_slug": "ingeniero-maschwitz",
+      "title": "Una ronda de negocios en Maschwitz reunió a 277 empresas y entidades",
+      "summary": "El encuentro multisectorial convocó a más de 350 personas y representantes de 33 ramas productivas. 72 inscriptos pertenecían a Escobar, que fue el distrito con mayor participación.",
+      "category": "Economía y empresas",
+      "article_path": "ronda-negocios-277-empresas-maschwitz-2026.html",
+      "article_url": "noticias/ronda-negocios-277-empresas-maschwitz-2026.html",
+      "event_date": "2026-11-24",
+      "event_date_local": "24/11/2026",
+      "published_at": "2026-11-30T15:30:00-03:00",
+      "published_local": "30/11/2026 15:30 ART",
+      "source_urls": [
+        "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
+        "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
+        "https://www.sonde.ar/articulo/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multise-28380"
+      ],
+      "source_url": "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
+      "source_domain": "alternativaenpapel.com.ar",
+      "source_count": 3,
+      "source_consulted_at": "2026-12-01T22:07:00-03:00",
+      "source_consulted_local": "01/12/2026 22:07 ART"
+    },
+    {
+      "locality": "Maquinista Savio",
+      "locality_slug": "maquinista-savio",
+      "title": "La Feria de la Familia proyecta 346 puestos nuevos para Maquinista Savio",
+      "summary": "La ampliación contempla puestos comerciales, sanitarios accesibles, nuevos accesos, iluminación y espacios recreativos. La cifra de casi 700 familias corresponde al conjunto de trabajadores de la feria, no a nuevos empleos confirmados.",
+      "category": "Economía popular y comercio",
+      "article_path": "feria-familia-savio-346-puestos-2026.html",
+      "article_url": "noticias/feria-familia-savio-346-puestos-2026.html",
+      "event_date": "2026-11-13",
+      "event_date_local": "13/11/2026",
+      "published_at": "2026-11-30T17:00:00-03:00",
+      "published_local": "30/11/2026 17:00 ART",
+      "source_urls": [
+        "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
+        "https://informenorte.com.ar/katopodis-sujarchuk-obras-escobar/",
+        "https://www.escobar.gob.ar/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/"
+      ],
+      "source_url": "https://diariolaprimera.com.ar/contenido/11239/maquinista-savio-proyectan-346-puestos-para-la-feria-de-la-familia",
+      "source_domain": "diariolaprimera.com.ar",
+      "source_count": 3,
+      "source_consulted_at": "2026-11-30T17:00:00-03:00",
+      "source_consulted_local": "30/11/2026 17:00 ART"
+    },
+    {
       "locality": "Loma Verde",
       "locality_slug": "loma-verde",
-      "title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones",
-      "summary": "El centro comercial desarrollado por Ecosan se realizó en ocho meses con un sistema de construcción modular. Incorporará gastronomía, deporte, entretenimiento y un centro médico.",
-      "source_name": "mdzol.com",
-      "source_url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
-      "source_domain": "www.mdzol.com",
-      "published_at": "2026-11-30T08:19:00+00:00",
-      "published_local": "30/11/2026 05:19",
-      "discovered_at": "2026-11-30T21:52:32.846573+00:00",
+      "title": "Loma Verde suma nuevos polos comerciales: QUO abrió y otros dos avanzan",
+      "summary": "Tres desarrollos concentran actividad sobre el corredor de Panamericana. QUO abrió el 24 de noviembre; Paseo Loma Verde proyecta su apertura para el 15 de diciembre y Paseo del Haras continúa en obra.",
+      "category": "Economía y empresas",
+      "article_path": "loma-verde-nuevos-centros-comerciales.html",
+      "article_url": "noticias/loma-verde-nuevos-centros-comerciales.html",
+      "event_date": "2026-11-24",
+      "event_date_local": "24/11/2026",
+      "published_at": "2026-11-30T13:30:00-03:00",
+      "published_local": "30/11/2026 13:30 ART",
+      "source_urls": [
+        "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
+        "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
+        "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/"
+      ],
+      "source_url": "https://www.iprofesional.com/realestate/470284-tres-shoppings-llegan-a-zona-norte-que-marcas-tendran-y-cuando-abriran",
+      "source_domain": "www.iprofesional.com",
+      "source_count": 3,
+      "source_consulted_at": "2026-12-01T22:07:00-03:00",
+      "source_consulted_local": "01/12/2026 22:07 ART"
+    }
+  ],
+  "stories": [
+    {
+      "id": "7c902925d68261543356",
+      "locality": "Loma Verde",
+      "locality_slug": "loma-verde",
+      "title": "Escobar suma tres nuevos shoppings con una inversión superior a los US$20 millones: qué marcas tendrán y cuándo abrirán - Zona Norte Diario Online",
+      "summary": "Los emprendimientos se concentran en Loma Verde e incluyen restaurantes, supermercados, gimnasios, pistas de bowling, consultorios médicos y oficinas. Uno ya",
+      "source_name": "zonanortediario.com.ar",
+      "source_url": "https://www.zonanortediario.com.ar/30/11/2026/escobar-suma-tres-nuevos-shoppings-con-una-inversion-superior-a-los-us20-millones-que-marcas-tendran-y-cuando-abriran/",
+      "source_domain": "www.zonanortediario.com.ar",
+      "published_at": "2026-11-30T04:23:00+00:00",
+      "published_local": "30/11/2026 01:23",
+      "discovered_at": "2026-12-02T01:28:43.644057+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     },
@@ -54,21 +184,6 @@
       "published_at": "2026-11-24T11:39:00+00:00",
       "published_local": "24/11/2026 08:39",
       "discovered_at": "2026-12-01T20:09:20.501143+00:00",
-      "status": "fuente_publica_accesible",
-      "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
-    },
-    {
-      "id": "3ce989cd8d730a6c0ebb",
-      "locality": "Garín",
-      "locality_slug": "garin",
-      "title": "Finde Gastronómico en Escobar: más de 100 locales adheridos y estacionamiento medido suspendido",
-      "summary": "Con promociones 2x1, descuentos, combos, menús especiales y estacionamiento medido gratuito, se viene el Finde Gastronómico de Escobar, una propuesta de la Municipalidad para impulsar la actividad comercial y promover la gastronomía local. El evento se desarrollará del jueves 19 al lunes 23 de noviembre, contará con la",
-      "source_name": "zonanortehoy.com",
-      "source_url": "https://www.zonanortehoy.com/escobar/finde-gastronomico-en-escobar-mas-de-100-locales-adheridos-y-estacionamiento-medido-suspendido/",
-      "source_domain": "www.zonanortehoy.com",
-      "published_at": "2026-11-17T13:45:00+00:00",
-      "published_local": "17/11/2026 10:45",
-      "discovered_at": "2026-12-01T20:11:06.870405+00:00",
       "status": "fuente_publica_accesible",
       "method": "Bing News RSS + comprobación de página original, metadatos y mención territorial"
     }
