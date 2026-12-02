@@ -251,22 +251,6 @@
         "event_date": "Estado visible 02/12/2026",
         "consulted_at": "2026-12-02T15:02:20Z",
         "detail": "Centro Huertas figura como propuesta de herramientas y maquinaria para producción hortícola; no se encontraron resultados, adjudicación, compra o entrega. No se contabiliza como noticia empresarial ejecutada."
-      },
-      {
-        "url": "https://www.escobar.gob.ar/conecta/",
-        "title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
-        "publication_date": "No indicada",
-        "event_date": "Estado visible 02/12/2026",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "La página lista 14 proyectos y mantiene 45 puntos para el Corredor Urbano comercial, pero no presenta resultados ni ejecución. La leyenda de votación abierta sigue en conflicto con el aviso oficial que fijó el cierre para el 25/09/2026."
-      },
-      {
-        "url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
-        "title": "Comercios locales · Municipalidad de Escobar",
-        "publication_date": "No indicada",
-        "event_date": "Consulta 02/12/2026",
-        "consulted_at": "2026-12-02T15:02:20Z",
-        "detail": "El directorio municipal consultado informa 219 comercios y filtros para seis localidades, pero no ofrece un filtro para 24 de Febrero. Esto no prueba ausencia de comercios ni permite asignar domicilios por proximidad."
       }
     ],
     "locality_check": {
@@ -414,7 +398,7 @@
         "detail": "El directorio municipal consultado informa 219 comercios y filtros para seis localidades, pero no ofrece un filtro para 24 de Febrero. Esto no prueba ausencia de comercios ni permite asignar domicilios por proximidad."
       }
     ],
-    "source_opened_count": 9
+    "source_opened_count": 7
   },
   "this_run": {
     "run_date": "2026-12-02",
@@ -591,7 +575,7 @@
       "navigation_time_to_value": "La portada ahora sigue el orden destacados, últimas publicaciones, siete localidades y mapa. Se movieron el radar y la publicidad debajo del mapa y se corrigió el ancla de localidades."
     },
     "quality_gates": {
-      "sources_opened": "Se abrieron correctamente El Día de Escobar, iProfesional, Canal 26, MDZ, iProfesional Real Estate, CONECTA y el directorio municipal. Las páginas de CIIAR y la nota de Vital se consultaron en resultados de búsqueda, pero su apertura directa no se completó; no se usan como sustento exclusivo de la nueva nota.",
+      "sources_opened": "Se abrieron 7 URLs distintas: El Día de Escobar, iProfesional, Canal 26, MDZ, iProfesional Real Estate, CONECTA y el directorio municipal. Las páginas de CIIAR y la nota de Vital se consultaron en resultados de búsqueda, pero su apertura directa no se completó; no se usan como sustento exclusivo de la nueva nota.",
       "duplicate_check": "La búsqueda del archivo no encontró una nota previa de Hönecker. Se creó una URL única y se actualizó el archivo sin duplicar el mismo hecho.",
       "static_tests": "Comprobaciones estáticas manuales aprobadas: cuatro tarjetas en destacadas, cuatro en últimas publicaciones, orden de secciones, enlaces internos sin anclas rotas, nueva nota en el archivo y cobertura de Garín actualizada.",
       "deployment": "No verificado. La URL pública de GitHub Pages no pudo abrirse desde el navegador; no se afirma despliegue.",
