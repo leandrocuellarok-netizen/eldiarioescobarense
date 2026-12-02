@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-02T02:46:00Z",
+  "created_at_local": "01/12/2026 23:46 ART",
+  "purpose": "Documentar la investigación de cobertura empresarial pendiente en Matheu y 24 de Febrero. Este registro no constituye una noticia ni suma localidades al indicador de cobertura.",
+  "editorial_rule": "No convertir directorios, promociones vencidas o servicios permanentes en noticias de aperturas, inversiones, empleo o actividad empresarial reciente. No duplicar notas ya publicadas.",
+  "localities": {
+    "Matheu": {
+      "status": "brecha_de_novedad_empresarial",
+      "findings": [
+        {
+          "type": "directorio_comercial",
+          "detail": "El directorio municipal consultado muestra negocios con dirección en Matheu, entre ellos Motobel Escobar (Juan León 304), Taller GNC 9 de Marzo (Moreno 22), Tejidos Martu (Juan B. Justo 809), Pics.forweb (Los Ceibos 159) y De Madera Somos (Matheu, sin calle indicada). La ficha acredita su inclusión en el directorio, no una apertura ni un cambio reciente.",
+          "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+          "source_title": "Comercios locales · Municipalidad de Escobar",
+          "source_publication_date": "No indicada en la página consultada",
+          "event_date": "No informada",
+          "consulted_at": "2026-12-02T02:46:00Z"
+        },
+        {
+          "type": "evento_comercial_ya_cubierto",
+          "detail": "El Finde Gastronómico se realizó del 19 al 23 de noviembre de 2026. El registro municipal contabilizó cuatro locales de Matheu. La Gaceta ya publicó el desglose distrital en noticias/finde-gastronomico-117-locales-escobar-2026.html; no se crea otra nota para evitar duplicar el mismo evento.",
+          "source_url": "https://www.escobar.gob.ar/findegastronomico/",
+          "source_title": "Finde Gastronómico · Municipalidad de Escobar",
+          "source_publication_date": "La página de registro no indica fecha de publicación; el evento se anunció el 13/11/2026",
+          "event_date": "2026-11-19/2026-11-23",
+          "consulted_at": "2026-12-02T02:46:00Z",
+          "related_source_url": "https://www.escobar.gob.ar/noticias/el-finde-gastronomico-de-escobar-suma-shows-musicales-gratuitos/",
+          "related_source_title": "El Finde Gastronómico de Escobar suma shows musicales gratuitos · Municipalidad de Escobar",
+          "related_source_publication_date": "13/11/2026",
+          "existing_article_url": "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/finde-gastronomico-117-locales-escobar-2026.html"
+        },
+        {
+          "type": "empresa_identificada_sin_novedad",
+          "detail": "Don Acero declara fabricar depósitos y armarios de acero galvanizado y publica una dirección en Moreno 28, Matheu. La página institucional no aporta una novedad reciente fechada sobre inversión, empleo, apertura o expansión; queda como pista para futuras verificaciones.",
+          "source_url": "https://donacero.com.ar/quienessomos/",
+          "source_title": "Quiénes Somos · Don Acero",
+          "source_publication_date": "No indicada",
+          "event_date": "No informada",
+          "consulted_at": "2026-12-02T02:46:00Z"
+        }
+      ],
+      "next_verification": "Buscar anuncios fechados de ampliación, inversión, contrataciones, producción, exportaciones, capacitación o cambios comerciales de empresas identificadas en Matheu. No volver a contabilizar el Finde Gastronómico como noticia nueva."
+    },
+    "24 de Febrero": {
+      "status": "brecha_de_novedad_empresarial",
+      "findings": [
+        {
+          "type": "canal_comercial_vigente",
+          "detail": "La Municipalidad publica un punto del Mercado Popular los martes, de 9 a 14, en Pablo Marín e Islas Malvinas. La página describe un mercado itinerante organizado por el Municipio y adherido a Mercados Bonaerenses y Cuenta DNI. No identifica empresas o puestos específicos de 24 de Febrero ni informa una novedad fechada.",
+          "source_url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+          "source_title": "Mercado Popular de Escobar · Municipalidad de Escobar",
+          "source_publication_date": "No indicada en la página consultada",
+          "event_date": "Servicio semanal vigente al momento de consulta; fecha de inicio no informada",
+          "consulted_at": "2026-12-02T02:46:00Z"
+        },
+        {
+          "type": "directorio_sin_desglose_territorial",
+          "detail": "El directorio municipal de comercios permite filtrar por seis localidades, pero no presenta 24 de Febrero como filtro. Esa ausencia es una limitación del directorio y no prueba que no existan comercios o pymes en la localidad.",
+          "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+          "source_title": "Comercios locales · Municipalidad de Escobar",
+          "source_publication_date": "No indicada en la página consultada",
+          "event_date": "No informada",
+          "consulted_at": "2026-12-02T02:46:00Z"
+        }
+      ],
+      "excluded_leads": [
+        {
+          "detail": "Las publicaciones halladas sobre la puesta en marcha del Mercado Popular en 2024 y el Almacén Comunitario Itinerante de 2022 son antecedentes históricos, no novedades actuales.",
+          "source_urls": [
+            "https://escobaradiario.com.ar/gestion-publica/mercado-popular-de-escobar-un-espacio-itinerante-con-productos-de-calidad-a-precios-accesibles/",
+            "https://www.quepasaweb.com.ar/un-almacen-comunitario-con-productos-a-precios-bajos-recorrera-escobar/"
+          ]
+        }
+      ],
+      "next_verification": "Identificar, mediante fuentes públicas oficiales y publicaciones empresariales fechadas, comerciantes, productores o cooperativas con domicilio verificable en 24 de Febrero y buscar anuncios recientes. No asignar al barrio negocios de Garín sin dirección comprobada."
+    }
+  },
+  "conclusion": {
+    "new_articles_published": 0,
+    "business_coverage_count_change": 0,
+    "business_coverage_remains": "5/7",
+    "reason": "No se encontró una novedad empresarial reciente, fechada y no duplicada que cumpla los criterios editoriales para Matheu o 24 de Febrero."
+  }
+}
