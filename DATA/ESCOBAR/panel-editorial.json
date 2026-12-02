@@ -3,13 +3,13 @@
   "published_count": 47,
   "source_documented_count": 47,
   "source_missing_count": 0,
-  "consultation_recorded_count": 24,
-  "source_consulted_at_count": 24,
-  "consultation_pending_count": 23,
+  "consultation_recorded_count": 25,
+  "source_consulted_at_count": 25,
+  "consultation_pending_count": 22,
   "event_date_recorded_count": 11,
-  "source_publication_date_count": 64,
-  "record_quality_complete_count": 24,
-  "record_quality_pending_count": 23,
+  "source_publication_date_count": 62,
+  "record_quality_complete_count": 25,
+  "record_quality_pending_count": 22,
   "evidence_note_count": 47,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -33,9 +33,9 @@
     "label": "02/12/2026 03:58 ART",
     "path": "24-febrero-conecta-votacion-proyectos-2026.html"
   },
-  "verification_queue_count": 23,
+  "verification_queue_count": 22,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 15,
+  "verification_queue_omitted_count": 14,
   "verification_queue": [
     {
       "path": "bess-maschwitz-suspension-60-dias.html",
@@ -78,16 +78,6 @@
       "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
     },
     {
-      "path": "raices-provincianas-garin-2026.html",
-      "title": "Raíces Provincianas volverá a Garín del 4 al 6 de diciembre",
-      "locality": "Garín",
-      "published_at": "2026-11-30T13:30:00-03:00",
-      "published_label": "30/11/2026 13:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 3,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
-    },
-    {
       "path": "red-gas-maschwitz-300-viviendas.html",
       "title": "Doña Justa: terminó la ampliación de gas y 300 viviendas podrán conectarse",
       "locality": "Ingeniero Maschwitz",
@@ -111,6 +101,16 @@
       "path": "colonia-adultos-mayores-loma-verde-2027.html",
       "title": "El Club Italiano de Loma Verde será sede de la Colonia de Verano para adultos mayores",
       "locality": "Loma Verde",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 2,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "colonia-integrada-matheu-2027.html",
+      "title": "Matheu será sede de la Colonia Integrada para personas con discapacidad mayores de 14 años",
+      "locality": "Matheu",
       "published_at": "2026-11-30T14:30:00-03:00",
       "published_label": "30/11/2026 14:30 ART",
       "record_status": "consulta_pendiente",
@@ -334,8 +334,8 @@
       "source_records": [
         {
           "url": "https://www.escobar.gob.ar/conecta/",
-          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Página oficial consultada el 2 de diciembre de 2026 a las 06:17 ART. Enumera 14 proyectos para 24 de Febrero, mantiene la etapa 4 de 5 como votación abierta e informa un presupuesto general de $450 millones por localidad. La ficha del corredor comercial conserva 45 puntos. No presenta fecha visible de última actualización.",
-          "publication_date": "2026-12-02"
+          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Consulta editorial: 02/12/2026 06:17 ART. Enumera 14 proyectos para 24 de Febrero, mantiene la etapa 4 de 5 como votación abierta e informa un presupuesto general de $450 millones por localidad. La ficha del corredor comercial conserva 45 puntos. No presenta fecha visible de última actualización.",
+          "publication_date": null
         },
         {
           "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
@@ -1717,15 +1717,15 @@
         },
         {
           "url": "https://www.escobar.gob.ar/agenda/",
-          "attribution": "Municipalidad de Escobar: “Agenda”. Página oficial consultada el 2 de diciembre de 2026 a las 06:17 ART. En la vista pública accesible no se encontró una ficha visible del festival; se registra como control de corroboración, no como fuente que confirme el evento.",
-          "publication_date": "2026-12-02"
+          "attribution": "Municipalidad de Escobar: “Agenda”. Página oficial; consulta editorial: 02/12/2026 06:17 ART. En la vista pública accesible no se encontró una ficha visible del festival; se registra como control de corroboración, no como fuente que confirme el evento.",
+          "publication_date": null
         }
       ],
       "source_count": 3,
-      "source_consulted_at": null,
-      "consultation_recorded": false,
+      "source_consulted_at": "2026-12-02T06:17:00-03:00",
+      "consultation_recorded": true,
       "evidence_note_present": true,
-      "record_status": "consulta_pendiente",
+      "record_status": "consulta_y_alcance_registrados",
       "business_category": false
     },
     {
