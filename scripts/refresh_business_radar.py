@@ -398,6 +398,16 @@ def esc(value) -> str:
     return html.escape(str(value or ""), quote=True)
 
 
+
+
+def gap_context(locality_name: str) -> str:
+    """Explain investigated locality gaps without treating directories or recurring services as news."""
+    contexts = {
+        "Matheu": "El directorio municipal identifica comercios en Matheu. El registro del Finde Gastronómico contabilizó cuatro locales de la localidad, pero ese evento ya está cubierto en una nota distrital y no se duplica. Las fichas comerciales consultadas no acreditan una apertura, inversión, contratación o expansión reciente.",
+        "24 de Febrero": "El Municipio publica un punto semanal del Mercado Popular los martes, de 9 a 14, en Pablo Marín e Islas Malvinas. Es un canal comercial vigente, pero la fuente no identifica pymes participantes ni una novedad empresarial fechada; por eso no se contabiliza como noticia empresarial."
+    }
+    return contexts.get(locality_name, "No hay una ficha empresarial local reciente con fecha del hecho, fuente original y hora de consulta registradas. No se asignan noticias de alcance distrital.")
+
 def render_home_section(data) -> str:
     coverage = data.get("coverage", {})
     records = {record.get("locality"): record for record in data.get("published_business_records", [])}
@@ -423,7 +433,7 @@ def render_home_section(data) -> str:
             cards.append(
                 '<article class="article"><div class="label">' + esc(locality["name"]) + ' · Empresas y pymes</div>'
                 '<h3>Brecha de cobertura empresarial</h3>'
-                '<p>No hay una ficha empresarial local reciente con fecha del hecho, fuente original y hora de consulta registradas. No se asignan a esta localidad noticias de alcance distrital.</p></article>'
+                '<p>' + esc(gap_context(locality["name"])) + '</p></article>'
             )
     checked = data.get("generated_at_local", "En actualización")
     return (
@@ -433,7 +443,7 @@ def render_home_section(data) -> str:
         '<p>' + esc(summary) + '</p>'
         '<p>El contador considera fichas individuales publicadas con localidad explícita, categoría empresarial, fecha del hecho, fuentes enlazadas, hora de consulta y nota de alcance. Las detecciones RSS no suman cobertura editorial.</p>'
         '<div class="newsgrid" aria-label="Cobertura empresarial por localidad">' + ''.join(cards) + '</div>'
-        '<p class="archive-link"><a href="radar-empresarial/">Ver radar empresarial completo</a> · Última consulta: ' + esc(checked) + ' · <a href="DATA/ESCOBAR/radar-empresarial.json">Datos y trazabilidad</a></p>'
+        '<p class="archive-link"><a href="radar-empresarial/">Ver radar empresarial completo</a> · Última consulta: ' + esc(checked) + ' · <a href="DATA/ESCOBAR/radar-empresarial.json">Datos y trazabilidad</a> · <a href="DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json">Investigación de brechas</a></p>'
         '</section>\n' + END_MARKER
     )
 
@@ -453,7 +463,7 @@ def render_radar_page(data) -> str:
                 '</div></article>'
             )
         else:
-            content = '<p class="editorial-note">Brecha de cobertura: no hay una ficha empresarial local reciente con fecha del hecho, fuente original, hora de consulta y alcance documentados.</p>'
+            content = '<p class="editorial-note">' + esc(gap_context(locality["name"])) + '</p>'
         sections.append('<section class="archive-group"><h2>' + esc(locality["name"]) + '</h2>' + content + '</section>')
 
     covered = coverage.get("with_business_story", [])
@@ -479,7 +489,7 @@ def render_radar_page(data) -> str:
         '<p class="archive-intro">' + esc(intro) + '</p>\n'
         + ''.join(sections) +
         '<p class="editorial-note">La cobertura se calcula desde páginas individuales publicadas en noticias/. Cada ficha contabilizada debe incluir fecha del hecho, categoría empresarial, localidad explícita, fuente enlazada, hora de consulta y nota de alcance. Una fuente consultada acredita trazabilidad, no verificación independiente. Las notas distritales no se asignan a una localidad.</p>\n'
-        '<div class="backline"><a href="../index.html">← Volver a la portada</a><a href="../DATA/ESCOBAR/radar-empresarial.json">Consultar datos y trazabilidad</a></div></main>\n'
+        '<div class="backline"><a href="../index.html">← Volver a la portada</a><a href="../DATA/ESCOBAR/radar-empresarial.json">Consultar datos y trazabilidad</a> · <a href="../DATA/ESCOBAR/investigacion-brechas-empresariales-2026-12-02.json">Investigación de brechas</a></div></main>\n'
         '<footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gaceta de Escobar</a><p>Información empresarial local con atribución y límites de evidencia.</p></div></footer></body></html>'
     )
 
