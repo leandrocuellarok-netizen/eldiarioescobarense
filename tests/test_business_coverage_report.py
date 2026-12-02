@@ -47,11 +47,11 @@ class BusinessCoverageReportTests(unittest.TestCase):
     def test_evidence_limits_are_not_misrepresented(self):
         html = PAGE.read_text(encoding="utf-8")
         for phrase in [
-            "no son 346 aperturas ni empleos nuevos confirmados",
+            "no 346 aperturas ni empleos nuevos confirmados",
             "Los 45 puntos no equivalen a pesos",
             "no acredita selección ni ejecución",
             "no identifica a los comercializadores",
-            "no se publicaron contratos cerrados",
+            "No se publicaron contratos cerrados",
         ]:
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, html)
