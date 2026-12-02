@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 47,
-  "source_documented_count": 47,
+  "published_count": 48,
+  "source_documented_count": 48,
   "source_missing_count": 0,
   "consultation_recorded_count": 23,
   "source_consulted_at_count": 23,
-  "consultation_pending_count": 24,
+  "consultation_pending_count": 25,
   "event_date_recorded_count": 12,
-  "source_publication_date_count": 68,
+  "source_publication_date_count": 71,
   "record_quality_complete_count": 23,
-  "record_quality_pending_count": 24,
-  "evidence_note_count": 47,
+  "record_quality_pending_count": 25,
+  "evidence_note_count": 48,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -27,15 +27,15 @@
   "district_article_count": 7,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero",
-    "locality": "24 de Febrero",
-    "published_at": "2026-12-02T03:58:00-03:00",
-    "label": "02/12/2026 03:58 ART",
-    "path": "24-febrero-conecta-votacion-proyectos-2026.html"
+    "title": "Hönecker cerró su planta en Garín y frenó un proyecto industrial en Belén",
+    "locality": "Garín",
+    "published_at": "2026-12-02T12:02:00-03:00",
+    "label": "02/12/2026 12:02 ART",
+    "path": "honecker-cierre-planta-garin-2026.html"
   },
-  "verification_queue_count": 24,
+  "verification_queue_count": 25,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 16,
+  "verification_queue_omitted_count": 17,
   "verification_queue": [
     {
       "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
@@ -128,9 +128,9 @@
     },
     {
       "name": "Garín",
-      "article_count": 5,
-      "source_documented_count": 5,
-      "business_articles_with_sources": 1,
+      "article_count": 6,
+      "source_documented_count": 6,
+      "business_articles_with_sources": 2,
       "business_coverage": true
     },
     {
@@ -248,6 +248,10 @@
     },
     {
       "name": "Deportes y servicios",
+      "count": 1
+    },
+    {
+      "name": "Economía e industria",
       "count": 1
     },
     {
@@ -1153,6 +1157,46 @@
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
       "business_category": false
+    },
+    {
+      "path": "honecker-cierre-planta-garin-2026.html",
+      "title": "Hönecker cerró su planta en Garín y frenó un proyecto industrial en Belén",
+      "deck": "La chocolatería desactivó la fábrica donde trabajaban más de 30 personas y cerró cinco locales comerciales en el país. Su fundador informó una caída del 30% en la producción; la planta de Ingeniero Maschwitz continúa operativa, según las fuentes consultadas.",
+      "locality": "Garín",
+      "location_detail": null,
+      "category": "Economía e industria",
+      "published_at": "2026-12-02T12:02:00-03:00",
+      "published_label": "02/12/2026 12:02 ART",
+      "event_date": null,
+      "event_date_status": "no_identificada",
+      "source_urls": [
+        "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
+        "https://www.canal26.com/economia/2026/11/23/una-reconocida-fabrica-argentina-de-alfajores-cerro-cinco-sucursales-bajo-su-produccion-y-freno-una-nueva-planta-industrial/",
+        "https://www.iprofesional.com/actualidad/469574-reconocida-marca-de-alfajores-cerro-cinco-locales-y-una-fabrica"
+      ],
+      "source_records": [
+        {
+          "url": "https://eldiadeescobar.com.ar/una-empresa-escobarense-cerro-cinco-sucursales-y-una-fabrica-por-la-crisis/",
+          "attribution": "El Día de Escobar: “Una empresa escobarense cerró cinco sucursales y una fábrica por la crisis”. Publicación: 18 de noviembre de 2026. Fuente local con declaraciones del fundador y detalle de la planta de Garín.",
+          "publication_date": "2026-11-18"
+        },
+        {
+          "url": "https://www.iprofesional.com/actualidad/469574-reconocida-marca-de-alfajores-cerro-cinco-locales-y-una-fabrica",
+          "attribution": "iProfesional: “Reconocida marca de alfajores cerró cinco locales y una fábrica”. Publicación: 29 de noviembre de 2026, 06:20. Corrobora el cierre de la planta, la dotación previa y la continuidad de la operación en Ingeniero Maschwitz.",
+          "publication_date": "2026-11-29"
+        },
+        {
+          "url": "https://www.canal26.com/economia/2026/11/23/una-reconocida-fabrica-argentina-de-alfajores-cerro-cinco-sucursales-bajo-su-produccion-y-freno-una-nueva-planta-industrial/",
+          "attribution": "Canal 26: “Fundada en 2001: una reconocida fábrica argentina de alfajores cerró cinco sucursales, bajó su producción y frenó una nueva planta industrial”. Actualización: 24 de noviembre de 2026, 13:35.",
+          "publication_date": "2026-11-24"
+        }
+      ],
+      "source_count": 3,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
+      "business_category": true
     },
     {
       "path": "hospital-bicentenario-garin-sala-formacion.html",
@@ -2114,5 +2158,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 47
+  "archive_group_match_count": 48
 }
