@@ -6,8 +6,8 @@
   "consultation_recorded_count": 24,
   "source_consulted_at_count": 24,
   "consultation_pending_count": 23,
-  "event_date_recorded_count": 10,
-  "source_publication_date_count": 61,
+  "event_date_recorded_count": 11,
+  "source_publication_date_count": 64,
   "record_quality_complete_count": 24,
   "record_quality_pending_count": 23,
   "evidence_note_count": 47,
@@ -84,7 +84,7 @@
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
       "record_status": "consulta_pendiente",
-      "source_count": 2,
+      "source_count": 3,
       "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
     },
     {
@@ -334,7 +334,7 @@
       "source_records": [
         {
           "url": "https://www.escobar.gob.ar/conecta/",
-          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Página oficial consultada el 2 de diciembre de 2026 a las 03:58 ART. Enumera 14 proyectos para 24 de Febrero, mantiene la etapa 4 de 5 como votación abierta e informa un presupuesto general de $450 millones por localidad. La ficha del corredor comercial conserva 45 puntos. No presenta fecha visible de última actualización.",
+          "attribution": "Municipalidad de Escobar: “CONECTA — Presupuesto Participativo 2026”. Página oficial consultada el 2 de diciembre de 2026 a las 06:17 ART. Enumera 14 proyectos para 24 de Febrero, mantiene la etapa 4 de 5 como votación abierta e informa un presupuesto general de $450 millones por localidad. La ficha del corredor comercial conserva 45 puntos. No presenta fecha visible de última actualización.",
           "publication_date": "2026-12-02"
         },
         {
@@ -344,7 +344,7 @@
         }
       ],
       "source_count": 2,
-      "source_consulted_at": "2026-12-02T03:58:00-03:00",
+      "source_consulted_at": "2026-12-02T06:17:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
@@ -1691,31 +1691,37 @@
     {
       "path": "raices-provincianas-garin-2026.html",
       "title": "Raíces Provincianas volverá a Garín del 4 al 6 de diciembre",
-      "deck": "El festival se realizará desde el mediodía en Colectora Oeste y 2 de Abril. La grilla anunciada incluye a Juanjo Abregú, Bruno Arias y Raly Barrionuevo.",
+      "deck": "Dos medios locales coinciden en la fecha, la sede y la presencia de una feria de emprendedores. La grilla anunciada incluye a Juanjo Abregú, Bruno Arias y Raly Barrionuevo.",
       "locality": "Garín",
       "location_detail": null,
       "category": "Cultura y comunidad",
       "published_at": "2026-11-30T13:30:00-03:00",
       "published_label": "30/11/2026 13:30 ART",
-      "event_date": null,
-      "event_date_status": "no_identificada",
+      "event_date": "2026-12-04",
+      "event_date_status": "identificada",
       "source_urls": [
-        "https://eldiariodeescobar.com.ar/article/llega-una-nueva-edicin-de-races-provincianas-a-garn-con-shows-de-raly-barrionuevo-bruno-arias-y-juanjo-abreg",
+        "https://alternativaenpapel.com.ar/2026/12/01/garin-celebra-el-festival-raices-provincianas-con-tres-dias-de-folclore/",
+        "https://www.escobar.gob.ar/agenda/",
         "https://www.quepasaweb.com.ar/raly-barrionuevo-bruno-arias-y-juanjo-abregu-se-presentaran-en-el-festival-raices-provincianas-en-escobar-szn2/"
       ],
       "source_records": [
         {
-          "url": "https://eldiariodeescobar.com.ar/article/llega-una-nueva-edicin-de-races-provincianas-a-garn-con-shows-de-raly-barrionuevo-bruno-arias-y-juanjo-abreg",
-          "attribution": "El Diario: programación de Raíces Provincianas en Garín",
-          "publication_date": null
+          "url": "https://www.quepasaweb.com.ar/raly-barrionuevo-bruno-arias-y-juanjo-abregu-se-presentaran-en-el-festival-raices-provincianas-en-escobar-szn2/",
+          "attribution": "Que Pasa Web: “Raly Barrionuevo, Bruno Arias y Juanjo Abregú se presentarán en el Festival Raíces Provincianas en Escobar”. Publicación: 1 de diciembre de 2026. Abierta y consultada el 2 de diciembre de 2026 a las 06:17 ART; confirma fechas, sede, grilla, feria y patio gastronómico.",
+          "publication_date": "2026-12-01"
         },
         {
-          "url": "https://www.quepasaweb.com.ar/raly-barrionuevo-bruno-arias-y-juanjo-abregu-se-presentaran-en-el-festival-raices-provincianas-en-escobar-szn2/",
-          "attribution": "Que Pasa Web: artistas y actividades anunciadas para el festival",
-          "publication_date": null
+          "url": "https://alternativaenpapel.com.ar/2026/12/01/garin-celebra-el-festival-raices-provincianas-con-tres-dias-de-folclore/",
+          "attribution": "Alternativa en Papel: “Garín celebra el Festival Raíces Provincianas con tres días de folclore”. Publicación: 1 de diciembre de 2026. Abierta y consultada el 2 de diciembre de 2026 a las 06:17 ART; corrobora fecha, lugar, horario, feria de emprendedores y atribución organizativa.",
+          "publication_date": "2026-12-01"
+        },
+        {
+          "url": "https://www.escobar.gob.ar/agenda/",
+          "attribution": "Municipalidad de Escobar: “Agenda”. Página oficial consultada el 2 de diciembre de 2026 a las 06:17 ART. En la vista pública accesible no se encontró una ficha visible del festival; se registra como control de corroboración, no como fuente que confirme el evento.",
+          "publication_date": "2026-12-02"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_consulted_at": null,
       "consultation_recorded": false,
       "evidence_note_present": true,
