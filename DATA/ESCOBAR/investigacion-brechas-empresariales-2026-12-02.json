@@ -141,17 +141,86 @@
     "reason": "Se publicó una nota sobre la discrepancia entre la página de CONECTA, que todavía muestra abierta la votación, y el aviso municipal del 16/09, que extendió el plazo hasta el 25/09. Las propuestas productivas y comerciales identificadas en Matheu y 24 de Febrero no tienen resultados o ejecución acreditados; no se encontró una novedad empresarial reciente que permita cubrir esas dos localidades."
   },
   "latest_run": {
-    "consulted_at_utc": "2026-12-02T02:55:54Z",
-    "consulted_at_local": "01/12/2026 23:55 ART",
-    "official_sources_opened": [
-      "https://www.escobar.gob.ar/conecta/",
-      "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
-      "https://www.escobar.gob.ar/municipio/comercios-locales/",
-      "https://www.escobar.gob.ar/municipio/mercado-popular/",
-      "https://molinomatheu.com.ar/",
-      "https://www.molinomayal.com/",
-      "https://donacero.com.ar/quienessomos/"
+    "consulted_at_utc": "2026-12-02T03:59:51Z",
+    "consulted_at_local": "02/12/2026 00:59:51 ART",
+    "sources_opened": [
+      {
+        "url": "https://www.mdzol.com/economia/2026/11/30/ecosan-abrio-un-centro-comercial-en-escobar-con-una-inversion-de-us-6-millones-1998875.html",
+        "title": "Ecosan abrió un centro comercial en Escobar con una inversión de US$ 6 millones",
+        "publication_date": "30/11/2026 13:20",
+        "use": "Actualización de QUO Loma Verde: cinco espacios gastronómicos comenzaron a funcionar en la primera etapa; MDZ identificó cuatro propuestas y describió etapas futuras."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/conecta/",
+        "title": "CONECTA — Presupuesto Participativo 2026",
+        "publication_date": "No indicada",
+        "use": "Comprobación de las fichas Centro Huertas en Matheu y 24 de Febrero Corredor Urbano; ambas permanecen como propuestas, no como obras ejecutadas."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/sostenible/huerta-agroecologica/",
+        "title": "Huerta agroecológica",
+        "publication_date": "No indicada",
+        "use": "La Municipalidad identifica una huerta comunitaria en Matheu gestionada por vecinos y el Municipio."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/el-presupuesto-participativo-2026-extiende-su-votacion-hasta-el-vierne/",
+        "title": "El Presupuesto Participativo 2026 extiende su votación hasta el viernes 25",
+        "publication_date": "16/09/2026",
+        "use": "Contraste de la fecha de cierre anunciada: 25/09/2026."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+        "title": "Mercado Popular de Escobar",
+        "publication_date": "No indicada",
+        "use": "Verificación del punto de venta de 24 de Febrero los martes, 9 a 14, en Pablo Marín e Islas Malvinas; la página no identifica comerciantes o pymes participantes."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/",
+        "title": "Sujarchuk y Katopodis visitaron importantes obras de infraestructura en Escobar",
+        "publication_date": "16/11/2026",
+        "use": "Verificación de actividad industrial de Ecosan en Loma Verde y proyectos en Garín, Ingeniero Maschwitz y Maquinista Savio."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/garin-sumara-una-nueva-planta-industrial-y-fortalecera-su-perfil-produ/",
+        "title": "Garín sumará una nueva planta industrial y fortalecerá su perfil productivo",
+        "publication_date": "04/11/2026",
+        "use": "Control de la novedad empresarial ya publicada sobre Addnice."
+      },
+      {
+        "url": "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
+        "title": "Escobar reunió a 277 empresas y entidades en una nueva Ronda de Negocios Multisectorial",
+        "publication_date": "24/11/2026",
+        "use": "Control de la noticia empresarial ya publicada de Ingeniero Maschwitz."
+      },
+      {
+        "url": "https://www.escobar.gob.ar/noticias/escobar-abrio-la-convocatoria-para-que-empresas-y-comercios-midan-redu/",
+        "title": "Escobar abrió la convocatoria para que empresas y comercios midan, reduzcan y compensen su huella de carbono",
+        "publication_date": "10/11/2026",
+        "use": "Revisión de programa distrital vigente hasta el 30/12; no se atribuye a una localidad específica."
+      }
     ],
-    "limitation": "No se halló una noticia empresarial reciente y fechada para Matheu ni 24 de Febrero. Los sitios empresariales consultados son perfiles institucionales, no anuncios de novedades."
+    "locality_check": {
+      "Belén de Escobar": "Se mantiene la nota empresarial sobre la apertura de Vital y 150 incorporaciones locales; no se encontró una novedad posterior no duplicada.",
+      "Garín": "Se mantiene la ficha de Addnice; el traslado está proyectado para 2027 y no se publicaron inversión ni dotación confirmadas.",
+      "Ingeniero Maschwitz": "Se mantiene la ronda de negocios del 24/11; no se encontró un segundo hecho empresarial local reciente y distinto.",
+      "Maquinista Savio": "Se mantiene la ampliación proyectada de la Feria de la Familia; los 346 puestos son parte del proyecto, no puestos ya habilitados.",
+      "Loma Verde": "Se actualizó la ficha de QUO con la información publicada por MDZ el 30/11 sobre cinco espacios gastronómicos en funcionamiento inicial.",
+      "Matheu": "La propuesta Centro Huertas sigue listada en CONECTA, con herramientas y maquinaria para producción hortícola; no hay resultados, compra o entrega acreditados. Molino Matheu, Molino Mayal y Don Acero siguen identificados, pero no se encontró un anuncio empresarial reciente fechado.",
+      "24 de Febrero": "El Mercado Popular mantiene un punto semanal, pero no identifica a las pymes o puestos participantes. La propuesta de corredor comercial en CONECTA no acredita selección ni ejecución; no se halló una nueva noticia empresarial fechada."
+    },
+    "new_articles_published": 0,
+    "updated_articles": [
+      "https://leandrocuellarok-netizen.github.io/eldiarioescobarense/noticias/loma-verde-nuevos-centros-comerciales.html"
+    ],
+    "business_coverage": "5/7",
+    "business_gaps": [
+      "Matheu",
+      "24 de Febrero"
+    ],
+    "next_actions": [
+      "Buscar confirmación fechada de puesta en marcha del molino harinero de Molino Matheu y nuevas inversiones o contrataciones de empresas identificadas en Matheu.",
+      "Identificar comerciantes o productores con domicilio verificable en 24 de Febrero; el Mercado Popular no identifica a sus participantes.",
+      "Revisar si se publican resultados o actas de adjudicación de CONECTA antes de tratar Centro Huertas o el corredor comercial como proyectos seleccionados."
+    ]
   }
 }
