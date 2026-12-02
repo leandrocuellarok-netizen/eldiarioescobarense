@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 48,
-  "source_documented_count": 48,
+  "published_count": 49,
+  "source_documented_count": 49,
   "source_missing_count": 0,
-  "consultation_recorded_count": 23,
-  "source_consulted_at_count": 23,
+  "consultation_recorded_count": 24,
+  "source_consulted_at_count": 24,
   "consultation_pending_count": 25,
-  "event_date_recorded_count": 12,
-  "source_publication_date_count": 70,
-  "record_quality_complete_count": 23,
+  "event_date_recorded_count": 13,
+  "source_publication_date_count": 72,
+  "record_quality_complete_count": 24,
   "record_quality_pending_count": 25,
-  "evidence_note_count": 48,
+  "evidence_note_count": 49,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -24,14 +24,14 @@
     "Matheu",
     "24 de Febrero"
   ],
-  "district_article_count": 7,
+  "district_article_count": 8,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "Hönecker cerró su planta en Garín y frenó un proyecto industrial en Belén",
-    "locality": "Garín",
-    "published_at": "2026-12-02T12:02:00-03:00",
-    "label": "02/12/2026 12:02 ART",
-    "path": "honecker-cierre-planta-garin-2026.html"
+    "title": "Escobar obtuvo el Martín Fierro de la Salud en la categoría Acceso Equitativo",
+    "locality": "Partido de Escobar",
+    "published_at": "2026-12-02T16:00:00-03:00",
+    "label": "02/12/2026 16:00 ART",
+    "path": "martin-fierro-salud-escobar-acceso-equitativo-2026.html"
   },
   "verification_queue_count": 25,
   "verification_queue_limit": 8,
@@ -207,6 +207,10 @@
       "count": 2
     },
     {
+      "name": "Salud e instituciones",
+      "count": 2
+    },
+    {
       "name": "Ambiente y energía",
       "count": 1
     },
@@ -291,10 +295,6 @@
       "count": 1
     },
     {
-      "name": "Salud e instituciones",
-      "count": 1
-    },
-    {
       "name": "Salud y comunidad",
       "count": 1
     },
@@ -307,19 +307,65 @@
       "count": 1
     },
     {
+      "name": "Tránsito y gestión pública",
+      "count": 1
+    },
+    {
       "name": "Transporte y actividad productiva",
       "count": 1
     },
     {
       "name": "Transporte y movilidad",
       "count": 1
-    },
-    {
-      "name": "Tránsito y gestión pública",
-      "count": 1
     }
   ],
   "articles": [
+    {
+      "path": "martin-fierro-salud-escobar-acceso-equitativo-2026.html",
+      "title": "Escobar obtuvo el Martín Fierro de la Salud en la categoría Acceso Equitativo",
+      "deck": "El Municipio fue distinguido en la ceremonia de APTRA del 1 de diciembre. Dos coberturas periodísticas identifican a Escobar como ganador; el premio no constituye una auditoría de resultados sanitarios.",
+      "locality": "Partido de Escobar",
+      "location_detail": null,
+      "category": "Salud e instituciones",
+      "published_at": "2026-12-02T16:00:00-03:00",
+      "published_label": "02/12/2026 16:00 ART",
+      "event_date": "2026-12-01",
+      "event_date_status": "identificada",
+      "source_urls": [
+        "https://www.newsdigitales.com/farandula/351456-martin-fierro-de-la-salud-2026-uno-por-uno-todos-los-ganadores/",
+        "https://www.totalmedios.com/nota/66056/martin-fierro-de-la-salud-2026-daniel-lopez-rosetti-gano-el-oro-y-se-conocieron-los-ganadores",
+        "https://www.infobae.com/fotos/2026/12/02/54-fotos-de-los-martin-fierro-de-la-salud-2026-ganadores-invitados-y-postales-de-la-ceremonia/",
+        "https://www.escobar.gob.ar/"
+      ],
+      "source_records": [
+        {
+          "url": "https://www.newsdigitales.com/farandula/351456-martin-fierro-de-la-salud-2026-uno-por-uno-todos-los-ganadores/",
+          "attribution": "NewsDigitales: “Martín Fierro de la Salud 2026: uno por uno, todos los ganadores”. Publicación: 2 de diciembre de 2026. Informa al Municipio de Escobar como ganador de Acceso equitativo a la salud.",
+          "publication_date": "2026-12-02"
+        },
+        {
+          "url": "https://www.totalmedios.com/nota/66056/martin-fierro-de-la-salud-2026-daniel-lopez-rosetti-gano-el-oro-y-se-conocieron-los-ganadores",
+          "attribution": "TotalMedios: “Martín Fierro de la Salud 2026: Daniel López Rosetti ganó el Oro y se conocieron los ganadores”. Publicación: 2 de diciembre de 2026. Corrobora el resultado de la categoría.",
+          "publication_date": "2026-12-02"
+        },
+        {
+          "url": "https://www.infobae.com/fotos/2026/12/02/54-fotos-de-los-martin-fierro-de-la-salud-2026-ganadores-invitados-y-postales-de-la-ceremonia/",
+          "attribution": "Infobae: galería fotográfica de la ceremonia. Incluye una imagen de representantes del Municipio de Escobar en el evento; la imagen corrobora presencia, no el resultado de la categoría.",
+          "publication_date": null
+        },
+        {
+          "url": "https://www.escobar.gob.ar/",
+          "attribution": "Municipalidad de Escobar: portal institucional, sección Gestión 2015–2026 / Salud. Fuente de cifras institucionales declaradas sobre centros, camas e infraestructura; no constituye auditoría independiente.",
+          "publication_date": null
+        }
+      ],
+      "source_count": 4,
+      "source_consulted_at": "2026-12-02T16:00:00-03:00",
+      "consultation_recorded": true,
+      "evidence_note_present": true,
+      "record_status": "consulta_y_alcance_registrados",
+      "business_category": false
+    },
     {
       "path": "24-febrero-conecta-votacion-proyectos-2026.html",
       "title": "La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero",
@@ -2152,5 +2198,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 48
+  "archive_group_match_count": 49
 }
