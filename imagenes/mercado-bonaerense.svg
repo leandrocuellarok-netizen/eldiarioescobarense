@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-label="ECONOMÍA: Mercados y economía popular">
+ <rect width="340" height="210" fill="#eee5d4"/><path d="M0 170 H340" stroke="#c8bba7" stroke-width="2"/>
+ <circle cx="170" cy="98" r="77" fill="#8a563e" opacity=".13"/>
+ <g fill="#8a563e"><path d="M110 88 L125 55 H215 L230 88Z"/><path d="M110 88 Q130 110 150 88 Q170 110 190 88 Q210 110 230 88"/><rect x="120" y="92" width="100" height="70"/><path d="M170 92 V162" stroke="#f4ead7" stroke-width="4"/></g>
+ <path d="M20 20 H320 M20 190 H320" stroke="#8a563e" stroke-width="1" opacity=".45"/>
+ <text x="22" y="32" fill="#8a563e" font-family="Georgia,serif" font-size="11" letter-spacing="2">ECONOMÍA</text>
+ <text x="22" y="194" fill="#29251f" font-family="Georgia,serif" font-size="12">Mercados y economía popular</text>
+ </svg>
