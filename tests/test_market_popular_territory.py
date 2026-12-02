@@ -30,8 +30,8 @@ class MarketPopularTerritoryTests(unittest.TestCase):
     def test_map_links_are_only_used_for_published_points(self):
         html = PAGE.read_text(encoding="utf-8")
         links = re.findall(r'href="(https://www\.google\.com/maps/search/[^"]+)"', html)
-        self.assertEqual(len(links), 9)
-        self.assertIn("Canesi+290", links[6])
+        self.assertEqual(len(links), 8)
+        self.assertIn("Canesi+290", links[5])
         self.assertTrue(all("Escobar%2C+Buenos+Aires" in link for link in links))
 
     def test_structured_record_contains_seven_localities_and_consultation_time(self):
