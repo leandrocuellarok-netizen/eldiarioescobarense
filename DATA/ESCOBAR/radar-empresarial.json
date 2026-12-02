@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T09:31:13.929394+00:00",
-  "generated_at_local": "02/12/2026 06:31 ART",
+  "generated_at": "2026-12-02T10:09:37.958075+00:00",
+  "generated_at_local": "02/12/2026 07:09 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -55,14 +55,18 @@
       "published_at": "2026-12-01T18:55:00-03:00",
       "published_local": "01/12/2026 18:55 ART",
       "source_urls": [
+        "https://alternativaenpapel.com.ar/2026/12/01/vital-inauguro-su-nuevo-mayorista-en-escobar-con-una-inversion-de-us-25-millones-y-150-puestos-de-trabajo/",
+        "https://ar.linkedin.com/company/vitalsupermayorista",
+        "https://economis.com.ar/supermayorista-vital-amplia-su-presencia-en-el-pais-con-una-tienda-de-ultima-generacion-en-escobar/",
+        "https://eldiadeescobar.com.ar/supermayorista-vital-inauguro-una-mega-sucursal-de-40-mil-metros-cuadrados-en-escobar/",
         "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
         "https://www.zonanortediario.com.ar/01/12/2026/vital-inauguro-en-escobar-el-supermercado-mayorista-mas-grande-de-su-cadena-con-obras-viales-y-un-nuevo-acceso/"
       ],
-      "source_url": "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
-      "source_domain": "www.quepasaweb.com.ar",
-      "source_count": 2,
-      "source_consulted_at": "2026-12-01T18:55:00-03:00",
-      "source_consulted_local": "01/12/2026 18:55 ART"
+      "source_url": "https://alternativaenpapel.com.ar/2026/12/01/vital-inauguro-su-nuevo-mayorista-en-escobar-con-una-inversion-de-us-25-millones-y-150-puestos-de-trabajo/",
+      "source_domain": "alternativaenpapel.com.ar",
+      "source_count": 6,
+      "source_consulted_at": "2026-12-02T07:04:00-03:00",
+      "source_consulted_local": "02/12/2026 07:04 ART"
     },
     {
       "locality": "Garín",

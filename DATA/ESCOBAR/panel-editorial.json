@@ -7,7 +7,7 @@
   "source_consulted_at_count": 25,
   "consultation_pending_count": 22,
   "event_date_recorded_count": 11,
-  "source_publication_date_count": 62,
+  "source_publication_date_count": 66,
   "record_quality_complete_count": 25,
   "record_quality_pending_count": 22,
   "evidence_note_count": 47,
@@ -2042,23 +2042,47 @@
       "event_date": "2026-12-01",
       "event_date_status": "identificada",
       "source_urls": [
+        "https://alternativaenpapel.com.ar/2026/12/01/vital-inauguro-su-nuevo-mayorista-en-escobar-con-una-inversion-de-us-25-millones-y-150-puestos-de-trabajo/",
+        "https://ar.linkedin.com/company/vitalsupermayorista",
+        "https://economis.com.ar/supermayorista-vital-amplia-su-presencia-en-el-pais-con-una-tienda-de-ultima-generacion-en-escobar/",
+        "https://eldiadeescobar.com.ar/supermayorista-vital-inauguro-una-mega-sucursal-de-40-mil-metros-cuadrados-en-escobar/",
         "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
         "https://www.zonanortediario.com.ar/01/12/2026/vital-inauguro-en-escobar-el-supermercado-mayorista-mas-grande-de-su-cadena-con-obras-viales-y-un-nuevo-acceso/"
       ],
       "source_records": [
         {
+          "url": "https://ar.linkedin.com/company/vitalsupermayorista",
+          "attribution": "Supermayorista Vital, perfil oficial en LinkedIn: actualización institucional sobre la inauguración de la sucursal número 21 en Escobar y el salón de ventas de 12.000 m². Consulta: 2 de diciembre de 2026, 07:04 ART; la vista pública mostraba la publicación como reciente, sin fecha absoluta.",
+          "publication_date": "2026-12-02"
+        },
+        {
+          "url": "https://eldiadeescobar.com.ar/supermayorista-vital-inauguro-una-mega-sucursal-de-40-mil-metros-cuadrados-en-escobar/",
+          "attribution": "El Día de Escobar: “Supermayorista Vital inauguró una mega sucursal de 40 mil metros cuadrados en Escobar”. Publicación: 1 de diciembre de 2026. Informa 150 colaboradores y desglosa US$25 millones para tienda y centro de distribución, más US$1 millón para obras viales.",
+          "publication_date": "2026-12-01"
+        },
+        {
           "url": "https://www.zonanortediario.com.ar/01/12/2026/vital-inauguro-en-escobar-el-supermercado-mayorista-mas-grande-de-su-cadena-con-obras-viales-y-un-nuevo-acceso/",
-          "attribution": "Zona Norte Diario: “Vital inauguró en Escobar el supermercado mayorista más grande de su cadena con obras viales y un nuevo acceso”. Publicación: 1 de diciembre de 2026. Informa la inauguración, las dimensiones del complejo y la confirmación empresarial de 150 colaboradores de Escobar.",
+          "attribution": "Zona Norte Diario: “Vital inauguró en Escobar el supermercado mayorista más grande de su cadena con obras viales y un nuevo acceso”. Publicación: 1 de diciembre de 2026. Recoge declaraciones de la gerenta general sobre las dimensiones del complejo y del presidente de Maycar sobre las 150 incorporaciones.",
           "publication_date": "2026-12-01"
         },
         {
           "url": "https://www.quepasaweb.com.ar/un-reconocido-mayorista-abrio-las-puertas-de-su-nueva-sucursal-en-escobar-szn2/",
           "attribution": "Que Pasa Web: “Un reconocido mayorista abrió una nueva sucursal en Escobar”. Publicación: 30 de noviembre de 2026. Confirma que la sucursal ya atendía al público desde el viernes 27, su ubicación en Belén de Escobar y el acuerdo por las obras viales.",
           "publication_date": "2026-11-30"
+        },
+        {
+          "url": "https://economis.com.ar/supermayorista-vital-amplia-su-presencia-en-el-pais-con-una-tienda-de-ultima-generacion-en-escobar/",
+          "attribution": "Economis: “Supermayorista Vital amplía su presencia en el país con una tienda de última generación en Escobar”. Publicación: 1 de diciembre de 2026. Corrobora la apertura, la sucursal número 21, las dimensiones y la cifra de US$25 millones para el establecimiento.",
+          "publication_date": "2026-12-01"
+        },
+        {
+          "url": "https://alternativaenpapel.com.ar/2026/12/01/vital-inauguro-su-nuevo-mayorista-en-escobar-con-una-inversion-de-us-25-millones-y-150-puestos-de-trabajo/",
+          "attribution": "Alternativa en Papel: “Vital inauguró su nuevo mayorista en Escobar con una inversión de US$25 millones y 150 puestos de trabajo”. Publicación: 1 de diciembre de 2026. Corrobora la ubicación, el empleo informado y las obras viales asociadas.",
+          "publication_date": "2026-12-01"
         }
       ],
-      "source_count": 2,
-      "source_consulted_at": "2026-12-01T18:55:00-03:00",
+      "source_count": 6,
+      "source_consulted_at": "2026-12-02T07:04:00-03:00",
       "consultation_recorded": true,
       "evidence_note_present": true,
       "record_status": "consulta_y_alcance_registrados",
