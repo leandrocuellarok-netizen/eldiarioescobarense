@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T02:09:00.000000+00:00",
-  "generated_at_local": "01/12/2026 23:09 ART",
+  "generated_at": "2026-12-02T02:18:25.000000+00:00",
+  "generated_at_local": "01/12/2026 23:18 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -162,8 +162,8 @@
       "source_url": "https://msugreenenergy.com/wp-content/uploads/2026/11/3Q26-MSU-Green-Energy-S.A.-Consolidated-Financial-Statements.pdf",
       "source_domain": "msugreenenergy.com",
       "source_count": 3,
-      "source_consulted_at": "2026-12-01T23:09:00-03:00",
-      "source_consulted_local": "01/12/2026 23:09 ART",
+      "source_consulted_at": "2026-12-01T23:18:25-03:00",
+      "source_consulted_local": "01/12/2026 23:18 ART",
       "scope_note": "La atribución territorial se limita al nodo eléctrico Matheu, identificado como MSU BESS Matheu; no se publica dirección física ni se confirma una empresa domiciliada en la localidad. No se informaron empleos, proveedores locales, inversión específica ni fecha de operación. Se cuenta como proyecto empresarial asociado al nodo, no como pyme local."
     },
     {
