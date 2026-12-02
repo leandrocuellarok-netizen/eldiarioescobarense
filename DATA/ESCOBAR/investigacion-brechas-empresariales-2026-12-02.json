@@ -95,6 +95,18 @@
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "Servicio semanal vigente al 02/12/2026; fecha de inicio no informada",
           "consulted_at": "2026-12-02T05:08:00Z"
+        },
+        {
+          "type": "reverificacion_conecta_y_directorio_2026_12_02",
+          "detail": "Consulta actual: la página municipal de CONECTA mantiene la etapa 4/5 como votación abierta y enumera 219 proyectos para las siete localidades. En Matheu lista 33 proyectos e incluye Centro Huertas, provisión de herramientas y maquinaria para producción hortícola, con 5 puntos. No muestra selección, compra, entrega ni ejecución. La página de Comercios locales informa 219 comercios y 13 rubros y ofrece filtro para Matheu; no publica fecha de alta de cada ficha ni acredita una novedad reciente.",
+          "source_url": "https://www.escobar.gob.ar/conecta/",
+          "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
+          "source_publication_date": "No indicada; estado visible al 02/12/2026",
+          "event_date": "Estado de página consultado el 02/12/2026; ejecución no informada",
+          "consulted_at": "2026-12-02T13:02:25Z",
+          "related_source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+          "related_source_title": "Comercios locales · Municipalidad de Escobar",
+          "related_source_publication_date": "No indicada"
         }
       ],
       "next_verification": "Verificar si Molino Matheu puso en marcha el molino harinero anunciado como proyectado; buscar anuncios fechados de producción, inversión, contrataciones o exportaciones de Molino Matheu, Molino Mayal, Don Acero y otros negocios identificados. Revisar si el proyecto Centro Huertas fue seleccionado y ejecutado cuando el Municipio publique resultados; no tratarlo como hecho mientras siga siendo una propuesta."
@@ -141,6 +153,18 @@
           "source_publication_date": "No indicada en la página consultada",
           "event_date": "Servicio semanal vigente al 02/12/2026; fecha de inicio no informada",
           "consulted_at": "2026-12-02T05:08:00Z"
+        },
+        {
+          "type": "reverificacion_conecta_y_mercado_popular_2026_12_02",
+          "detail": "La página municipal de CONECTA mantiene la etapa 4/5 como votación abierta y lista 14 proyectos para 24 de Febrero. La ficha 24 de Febrero Corredor Urbano propone reparar veredas y sumar mobiliario e iluminación en la zona comercial; conserva 45 puntos, que son puntaje y no dinero. No hay resultado, adjudicación ni ejecución publicada. El Mercado Popular informa un punto los martes de 9 a 14 en Pablo Marín e Islas Malvinas, pero no identifica vendedores o pymes. La página del directorio comercial ofrece seis filtros territoriales y no incluye 24 de Febrero; esto no prueba ausencia de comercios.",
+          "source_url": "https://www.escobar.gob.ar/conecta/",
+          "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
+          "source_publication_date": "No indicada; estado visible al 02/12/2026",
+          "event_date": "Estado de página consultado el 02/12/2026; ejecución no informada",
+          "consulted_at": "2026-12-02T13:02:25Z",
+          "related_source_url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+          "related_source_title": "Mercado Popular de Escobar · Municipalidad de Escobar",
+          "related_source_publication_date": "No indicada"
         }
       ],
       "excluded_leads": [
@@ -624,5 +648,61 @@
       "Identificar empresas o comerciantes de 24 de Febrero mediante fuentes públicas que acrediten domicilio y un hecho reciente, sin inferir la localidad por proximidad.",
       "Revisar resultados y actas de CONECTA antes de presentar Centro Huertas o el corredor comercial como seleccionados o ejecutados."
     ]
+  },
+  "last_research_update": {
+    "consulted_at": "2026-12-02T13:02:25Z",
+    "consulted_at_local": "02/12/2026 10:02:25 ART",
+    "method": "Búsqueda web actual, apertura de fuentes oficiales y contraste con medios locales. No se publicó una noticia empresarial nueva para Matheu ni 24 de Febrero por falta de un hecho reciente verificable.",
+    "queries": [
+      "Matheu Escobar empresa pyme inversión apertura empleo diciembre 2026",
+      "24 de Febrero Escobar comercio pyme emprendimiento 2026",
+      "site:escobar.gob.ar/conecta Centro Huertas Matheu",
+      "site:escobar.gob.ar/conecta 24 de Febrero Corredor Urbano",
+      "Escobar 24 de Febrero talleres mecánicos comercio 2026"
+    ],
+    "current_findings": [
+      {
+        "locality": "Matheu",
+        "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
+        "source_url": "https://www.escobar.gob.ar/conecta/",
+        "publication_date": "No indicada",
+        "event_date": "Estado visible al 02/12/2026",
+        "detail": "La plataforma muestra etapa 4/5 abierta, 219 proyectos en siete localidades y Centro Huertas en Matheu con 5 puntos. No acredita selección ni ejecución."
+      },
+      {
+        "locality": "Matheu",
+        "source_title": "Comercios locales · Municipalidad de Escobar",
+        "source_url": "https://www.escobar.gob.ar/municipio/comercios-locales/",
+        "publication_date": "No indicada",
+        "event_date": "No informada",
+        "detail": "219 comercios y 13 rubros en el partido; filtros para seis localidades, incluida Matheu. El directorio no acredita aperturas o cambios recientes."
+      },
+      {
+        "locality": "24 de Febrero",
+        "source_title": "CONECTA — Presupuesto Participativo 2026 · Municipalidad de Escobar",
+        "source_url": "https://www.escobar.gob.ar/conecta/",
+        "publication_date": "No indicada",
+        "event_date": "Estado visible al 02/12/2026",
+        "detail": "14 proyectos locales; Corredor Urbano conserva 45 puntos. El portal muestra votación abierta, sin resultado o ejecución. El aviso oficial del 16/09 había fijado plazo hasta el 25/09; la discrepancia sigue sin explicación."
+      },
+      {
+        "locality": "24 de Febrero",
+        "source_title": "Mercado Popular de Escobar · Municipalidad de Escobar",
+        "source_url": "https://www.escobar.gob.ar/municipio/mercado-popular/",
+        "publication_date": "No indicada",
+        "event_date": "Servicio semanal visible al 02/12/2026",
+        "detail": "Punto de venta los martes de 9 a 14 en Pablo Marín e Islas Malvinas; no identifica a los comercializadores."
+      }
+    ],
+    "coverage_status": {
+      "documented_localities": 5,
+      "total_localities": 7,
+      "gaps": [
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "districtwide_programs_not_counted": 1
+    },
+    "note": "No se infiere ausencia de actividad empresarial. Los directorios, propuestas públicas, puntos de mercado y servicios permanentes no se contabilizan como noticias de pymes sin un hecho reciente, fechado y atribuible."
   }
 }
