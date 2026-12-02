@@ -3,13 +3,13 @@
   "published_count": 47,
   "source_documented_count": 47,
   "source_missing_count": 0,
-  "consultation_recorded_count": 24,
-  "source_consulted_at_count": 24,
-  "consultation_pending_count": 23,
+  "consultation_recorded_count": 23,
+  "source_consulted_at_count": 23,
+  "consultation_pending_count": 24,
   "event_date_recorded_count": 10,
   "source_publication_date_count": 60,
-  "record_quality_complete_count": 24,
-  "record_quality_pending_count": 23,
+  "record_quality_complete_count": 23,
+  "record_quality_pending_count": 24,
   "evidence_note_count": 47,
   "locality_count": 7,
   "business_coverage_count": 5,
@@ -33,9 +33,9 @@
     "label": "02/12/2026 03:58 ART",
     "path": "24-febrero-conecta-votacion-proyectos-2026.html"
   },
-  "verification_queue_count": 23,
+  "verification_queue_count": 24,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 15,
+  "verification_queue_omitted_count": 16,
   "verification_queue": [
     {
       "path": "bess-maschwitz-suspension-60-dias.html",
@@ -1924,6 +1924,7 @@
       "source_urls": [
         "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
         "https://escobaradiario.com.ar/gestion-publica/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multisectorial/",
+        "https://produba.com/index.php/2026/11/25/escobar-mas-de-280-pymes-de-la-region-participaron-de-una-nueva-ronda-de-negocios/",
         "https://www.sonde.ar/articulo/escobar-reunio-a-277-empresas-y-entidades-en-una-nueva-ronda-de-negocios-multise-28380"
       ],
       "source_records": [
@@ -1941,13 +1942,18 @@
           "url": "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
           "attribution": "Alternativa en Papel: cobertura de la ronda multisectorial",
           "publication_date": null
+        },
+        {
+          "url": "https://produba.com/index.php/2026/11/25/escobar-mas-de-280-pymes-de-la-region-participaron-de-una-nueva-ronda-de-negocios/",
+          "attribution": "ProduBA: más de 280 pymes y cooperativas y 1.250 entrevistas formales; la nota enlaza la publicación de @produccionpba",
+          "publication_date": null
         }
       ],
-      "source_count": 3,
-      "source_consulted_at": "2026-12-01T22:07:00-03:00",
-      "consultation_recorded": true,
+      "source_count": 4,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
       "evidence_note_present": true,
-      "record_status": "consulta_y_alcance_registrados",
+      "record_status": "consulta_pendiente",
       "business_category": true
     },
     {
