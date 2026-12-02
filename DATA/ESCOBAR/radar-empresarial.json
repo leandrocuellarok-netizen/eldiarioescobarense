@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T02:18:25.000000+00:00",
-  "generated_at_local": "01/12/2026 23:18 ART",
+  "generated_at": "2026-12-02T02:30:21.441007+00:00",
+  "generated_at_local": "01/12/2026 23:30 ART",
   "source_method": "Bing News RSS + Google News RSS para descubrimiento; cobertura pública derivada de fichas individuales con fecha del hecho, fuente original, consulta y nota de alcance",
   "uses_chatgpt": false,
   "localities": [
@@ -19,10 +19,10 @@
       "Garín",
       "Ingeniero Maschwitz",
       "Maquinista Savio",
-      "Matheu",
       "Loma Verde"
     ],
     "without_eligible_story": [
+      "Matheu",
       "24 de Febrero"
     ],
     "window_days": 45,
@@ -131,40 +131,6 @@
       "source_count": 3,
       "source_consulted_at": "2026-11-30T17:00:00-03:00",
       "source_consulted_local": "30/11/2026 17:00 ART"
-    },
-    {
-      "locality": "Matheu",
-      "locality_slug": "matheu",
-      "title": "MSU Green Energy informó un contrato de almacenamiento de 150 MW asociado al nodo Matheu",
-      "summary": "El reporte intermedio de la compañía, autorizado el 13 de noviembre, informa que un contrato con Edenor ya fue suscripto. La Resolución 14/2026 identifica el proyecto como MSU BESS Matheu; no se publicó una dirección física ni empleo local.",
-      "category": "Empresas y energía",
-      "article_path": "msu-bess-matheu-150-mw-edenor-2026.html",
-      "article_url": "noticias/msu-bess-matheu-150-mw-edenor-2026.html",
-      "event_date": "2026-09-30",
-      "event_date_local": "30/09/2026 · cierre del período informado",
-      "published_at": "2026-12-01T23:09:00-03:00",
-      "published_local": "01/12/2026 23:09 ART",
-      "source_urls": [
-        "https://msugreenenergy.com/wp-content/uploads/2026/11/3Q26-MSU-Green-Energy-S.A.-Consolidated-Financial-Statements.pdf",
-        "https://www.boletinoficial.gob.ar/detalleAviso/primera/337516/20260116",
-        "https://www.pv-magazine-latam.com/2026/06/10/en-argentina-msu-green-energy-coloca-un-bono-verde-internacional-por-400-millones-de-dolares-para-financiar-renovables/"
-      ],
-      "source_titles": [
-        "MSU Green Energy: estados financieros intermedios por los nueve meses terminados el 30/09/2026",
-        "Boletín Oficial: Resolución 14/2026",
-        "pv magazine Latinoamérica: bono verde de MSU Green Energy y proyectos AlmaGBA"
-      ],
-      "source_publication_dates": [
-        "2026-11-13",
-        "2026-01-16",
-        "2026-06-10"
-      ],
-      "source_url": "https://msugreenenergy.com/wp-content/uploads/2026/11/3Q26-MSU-Green-Energy-S.A.-Consolidated-Financial-Statements.pdf",
-      "source_domain": "msugreenenergy.com",
-      "source_count": 3,
-      "source_consulted_at": "2026-12-01T23:18:25-03:00",
-      "source_consulted_local": "01/12/2026 23:18 ART",
-      "scope_note": "La atribución territorial se limita al nodo eléctrico Matheu, identificado como MSU BESS Matheu; no se publica dirección física ni se confirma una empresa domiciliada en la localidad. No se informaron empleos, proveedores locales, inversión específica ni fecha de operación. Se cuenta como proyecto empresarial asociado al nodo, no como pyme local."
     },
     {
       "locality": "Loma Verde",
