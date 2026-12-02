@@ -12,7 +12,11 @@ on:
       - "scripts/build_editorial_dashboard.py"
       - "tests/test_refresh_business_radar.py"
       - "tests/test_build_editorial_dashboard.py"
+      - "tests/test_market_popular_territory.py"
       - "noticias/**"
+      - "territorio/**"
+      - "DATA/ESCOBAR/**"
+      - "index.html"
   pull_request:
     paths:
       - ".github/workflows/radar-empresarial.yml"
@@ -20,7 +24,10 @@ on:
       - "scripts/build_editorial_dashboard.py"
       - "tests/test_refresh_business_radar.py"
       - "tests/test_build_editorial_dashboard.py"
+      - "tests/test_market_popular_territory.py"
       - "noticias/**"
+      - "territorio/**"
+      - "DATA/ESCOBAR/**"
       - "index.html"
 
 permissions:
