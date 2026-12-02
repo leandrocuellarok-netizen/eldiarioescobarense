@@ -2,8 +2,130 @@
   "schema_version": 1,
   "product": "Vilanova AI Map Escobar",
   "description": "Directorio geográfico de comercios, empresas, universidades, centros culturales e instituciones municipales del Partido de Escobar.",
-  "updated_at": null,
+  "updated_at": "2026-12-02T13:39:00-03:00",
   "attribution": "Cartografía base © OpenStreetMap contributors. Los registros deben incluir fuente verificable y fecha de última verificación.",
   "policy": "No extraer ni copiar masivamente datos de Google Maps. Usar Google Maps únicamente como enlace externo de consulta. Incorporar registros con ubicación comprobada desde fuentes institucionales, directorios abiertos, OpenStreetMap u otras fuentes autorizadas.",
-  "places": []
+  "places": [
+    {
+      "id": "garin-belgrano-lemon-pie",
+      "name": "Lemon Pie",
+      "category": "comercio",
+      "category_label": "Heladería",
+      "locality": "Garín",
+      "address": "Av. General Belgrano 219, local 1, Garín, Buenos Aires, Argentina",
+      "lat": -34.4219146,
+      "lon": -58.7328424,
+      "source_url": "https://www.cylex.com.ar/garin/comercios.html",
+      "source_name": "Cylex Argentina (directorio de comercios de Garín); coordenadas contrastadas con Near-place",
+      "coordinate_source_url": "https://ar.near-place.com/lemon-pie-belgrano-219-1619-avenida-general-belgrano-247-garin",
+      "verified_at": "2026-12-02T13:39:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lemon+Pie%2C+Av.+General+Belgrano+219%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina",
+      "phone": "+54 11 6039-9999",
+      "status": "publicado"
+    },
+    {
+      "id": "garin-belgrano-farmacia-kraus",
+      "name": "Farmacia Kraus",
+      "category": "comercio",
+      "category_label": "Farmacia",
+      "locality": "Garín",
+      "address": "Av. General Belgrano 380, Garín, Buenos Aires, Argentina",
+      "lat": -34.421184,
+      "lon": -58.731779,
+      "source_url": "https://web.accionsocialspb.org.ar/dpasdoswp/farmacias-adheridas/",
+      "source_name": "Dirección de Acción Social para el SPB (listado oficial de farmacias adheridas); coordenadas contrastadas con Near-place",
+      "coordinate_source_url": "https://ar.near-place.com/farmacia-kraus-av-general-belgrano-380-garin-gran-buenos-aires",
+      "verified_at": "2026-12-02T13:39:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Farmacia+Kraus%2C+Av.+General+Belgrano+380%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina",
+      "phone": "+54 348 447-7562",
+      "status": "publicado"
+    },
+    {
+      "id": "garin-belgrano-coto",
+      "name": "COTO Garín",
+      "category": "comercio",
+      "category_label": "Hipermercado",
+      "locality": "Garín",
+      "address": "Av. General Belgrano 950, Garín, Buenos Aires, Argentina",
+      "lat": -34.4180469,
+      "lon": -58.7254124,
+      "source_url": "https://argentina-streets.openalfa.com/partido-de-escobar/shopping",
+      "source_name": "OpenAlfa Argentina (directorio basado en OpenStreetMap); coordenadas contrastadas con Near-place y ficha Google Maps",
+      "coordinate_source_url": "https://ar.near-place.com/coto-avenida-general-belgrano-950-garin",
+      "verified_at": "2026-12-02T13:39:00-03:00",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=COTO%2C+Av.+General+Belgrano+950%2C+Gar%C3%ADn%2C+Buenos+Aires%2C+Argentina",
+      "phone": "+54 348 462-4625",
+      "website": "https://www.coto.com.ar/",
+      "status": "publicado"
+    }
+  ],
+  "coverage_notes": {
+    "locality": "Garín",
+    "focus_area": "Avenida General Belgrano, corredor comercial",
+    "phase": "primera carga",
+    "added_count": 3,
+    "coverage_limit": "Se incorporan solo fichas con dirección y coordenadas explícitas contrastables. Otros comercios identificados sobre Belgrano quedan pendientes de georreferenciación individual; no se les asignan coordenadas aproximadas.",
+    "directories_consulted": [
+      {
+        "name": "Escobar Municipio — Comercios Locales",
+        "url": "https://www.escobar.gob.ar/comercios-locales/"
+      },
+      {
+        "name": "Cylex — Comercios en Garín",
+        "url": "https://www.cylex.com.ar/garin/comercios.html"
+      },
+      {
+        "name": "OpenAlfa — Locales comerciales Partido de Escobar",
+        "url": "https://argentina-streets.openalfa.com/partido-de-escobar/shopping"
+      },
+      {
+        "name": "Licuo — Guía de empresas en Garín",
+        "url": "https://garin.licuo.com.ar/guia_de_empresas-en_garin.htm"
+      },
+      {
+        "name": "Red Argentina — Negocios en Garín",
+        "url": "https://www.redargentina.com.ar/garin"
+      },
+      {
+        "name": "Near-place — coordenadas y fichas de direcciones",
+        "url": "https://ar.near-place.com/"
+      },
+      {
+        "name": "Google Maps — búsqueda pública de comercios en Avenida General Belgrano",
+        "url": "https://www.google.com/maps/search/comercios+Av+General+Belgrano+Gar%C3%ADn+Buenos+Aires"
+      }
+    ],
+    "pending_candidates": [
+      {
+        "name": "Saphirus Exclusivo Garín / Aromatessen",
+        "address": "Av. General Belgrano 306",
+        "source_url": "https://saphirus.com.ar/donde-comprar/",
+        "reason": "Dirección confirmada por localizador oficial; falta coordenada individual verificable."
+      },
+      {
+        "name": "Barocca Garín",
+        "address": "Av. General Belgrano 610",
+        "source_url": "https://www.escobar.gob.ar/escobaralienta/",
+        "reason": "Dirección confirmada por Municipio; falta coordenada individual verificable."
+      },
+      {
+        "name": "Argentinísima",
+        "address": "Av. Belgrano 679",
+        "source_url": "https://www.argentinisimagarin.com/contacto",
+        "reason": "Dirección y actividad productiva confirmadas por sitio oficial; falta coordenada individual verificable."
+      },
+      {
+        "name": "Area Digital",
+        "address": "Av. General Belgrano 295",
+        "source_url": "https://www.cylex.com.ar/garin/comercios.html",
+        "reason": "Listado de directorio y ficha de negocio; falta coordenada individual verificable."
+      },
+      {
+        "name": "Tendy Bazar",
+        "address": "Av. General Belgrano 402",
+        "source_url": "https://www.google.com/maps/search/?api=1&query=Tendy+Bazar+Av+General+Belgrano+402+Garin",
+        "reason": "Ficha de negocio en Google Maps; falta corroboración de coordenada con fuente abierta."
+      }
+    ]
+  }
 }
