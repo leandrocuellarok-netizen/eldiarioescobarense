@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-label="COMERCIO: Inversión y empleo local">
+ <rect width="340" height="210" fill="#eee5d4"/><path d="M0 170 H340" stroke="#c8bba7" stroke-width="2"/>
+ <circle cx="170" cy="98" r="77" fill="#9b6b2d" opacity=".13"/>
+ <g fill="#9b6b2d"><path d="M105 95 L120 55 H220 L235 95Z"/><rect x="118" y="95" width="104" height="72"/><rect x="155" y="120" width="30" height="47" fill="#f4ead7"/></g>
+ <path d="M20 20 H320 M20 190 H320" stroke="#9b6b2d" stroke-width="1" opacity=".45"/>
+ <text x="22" y="32" fill="#9b6b2d" font-family="Georgia,serif" font-size="11" letter-spacing="2">COMERCIO</text>
+ <text x="22" y="194" fill="#29251f" font-family="Georgia,serif" font-size="12">Inversión y empleo local</text>
+ </svg>
