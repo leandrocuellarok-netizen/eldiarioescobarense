@@ -1,6 +1,6 @@
-# La Gaceta de Escobar
+# La Gaceta del Norte
 
-Medio digital comercial y empresarial con cobertura de todo el partido de Escobar.
+Medio digital comercial y empresarial con cobertura de la Zona Norte de Buenos Aires, con base editorial en Escobar.
 
 **Bajada de trabajo:** Noticias, negocios y actualidad del partido.  
 **Promesa:** Información local para una comunidad que produce, trabaja y crece.
