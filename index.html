@@ -31,7 +31,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 .footer{margin-top:34px;background:var(--dark);color:var(--paper);padding:27px 0}.footer .brand{font:44px 'UnifrakturMaguntia',serif}.footer p{font-size:12px;color:#d0c6b7}.footerlinks{display:flex;gap:16px;flex-wrap:wrap;font:12px 'Oswald',sans-serif;text-transform:uppercase;border-top:1px solid #756c60;padding-top:12px}
 @media(max-width:800px){.market-quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lead,.cols{grid-template-columns:1fr}.lead .heroimg{min-height:210px}.cols{gap:10px}.three{grid-template-columns:1fr 1fr}.localities{grid-template-columns:repeat(2,1fr)}.editionline{font-size:10px}.mast .motto{font-size:11px}}
 @media(max-width:480px){.market-quick-grid{grid-template-columns:1fr}.wrap{width:min(100% - 24px,1200px)}.newsgrid{grid-template-columns:1fr}.three{grid-template-columns:1fr}.nav{gap:9px;font-size:12px}.utility .wrap{font-size:10px}.mast h1{font-size:48px}}
- .archive-link{margin:14px 0 0;font:600 12px 'Oswald',sans-serif;text-transform:uppercase;text-align:right}.article h3 a{text-decoration:none}.article h3 a:hover{text-decoration:underline}
+ .map-coverage{margin:10px 0 4px;padding:10px 12px;border:1px solid var(--line);background:rgba(255,255,255,.12);font:12px/1.6 "Oswald",sans-serif;color:var(--muted)}.map-coverage strong{color:var(--ink)} .archive-link{margin:14px 0 0;font:600 12px 'Oswald',sans-serif;text-transform:uppercase;text-align:right}.article h3 a{text-decoration:none}.article h3 a:hover{text-decoration:underline}
 
 .editorial-dashboard .dashboard-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
 .editorial-dashboard .dashboard-stat{border:1px solid var(--line);padding:11px 13px;background:rgba(255,255,255,.16);min-width:0}
@@ -137,6 +137,7 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
  </div>
  <div id="vilanova-map" role="region" aria-label="Mapa interactivo de comercios e instituciones del Partido de Escobar"><p class="map-loading">Cargando cartografía abierta…</p></div>
  <div class="map-foot"><span id="vam-count">Preparando directorio territorial…</span><span>Cartografía © OpenStreetMap · Fichas con fuente y verificación</span></div>
+ <div id="vam-coverage" class="map-coverage" aria-live="polite"><strong>Cobertura territorial:</strong> calculando fichas verificadas por localidad…</div>
  <p class="map-note">¿Falta un lugar o detectaste un dato incorrecto? El directorio se alimenta con registros documentados. Google Maps se ofrece como enlace de consulta por establecimiento; no se copian ni extraen masivamente sus bases de datos.</p>
  <p class="archive-link"><a href="DATA/ESCOBAR/vilanova-ai-map.json">Consultar datos abiertos del mapa</a></p>
 </section>
@@ -189,6 +190,10 @@ const now=new Date();document.getElementById('date').textContent=new Intl.DateTi
    const marker=L.marker([Number(r.lat),Number(r.lon)]).bindPopup(popup).addTo(map);markers.push(marker);
   });
   document.getElementById('vam-count').textContent=filtered.length+' lugares visibles · '+records.length+' fichas registradas';
+  const localities=['Belén de Escobar','Garín','Ingeniero Maschwitz','Maquinista Savio','Matheu','Loma Verde','24 de Febrero'];
+  const verified=records.filter(r=>r.id&&r.name&&r.locality&&r.address&&r.source_url&&r.source_name&&r.verified_at&&Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon)));
+  const coverage=localities.map(name=>{const n=verified.filter(r=>r.locality===name).length;return name+': '+n;});
+  document.getElementById('vam-coverage').textContent='Cobertura con ficha completa y coordenadas: '+coverage.join(' · ')+'. Total verificable: '+verified.length+' de '+records.length+'.';
  }
  try{
   const response=await fetch('DATA/ESCOBAR/vilanova-ai-map.json',{cache:'no-store'});if(!response.ok)throw new Error('No se pudo leer el directorio');
