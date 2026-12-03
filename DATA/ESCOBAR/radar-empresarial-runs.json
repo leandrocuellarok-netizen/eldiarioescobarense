@@ -3748,6 +3748,65 @@
         "contenido_no_empresarial_en_titular_o_bajada": 6
       },
       "errors": []
+    },
+    {
+      "checked_at": "2026-12-03T00:04:41.251875+00:00",
+      "checked_at_local": "02/12/2026 21:04 ART",
+      "feeds_ok": 10,
+      "items_checked": 53,
+      "new_stories": 1,
+      "new_localities": [
+        "loma-verde"
+      ],
+      "covered_localities": [
+        "Belén de Escobar",
+        "Garín",
+        "Maquinista Savio",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Ingeniero Maschwitz",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "published_business_records": 4,
+      "discovery_localities": [
+        "Ingeniero Maschwitz",
+        "Loma Verde"
+      ],
+      "discovery_coverage_gaps": [
+        "Belén de Escobar",
+        "Garín",
+        "Maquinista Savio",
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "feeds_used": [
+        "Bing News RSS",
+        "Google News RSS"
+      ],
+      "rejection_counts": {
+        "mencion_territorial_no_confirmada": 8,
+        "enlace_editorial_no_resuelto": 34,
+        "contenido_no_empresarial_en_titular_o_bajada": 6
+      },
+      "errors": [
+        {
+          "locality": "Garín",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Maquinista Savio",
+          "stage": "Bing News RSS",
+          "error": "not well-formed (invalid token): line 1, column 41"
+        },
+        {
+          "locality": "Matheu",
+          "stage": "article",
+          "error": "HTTP Error 429: Too Many Requests"
+        }
+      ]
     }
   ]
 }
