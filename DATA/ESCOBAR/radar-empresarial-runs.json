@@ -4178,6 +4178,35 @@
           "error": "HTTP Error 429: Too Many Requests"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-03T01:57:49Z",
+      "checked_at_local": "02/12/2026 22:57 ART",
+      "feeds_used": [
+        "Búsqueda web pública; fuentes primarias y medios locales"
+      ],
+      "items_checked": 4,
+      "new_stories": 0,
+      "new_localities": [],
+      "covered_localities": [
+        "Belén de Escobar",
+        "Garín",
+        "Ingeniero Maschwitz",
+        "Maquinista Savio",
+        "Loma Verde"
+      ],
+      "coverage_gaps": [
+        "Matheu",
+        "24 de Febrero"
+      ],
+      "published_business_records": 0,
+      "research_sources": [
+        "https://www.escobar.gob.ar/noticias/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-e/",
+        "https://alternativaenpapel.com.ar/2026/11/24/ronda-de-negocios-multisectorial-en-escobar-277-empresas-y-entidades-participaron-del-encuentro-productivo/",
+        "https://sexta.com.ar/buenos-aires/mas-de-270-empresas-participaron-de-la-ronda-de-negocios-en-escobar-con-fuerte-presencia-municipal",
+        "https://www.infoban.com.ar/01/12/2026/abrio-un-nuevo-mayorista-en-escobar-y-genero-150-puestos-de-trabajo/"
+      ],
+      "notes": "Sin publicación nueva: la ronda multisectorial de Ingeniero Maschwitz ya tiene ficha individual en el archivo y la apertura de Vital en Belén de Escobar también está publicada. La nota municipal del 16/11 documenta trabajos en Garín, Maquinista Savio e Ingeniero Maschwitz y visita a Ecosan en Loma Verde; es cobertura de una misma recorrida y no se fragmenta en piezas repetidas. La apertura de Vital fue hallada en InfoBAN, pero el sitio no permitió abrir la nota para corroboración directa. No se identificó evidencia empresarial reciente y suficientemente localizada para Matheu y 24 de Febrero. No se modificaron artículos ni portada."
     }
   ]
 }
