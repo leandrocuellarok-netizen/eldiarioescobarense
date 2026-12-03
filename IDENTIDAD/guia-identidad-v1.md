@@ -1,4 +1,4 @@
-# Guía de identidad v1 — La Gaceta de Escobar
+# Guía de identidad v1 — La Gaceta del Norte
 
 **Estado:** dirección visual propuesta; requiere aprobación final.
 
@@ -6,7 +6,7 @@
 Institucional, cercana, rigurosa, moderna y vinculada a la actividad productiva del partido. Debe parecer un medio periodístico, no una agencia de publicidad ni una cuenta partidaria.
 
 ## Logotipo
-- Wordmark principal: “LA GACETA” en serif editorial, con “DE ESCOBAR” como línea secundaria.
+- Wordmark principal: “LA GACETA” en serif editorial, con “DEL NORTE” como línea secundaria.
 - Versión horizontal para cabecera web.
 - Versión compacta para avatar y favicon.
 - Evitar escudos municipales, símbolos partidarios o elementos que sugieran oficialidad pública.
