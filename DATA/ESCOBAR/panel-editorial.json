@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "published_count": 49,
-  "source_documented_count": 49,
+  "published_count": 50,
+  "source_documented_count": 50,
   "source_missing_count": 0,
   "consultation_recorded_count": 22,
   "source_consulted_at_count": 22,
-  "consultation_pending_count": 27,
-  "event_date_recorded_count": 13,
-  "source_publication_date_count": 76,
+  "consultation_pending_count": 28,
+  "event_date_recorded_count": 14,
+  "source_publication_date_count": 77,
   "record_quality_complete_count": 22,
-  "record_quality_pending_count": 27,
-  "evidence_note_count": 49,
+  "record_quality_pending_count": 28,
+  "evidence_note_count": 50,
   "locality_count": 7,
   "business_coverage_count": 5,
   "business_coverage_localities": [
@@ -27,15 +27,15 @@
   "district_article_count": 8,
   "district_business_article_count": 1,
   "latest_publication": {
-    "title": "Escobar obtuvo el Martín Fierro de la Salud en la categoría Acceso Equitativo",
-    "locality": "Partido de Escobar",
-    "published_at": "2026-12-02T16:00:00-03:00",
-    "label": "02/12/2026 16:00 ART",
-    "path": "martin-fierro-salud-escobar-acceso-equitativo-2026.html"
+    "title": "Vecinos de Maschwitz marcharon para pedir la relocalización de la planta de baterías",
+    "locality": "Ingeniero Maschwitz",
+    "published_at": "2026-12-02T18:08:00-03:00",
+    "label": "02/12/2026 18:08 ART",
+    "path": "maschwitz-reclamo-vecinal-relocacion-planta-baterias-2026.html"
   },
-  "verification_queue_count": 27,
+  "verification_queue_count": 28,
   "verification_queue_limit": 8,
-  "verification_queue_omitted_count": 19,
+  "verification_queue_omitted_count": 20,
   "verification_queue": [
     {
       "path": "red-sostenible-empresas-escobar-convocatoria-diciembre-2026.html",
@@ -46,16 +46,6 @@
       "record_status": "fecha_publicacion_no_identificada",
       "source_count": 2,
       "next_action": "Confirmar la fecha y hora de publicación de la ficha."
-    },
-    {
-      "path": "bess-maschwitz-suspension-60-dias.html",
-      "title": "El proyecto BESS quedó en pausa: informan una suspensión de obras por 60 días",
-      "locality": "Ingeniero Maschwitz",
-      "published_at": "2026-11-30T13:30:00-03:00",
-      "published_label": "30/11/2026 13:30 ART",
-      "record_status": "consulta_pendiente",
-      "source_count": 7,
-      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
     },
     {
       "path": "colegio-cereijo-118-egresados.html",
@@ -116,6 +106,16 @@
       "record_status": "consulta_pendiente",
       "source_count": 3,
       "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
+    },
+    {
+      "path": "colonia-adultos-mayores-loma-verde-2027.html",
+      "title": "El Club Italiano de Loma Verde será sede de la Colonia de Verano para adultos mayores",
+      "locality": "Loma Verde",
+      "published_at": "2026-11-30T14:30:00-03:00",
+      "published_label": "30/11/2026 14:30 ART",
+      "record_status": "consulta_pendiente",
+      "source_count": 2,
+      "next_action": "Abrir las fuentes originales y registrar fecha y hora de consulta."
     }
   ],
   "by_locality": [
@@ -135,8 +135,8 @@
     },
     {
       "name": "Ingeniero Maschwitz",
-      "article_count": 8,
-      "source_documented_count": 8,
+      "article_count": 9,
+      "source_documented_count": 9,
       "business_articles_with_sources": 1,
       "business_coverage": true
     },
@@ -307,6 +307,10 @@
       "count": 1
     },
     {
+      "name": "Sociedad y participación vecinal",
+      "count": 1
+    },
+    {
       "name": "Transporte y actividad productiva",
       "count": 1
     },
@@ -430,23 +434,23 @@
     },
     {
       "path": "bess-maschwitz-suspension-60-dias.html",
-      "title": "El proyecto BESS quedó en pausa: informan una suspensión de obras por 60 días",
+      "title": "Genneia: el proyecto BESS en Maschwitz sigue suspendido y espera una nueva evaluación",
       "deck": "Medios locales reportaron que el Municipio frenó los trabajos preliminares en Ingeniero Maschwitz. El anuncio municipal inicial describía una planta de 40 MW en calle Brasil; todavía no hay una decisión pública final sobre su futuro.",
       "locality": "Ingeniero Maschwitz",
       "location_detail": null,
       "category": "Ambiente y energía",
-      "published_at": "2026-11-30T13:30:00-03:00",
-      "published_label": "30/11/2026 13:30 ART",
+      "published_at": "2026-12-02T13:30:00-03:00",
+      "published_label": "02/12/2026 13:30 ART",
       "event_date": null,
       "event_date_status": "no_identificada",
       "source_urls": [
+        "https://eldiadeescobar.com.ar/planta-de-baterias-de-litio-en-maschwitz-sujarchuk-freno-las-obras-por-sesenta-dias/",
         "https://escobaradiario.com.ar/gestion-publica/sujarchuk-y-katopodis-visitaron-importantes-obras-de-infraestructura-en-escobar/",
         "https://realidadesdeescobar.com.ar/sujarchuk-decreto-la-suspension-por-60-dias-de-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
         "https://www.escobar.gob.ar/noticias/ingeniero-maschwitz-suma-una-nueva-planta-de-almacenamiento-electrico-/",
         "https://www.genneia.com.ar/baterias-maschwitz",
-        "https://www.infoban.com.ar/26/11/2026/sujarchuk-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
         "https://www.redaccionnorte.com.ar/genneia-presento-su-proyecto-de-baterias-en-ingeniero-maschwitz-en-medio-de-la-preocupacion-vecinal/",
-        "https://www.zonanortediario.com.ar/26/11/2026/escobar-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-de-genneia-en-maschwitz/"
+        "https://www.zonanortediario.com.ar/26/11/2026/genneia-se-pronuncio-tras-la-suspension-de-las-obras-del-centro-de-almacenamiento-de-energia-en-maschwitz/"
       ],
       "source_records": [
         {
@@ -460,13 +464,13 @@
           "publication_date": null
         },
         {
-          "url": "https://www.infoban.com.ar/26/11/2026/sujarchuk-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-en-ingeniero-maschwitz/",
-          "attribution": "InfoBAN: suspensión por 60 días de las obras del centro de almacenamiento",
-          "publication_date": null
+          "url": "https://eldiadeescobar.com.ar/planta-de-baterias-de-litio-en-maschwitz-sujarchuk-freno-las-obras-por-sesenta-dias/",
+          "attribution": "El Día de Escobar: cobertura del decreto municipal 1910/2026 y la suspensión por 60 días, 26 de noviembre de 2026.",
+          "publication_date": "2026-11-26"
         },
         {
-          "url": "https://www.zonanortediario.com.ar/26/11/2026/escobar-suspendio-por-60-dias-las-obras-del-centro-de-almacenamiento-de-energia-de-genneia-en-maschwitz/",
-          "attribution": "Zona Norte Diario: pausa del proyecto de Genneia en Maschwitz, 26 de noviembre de 2026",
+          "url": "https://www.zonanortediario.com.ar/26/11/2026/genneia-se-pronuncio-tras-la-suspension-de-las-obras-del-centro-de-almacenamiento-de-energia-en-maschwitz/",
+          "attribution": "Zona Norte Diario: comunicado de Genneia tras la suspensión, 26 de noviembre de 2026.",
           "publication_date": "2026-11-26"
         },
         {
@@ -1581,6 +1585,40 @@
       "business_category": false
     },
     {
+      "path": "maschwitz-reclamo-vecinal-relocacion-planta-baterias-2026.html",
+      "title": "Vecinos de Maschwitz marcharon para pedir la relocalización de la planta de baterías",
+      "deck": "La movilización del 21 de noviembre reunió a vecinos que reclamaron trasladar el proyecto de almacenamiento energético a una zona industrial. El 26 de noviembre, el Municipio suspendió las obras por 60 días.",
+      "locality": "Ingeniero Maschwitz",
+      "location_detail": null,
+      "category": "Sociedad y participación vecinal",
+      "published_at": "2026-12-02T18:08:00-03:00",
+      "published_label": "02/12/2026 18:08 ART",
+      "event_date": "2026-11-21",
+      "event_date_status": "identificada",
+      "source_urls": [
+        "https://eldiadeescobar.com.ar/maschwitz-marcho-contra-la-instalacion-de-una-planta-de-baterias-de-litio/",
+        "https://eldiadeescobar.com.ar/planta-de-baterias-de-litio-en-maschwitz-sujarchuk-freno-las-obras-por-sesenta-dias/"
+      ],
+      "source_records": [
+        {
+          "url": "https://eldiadeescobar.com.ar/maschwitz-marcho-contra-la-instalacion-de-una-planta-de-baterias-de-litio/",
+          "attribution": "El Día de Escobar: “Maschwitz marchó contra la instalación de una planta de baterías de litio”. Publicación: 22/11/2026. Crónica de la movilización del día anterior y declaraciones de vecinos.",
+          "publication_date": null
+        },
+        {
+          "url": "https://eldiadeescobar.com.ar/planta-de-baterias-de-litio-en-maschwitz-sujarchuk-freno-las-obras-por-sesenta-dias/",
+          "attribution": "El Día de Escobar: “Planta de baterías de litio en Maschwitz: Sujarchuk frenó las obras por sesenta días”. Publicación: 26/11/2026. Informa el decreto municipal 1910/2026 y las alternativas en evaluación.",
+          "publication_date": null
+        }
+      ],
+      "source_count": 2,
+      "source_consulted_at": null,
+      "consultation_recorded": false,
+      "evidence_note_present": true,
+      "record_status": "consulta_pendiente",
+      "business_category": false
+    },
+    {
       "path": "mercado-bonaerense-dejo-de-funcionar-belen-2026.html",
       "title": "El Mercado Bonaerense de Belén dejó de funcionar, pero el directorio municipal aún lo lista",
       "deck": "El Día de Escobar informó el cese el 28 de noviembre y atribuyó a la Sociedad Cosmopolita que quedaban nueve puestos sin rentabilidad. La guía municipal consultada el 1 de diciembre todavía publica dirección y horarios.",
@@ -2216,5 +2254,5 @@
     }
   ],
   "scope_note": "Los conteos se derivan de páginas individuales publicadas en noticias/. Una fuente enlazada acredita trazabilidad, no verificación independiente. Las notas de alcance distrital no se asignan a una localidad.",
-  "archive_group_match_count": 49
+  "archive_group_match_count": 50
 }
