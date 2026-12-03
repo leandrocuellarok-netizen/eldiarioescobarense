@@ -129,16 +129,13 @@ h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{
 </section> 
 <section class="section" id="vilanova-ai-map">
  <div class="section-title"><h2>Vilanova AI Map Escobar</h2><span>Mapa territorial inteligente</span></div>
- <p class="map-intro">Comercios, empresas, universidades, centros culturales e instituciones municipales de las siete localidades. La información se incorpora desde un registro abierto del proyecto y se actualiza mediante GitHub; cada ficha debe indicar fuente y última verificación.</p>
+ <p class="map-intro">Comercios, empresas, universidades, centros culturales e instituciones de las siete localidades del partido.</p>
  <div class="map-toolbar">
   <label for="vam-category">Categoría</label><select id="vam-category"><option value="">Todas</option><option value="comercio">Comercios</option><option value="empresa">Empresas e industria</option><option value="educacion">Universidades y educación</option><option value="cultura">Cultura</option><option value="municipal">Instituciones municipales</option><option value="institucion">Otras instituciones</option></select>
   <label for="vam-locality">Localidad</label><select id="vam-locality"><option value="">Todas</option><option>Belén de Escobar</option><option>Garín</option><option>Ingeniero Maschwitz</option><option>Maquinista Savio</option><option>Matheu</option><option>Loma Verde</option><option>24 de Febrero</option></select>
  </div>
  <div id="vilanova-map" role="region" aria-label="Mapa interactivo de comercios e instituciones del Partido de Escobar"><p class="map-loading">Cargando cartografía abierta…</p></div>
- <div class="map-foot"><span id="vam-count">Preparando directorio territorial…</span><span>Cartografía © OpenStreetMap · Fichas con fuente y verificación</span></div>
- <div id="vam-coverage" class="map-coverage" aria-live="polite"><strong>Cobertura territorial:</strong> calculando fichas verificadas por localidad…</div>
- <p class="map-note">¿Falta un lugar o detectaste un dato incorrecto? El directorio se alimenta con registros documentados. Google Maps se ofrece como enlace de consulta por establecimiento; no se copian ni extraen masivamente sus bases de datos.</p>
- <p class="archive-link"><a href="DATA/ESCOBAR/vilanova-ai-map.json">Consultar datos abiertos del mapa</a></p>
+ <div class="map-foot"><span>Cartografía © OpenStreetMap contributors</span></div>
 </section>
  <div class="ad" id="publicidad"><small>Espacio comercial de la edición</small><strong>PUBLICITE AQUÍ</strong><span>Su comercio, empresa o institución puede anunciar en La Gaceta de Escobar.</span></div>
 
@@ -170,17 +167,13 @@ const now=new Date();document.getElementById('date').textContent=new Intl.DateTi
    const popup='<strong>'+esc(r.name)+'</strong><br>'+esc(r.category_label||r.category)+' · '+esc(r.locality)+'<br>'+esc(r.address||'Ubicación aproximada')+'<br><small>Verificado: '+esc(r.verified_at||'Sin fecha')+'</small><br><a href="'+esc(google)+'" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>'+(r.source_url?'<br><a href="'+esc(r.source_url)+'" target="_blank" rel="noopener noreferrer">Fuente del registro</a>':'');
    const marker=L.marker([Number(r.lat),Number(r.lon)]).bindPopup(popup).addTo(map);markers.push(marker);
   });
-  document.getElementById('vam-count').textContent=filtered.length+' lugares visibles · '+records.length+' fichas registradas';
-  const localities=['Belén de Escobar','Garín','Ingeniero Maschwitz','Maquinista Savio','Matheu','Loma Verde','24 de Febrero'];
-  const verified=records.filter(r=>r.id&&r.name&&r.locality&&r.address&&r.source_url&&r.source_name&&r.verified_at&&Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon)));
-  const coverage=localities.map(name=>{const n=verified.filter(r=>r.locality===name).length;return name+': '+n;});
-  document.getElementById('vam-coverage').textContent='Cobertura con ficha completa y coordenadas: '+coverage.join(' · ')+'. Total verificable: '+verified.length+' de '+records.length+'.';
+
  }
  try{
   const response=await fetch('DATA/ESCOBAR/vilanova-ai-map.json',{cache:'no-store'});if(!response.ok)throw new Error('No se pudo leer el directorio');
   const data=await response.json();records=Array.isArray(data.places)?data.places:[];
   draw();document.getElementById('vam-category').addEventListener('change',draw);document.getElementById('vam-locality').addEventListener('change',draw);
-  if(!records.length)document.getElementById('vam-count').textContent='Mapa operativo · directorio inicial en preparación; no se muestran ubicaciones sin verificar.';
- }catch(e){document.getElementById('vam-count').textContent='No se pudo cargar el directorio territorial. El mapa base sigue disponible.';}
+
+ }catch(e){console.error('No se pudo cargar el directorio territorial.',e);}
 })();
 </script></body></html>
